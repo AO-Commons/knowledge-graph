@@ -1,0 +1,57 @@
+id: resource:doi:10-3389-frai-2026-1984864
+resource_type: peer-reviewed-paper
+title: 'Trustworthy agentic AI systems: navigating the risks and governance of autonomous
+  AI'
+abstract: Artificial Intelligence is evolving from the passive content generation of Generative
+  AI (GenAI) to Agentic AI (AgAI) systems which are increasingly characterized by autonomy,
+  adaptability, and goal-driven reasoning. Unlike traditional GenAI, AgAI systems are capable
+  of perception, planning, and independent action. This shift introduces a unique class of
+  sociotechnical risks, including goal misalignment, cascading operational errors, and security
+  vulnerabilities. This paper reviews the AgAI landscape, examines its architectural components
+  (planning, memory, action, and multi-agent collaboration) and its transformative potential
+  across key sectors such as healthcare, education, manufacturing, robotics, and software
+  development. By analyzing existing corporate and regulatory governance frameworks, the paper
+  identifies gaps in accountability, liability, and real-time intervention. We argue that
+  establishing trustworthy AgAI requires a shift from regulating content to constraining autonomous
+  consequences, and propose seven research and governance challenges focusing on dynamic alignment,
+  responsibility attribution, verifiable specifications, and standardized benchmarks, to ensure
+  AgAI systems remain aligned with human values.
+authors:
+- Gregoris N. Mentzas
+organizations:
+- Institute of Communication and Computer Systems
+- National Technical University of Athens
+affiliations:
+  Gregoris N. Mentzas:
+  - National Technical University of Athens
+  - Institute of Communication and Computer Systems
+published_at: '2026-11-25'
+url: https://doi.org/10.3389/frai.2026.1984864
+doi: 10.3389/frai.2026.1984864
+openalex_id: W7239730632
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 12
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AI Agents vs. Agentic
+  AI: A Conceptual taxonomy, application; AI Alignment: A Comprehensive Survey; Agentic AI:
+  Autonomous Intelligence for Complex Goals—A Comp; Decentralized Governance of Autonomous
+  AI Agents; Governing AI Agents; Harms from Increasingly Agentic Algorithmic Systems; Infrastructure
+  for AI Agents; Multi-Agent Collaboration: Harnessing the Power of Intellige; Multi-Agent
+  Risks from Advanced AI; WebGPT: Browser-assisted question-answering with human feedb; WebShop:
+  Towards Scalable Real-World Web Interaction with Gr. Scope scan by claude-opus-5: The paper''s
+  core claim, that governance must shift from regulating content to constraining autonomous
+  consequences, is void without machine agents holding operational authority, so it passes
+  the removal test squarely. No exclusion-register line applies; it is agent-specific governance
+  rather than general entity regulation or human collective decision theory. What changes
+  because agents hold authority: It maps where existing corporate and regulatory governance
+  frameworks fail once agents plan and act independently — accountability, liability attribution,
+  and real-time intervention — which is the oversight layer an agent-authority organization
+  must build rather than inherit. Unreviewed, like everything that has not been through the
+  review queue — and machine-admitted as well as machine-resolved, so the scope judgment here
+  is a model''s until a person confirms it.'
+ingested_at: '2026-12-02'
+expansion_generation: 1

@@ -1,0 +1,48 @@
+id: resource:doi:10-1007-978-981-92-8227-2-4
+resource_type: peer-reviewed-paper
+title: 'PAC-Designer: Training-Free Task-Adaptive Multi-agent Topology Design via Online Planning
+  and Executable Compilation'
+authors:
+- Li Xu
+- Fuze Yu
+- Chunlong Fan
+organizations:
+- Shenyang Aerospace University
+affiliations:
+  Li Xu:
+  - Shenyang Aerospace University
+  Fuze Yu:
+  - Shenyang Aerospace University
+  Chunlong Fan:
+  - Shenyang Aerospace University
+published_at: '2026-11-25'
+url: https://doi.org/10.1007/978-981-92-8227-2_4
+doi: 10.1007/978-981-92-8227-2_4
+openalex_id: W7239372154
+is_open_access: false
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 12
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AIKernel Semantic DSL Compiler and Deterministic Agent Execu; AgentVerse: Facilitating
+  Multi-Agent Collaboration and Explo; CAMEL: Communicative Agents for "Mind" Exploration
+  of Large ; ChatDev: Communicative Agents for Software Development; Evaluating Large Language
+  Models Trained on Code; Generative Agents: Interactive Simulacra of Human Behavior; Improving
+  Factuality and Reasoning in Language Models throug; Measuring Massive Multitask Language
+  Understanding; MetaGPT: Meta Programming for A Multi-Agent Collaborative Fr; Reflexion:
+  language agents with verbal reinforcement learnin; Self-Refine: Iterative Refinement with
+  Self-Feedback; Tree of Thoughts: Deliberate Problem Solving with Large Lang. Scope scan
+  by claude-opus-5: This is directly about how authority and work are routed among machine
+  agents — the organizational structure of an agent collective — and the planner itself exercises
+  structural authority by choosing that topology at runtime. No exclusion-register line applies;
+  it is not human collective decision-making nor generic optimization, but agent-organization
+  design. What changes because agents hold authority: It makes the communication and delegation
+  structure of a multi-agent organization itself a machine-planned, per-task artifact, so
+  designers and overseers must govern a compiled topology that no human authored rather than
+  a fixed org chart. Unreviewed, like everything that has not been through the review queue
+  — and machine-admitted as well as machine-resolved, so the scope judgment here is a model''s
+  until a person confirms it.'
+ingested_at: '2026-12-02'
+expansion_generation: 1

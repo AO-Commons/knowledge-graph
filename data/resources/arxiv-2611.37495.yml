@@ -1,0 +1,139 @@
+id: resource:arxiv:2611.37495
+resource_type: preprint
+title: 'CytoCoScientist: Within-Task Recursive Self-Improvement for Autonomous Biological
+  Research'
+abstract: 'We present CytoCoScientist, an autonomous biological research system built for
+  long-horizon scientific exploration that realizes within-task recursive self-improvement
+  (RSI) under fixed model parameters across bioinformatics algorithm development and open-ended
+  bioinformatics inquiry. During a multi-stage investigation, retrieved literature and empirical
+  outcomes continually reshape how hypotheses, computational methods, and analytical workflows
+  are judged and revised, separating whether a result was produced from whether it is admissible
+  to support a conclusion. A central main agent sustains this self-correcting loop over a
+  persistent research state through three coupled mechanisms: multi-branch evolution in explicit
+  candidate search spaces that decouples branch selection from critique-guided revision; evidence-based
+  control spanning pre-execution checks, layered post-execution review, completion gating,
+  and independent outer-loop meta-review; and isolated subagent execution paired with a revisable
+  timeline, hierarchical provenance-linked memory, and on-demand domain skills that update
+  superseded interpretations while accumulating reusable experience. CytoCoScientist reduced
+  three-tissue MSE by 4.7% versus MAGIC on OpenProblems and improved C-index by 0.0508 over
+  matched DeepProg on the fixed TCGA-LUAD split. It traced within-patient sepsis trajectories,
+  distinguished memory B-cell TOP2A elevation from compositional shifts, and examined CXCL13
+  origin in paired ESCC nodes. In acute aortic dissection, it aligned five blood modalities,
+  found a cross-material SMAD3 association, and retracted an unsupported chromatin-contact
+  claim. By coupling open-ended exploration with empirical admissibility control, CytoCoScientist
+  enables autonomous systems to refine not only computational implementations, but also the
+  underlying biological hypotheses, analytical designs, and scientific conclusions.'
+authors:
+- Jun Huo
+- Junjie Pang
+- Kai Liao
+- Ruofan Jin
+- Chuan Wang
+- Yue Wang
+- Xiaofeng Shi
+- Di Wang
+- Qiuyi Li
+- Yuan He
+- Yan Gao
+- Xiaorong Zhang
+- Meng Sun
+- Qian Zhang
+- Yong Zhang
+- Ziqing Deng
+- Yuxiang Li
+- Tao Qin
+- Xun Xu
+- Haiguang Liu
+- Qijin Yin
+- shaoshuai li
+organizations:
+- BGI Group (China)
+- BGI Research
+- Beijing Anzhen Hospital
+- Beijing Institute for Brain Disorders
+- Capital Medical University
+- Chinese Academy of Sciences
+- University of Chinese Academy of Sciences
+affiliations:
+  Jun Huo:
+  - BGI Group (China)
+  - BGI Research
+  Junjie Pang:
+  - BGI Group (China)
+  - Chinese Academy of Sciences
+  - University of Chinese Academy of Sciences
+  - BGI Research
+  Kai Liao:
+  - BGI Group (China)
+  - Chinese Academy of Sciences
+  - University of Chinese Academy of Sciences
+  - BGI Research
+  Chuan Wang:
+  - Capital Medical University
+  - Beijing Anzhen Hospital
+  - Beijing Institute for Brain Disorders
+  Yue Wang:
+  - BGI Group (China)
+  - BGI Research
+  Xiaofeng Shi:
+  - BGI Group (China)
+  - BGI Research
+  Di Wang:
+  - BGI Group (China)
+  - BGI Research
+  Xiaorong Zhang:
+  - BGI Group (China)
+  - Chinese Academy of Sciences
+  - University of Chinese Academy of Sciences
+  - BGI Research
+  Qian Zhang:
+  - BGI Group (China)
+  - Chinese Academy of Sciences
+  - University of Chinese Academy of Sciences
+  - BGI Research
+  Yong Zhang:
+  - BGI Group (China)
+  - BGI Research
+  Ziqing Deng:
+  - BGI Group (China)
+  - BGI Research
+  Yuxiang Li:
+  - BGI Group (China)
+  - BGI Research
+  Xun Xu:
+  - BGI Group (China)
+  - BGI Research
+  shaoshuai li:
+  - BGI Group (China)
+  - BGI Research
+published_at: '2026-11-27'
+url: https://arxiv.org/abs/2611.37495
+doi: 10.48550/arXiv.2611.37495
+arxiv_id: '2611.37495'
+openalex_id: W7241671159
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 9
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: Cognitive Architectures for Language Agents; Distributing Accountability, Not Capability:
+  Phase Separatio; ExpeL: LLM Agents Are Experiential Learners; Generative Agents: Interactive
+  Simulacra of Human Behavior; Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena; ReasoningBank:
+  Scaling Agent Self-Evolving with Reasoning Me; Self-Refine: Iterative Refinement with Self-Feedback;
+  Tree of Thoughts: Deliberate Problem Solving with Large Lang; Voyager: An Open-Ended Embodied
+  Agent with Large Language Mo. Scope scan by claude-opus-5: This is not a bare capability
+  or benchmark paper: it is about how authority to conclude is delegated across a main agent
+  and isolated subagents, and how that authority is checked, gated, and retroactively revoked,
+  which is exactly the design and accountability question for agentic organizations. No exclusion-register
+  line applies; it is agent-specific organizational machinery, not human collective decision-making
+  or general entity concerns. What changes because agents hold authority: It shows a concrete
+  internal control architecture — pre-execution checks, layered post-execution review, completion
+  gating, independent outer-loop meta-review, and provenance-linked revisable memory that
+  retracts superseded conclusions — for an organization where a main agent delegates to subagents
+  and the agents themselves decide what evidence is admissible to support a claim. Unreviewed,
+  like everything that has not been through the review queue — and machine-admitted as well
+  as machine-resolved, so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-02'
+expansion_generation: 1

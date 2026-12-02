@@ -1,0 +1,48 @@
+id: resource:doi:10-1007-978-3-032-45753-0-19
+resource_type: peer-reviewed-paper
+title: Towards a Goal-Oriented Framework for Design and Analysis of Generative Multiagent
+  Systems
+authors:
+- Vik Pant
+- Eric S. K. Yu
+- Alexei Lapouchnian
+organizations:
+- University of Toronto
+affiliations:
+  Vik Pant:
+  - University of Toronto
+  Eric S. K. Yu:
+  - University of Toronto
+  Alexei Lapouchnian:
+  - University of Toronto
+published_at: '2026-11-27'
+url: https://doi.org/10.1007/978-3-032-45753-0_19
+doi: 10.1007/978-3-032-45753-0_19
+openalex_id: W7240053874
+is_open_access: false
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 10
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AIKernel Semantic DSL
+  Compiler and Deterministic Agent Execu; Chain-Of-Thought Prompting Elicits Reasoning in
+  Large Langua; Generative Agents: Interactive Simulacra of Human Behavior; Language Models
+  are Few-Shot Learners; Large Language Model based Multi-Agents: A Survey of Progres; MetaGPT:
+  Meta Programming for A Multi-Agent Collaborative Fr; Reflexion: language agents with verbal
+  reinforcement learnin; Toolformer: Language Models Can Teach Themselves to Use Tool; Training
+  Language Models to Follow Instructions with Human F. Scope scan by claude-opus-5: No exclusion-register
+  line applies; this is agent-specific methodology rather than human collective decision-making,
+  and ten library papers treat it as foundational, so it is load-bearing method the library
+  should point at. Absent an abstract I will not claim it speaks to authority, accountability
+  or oversight, so it is held as a section 15 pointer rather than ingested as in-scope. What
+  changes because agents hold authority: It offers design and analysis vocabulary for goal-directed
+  generative multiagent systems that the field builds on when specifying what agent collectives
+  are supposed to do, but it does not itself address agents holding operational or decision
+  authority within an organization. Unreviewed, like everything that has not been through
+  the review queue — and machine-admitted as well as machine-resolved, so the scope judgment
+  here is a model''s until a person confirms it.'
+ingested_at: '2026-12-02'
+expansion_generation: 1
+is_borrowed_background: true

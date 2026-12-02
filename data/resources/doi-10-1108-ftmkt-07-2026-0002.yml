@@ -1,0 +1,75 @@
+id: resource:doi:10-1108-ftmkt-07-2026-0002
+resource_type: peer-reviewed-paper
+title: AI agents in marketing
+abstract: 'Purpose This monograph reviews agentic artificial intelligence (AI) in marketing,
+  focusing on autonomous agents that perceive, reason, plan, and act. It argues that agentic
+  AI transfers decision rights rather than merely supporting decisions, and examines whether
+  acceptance, trust, and value-creation theories apply when firms and consumers delegate decisions
+  to agents. Design/methodology/approach This conceptual review synthesizes a systematic,
+  interdisciplinary review (searches: August 2025, updated April 2026) across marketing, information
+  systems, human–computer interaction, and computer science. Findings AI in marketing spans
+  four cumulative, coexisting eras. The agentic era shifts exchange from human selection to
+  agents negotiating for principals. Willingness to delegate differs from willingness to use,
+  and delegation varies in depth and breadth. Agents often serve multiple principals, creating
+  alignment and accountability challenges. Originality It introduces the acceptance-delegation
+  model, integrating technology acceptance, trust, relationship marketing, and agency theory
+  and treating delegation as bilateral: consumers grant authority to agents, and firms deploy
+  agents holding authority. It also presents the multi-principal AI agency construct, a function-by-ecosystem-role-by-autonomy
+  taxonomy, seven testable propositions, and a funnel reframed as a delegation gradient. Research
+  limitations/implications Contribution is conceptual; propositions and boundary conditions
+  (task type, stakes, AI literacy) need empirical validation. Practical implications Adoption
+  becomes calibrated delegation, requiring trust calibration, graduated autonomy, override
+  mechanisms, interest disclosure, and human-in-the-loop safeguards. Social implications Delegation
+  raises concerns about data governance, manipulation, autonomy, and accountability; multi-principal
+  mandates create fairness tensions, motivating corporate digital responsibility and regulatory
+  scrutiny.'
+authors:
+- Vinícius Andrade Brei
+- Ricardo Limongi
+- Carla Freitas Silveira Netto
+- Lucas Damasio
+organizations:
+- Pontifícia Universidade Católica do Paraná
+- Universidade Federal de Goiás
+- Universidade Federal do Rio Grande do Sul
+affiliations:
+  Vinícius Andrade Brei:
+  - Universidade Federal do Rio Grande do Sul
+  Ricardo Limongi:
+  - Universidade Federal de Goiás
+  Carla Freitas Silveira Netto:
+  - Pontifícia Universidade Católica do Paraná
+  Lucas Damasio:
+  - Pontifícia Universidade Católica do Paraná
+published_at: '2026-12-02'
+url: https://doi.org/10.1108/ftmkt-07-2026-0002
+doi: 10.1108/ftmkt-07-2026-0002
+openalex_id: W7241676577
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 13
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AI Agents vs. Agentic
+  AI: A Conceptual taxonomy, application; AIKernel Semantic DSL Compiler and Deterministic
+  Agent Execu; Agentic AI and the next intelligence explosion; Artificial Intelligence, Algorithmic
+  Pricing, and Collusion; Beyond the Sum: Unlocking AI Agents Potential Through Market; Chain-Of-Thought
+  Prompting Elicits Reasoning in Large Langua; Complacency and Bias in Human Use of Automation:
+  An Attentio; Deep reinforcement learning from human preferences; Distributing Accountability,
+  Not Capability: Phase Separatio; MetaGPT: Meta Programming for A Multi-Agent Collaborative
+  Fr; Training Language Models to Follow Instructions with Human F; Tree of Thoughts: Deliberate
+  Problem Solving with Large Lang. Scope scan by claude-opus-5: The work is explicitly about
+  transferring decision rights to machine agents and the accountability and alignment problems
+  that follow when one agent serves multiple principals, so removing the agent voids the findings
+  entirely. No exclusion-register line applies; this is not human collective decision-making
+  nor adjacent institutional background. What changes because agents hold authority: It frames
+  adoption as calibrated delegation of decision rights — specifying delegation depth/breadth,
+  graduated autonomy, override mechanisms, interest disclosure, and a multi-principal agency
+  construct — which directly shapes how a firm designs and is held accountable for agents
+  transacting on its and customers'' behalf. Unreviewed, like everything that has not been
+  through the review queue — and machine-admitted as well as machine-resolved, so the scope
+  judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-02'
+expansion_generation: 1

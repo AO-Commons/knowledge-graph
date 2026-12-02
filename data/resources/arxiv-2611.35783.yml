@@ -1,0 +1,60 @@
+id: resource:arxiv:2611.35783
+resource_type: preprint
+title: 'WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation'
+abstract: Single-prompt Large Language Model (LLM) inference works well for self-contained
+  queries, but generating complex, multi-part digital assets requires coordinated multi-agent
+  systems (MAS). Existing tools pull in two directions. Code-centric state graphs demand heavy
+  engineering and costly optimization. Open-ended harnesses and single-agent loops avoid that
+  cost, yet suffer from inconsistent runs, lossy handoffs, and poor visibility into progress.
+  As a remedy, this paper presents WeaveMX (Multi-agent eXecution), a declarative orchestration
+  layer for agent harnesses whose main contribution is the zero-code definition of structured
+  MAS in plain Markdown. Authors define orchestrators and isolated workers in partially predefined
+  Markdown files that pair natural-language instructions with file and parameter ports, written
+  by hand or from a brief. Dedicated skills guide agents through a predictable protocol, while
+  programmatic Model Context Protocol (MCP) tools isolate worker directories, check port contracts,
+  and track lifecycles in weave.md manifests. Declared port signatures induce cyclic workflow
+  graphs that unwind at runtime into acyclic provenance graphs under concurrent execution
+  and subset I/O, grounding static auditing and runtime checks. Because the LLM orchestrator
+  reasons over files and resumable sessions rather than a compiled state machine, WeaveMX
+  supports both batch runs and interactive human-AI workflows. Creators inspect live assets
+  in a zero-token filesystem UI, steer at review gates, and make cross-stage surgical edits
+  in natural language without pre-wired edges or checkpoint replay. WeaveMX supports Google
+  Antigravity (agy) app and IDE, VS Code, and Cursor out of the box, with setup notes for
+  Claude Code and Windsurf. Case studies in agy evaluate WeaveMX across rapid pipeline synthesis
+  and production-scale interactive asset generation.
+authors:
+- Martin Lukasiewycz
+published_at: '2026-11-26'
+url: https://arxiv.org/abs/2611.35783
+doi: 10.48550/arXiv.2611.35783
+arxiv_id: '2611.35783'
+openalex_id: W7241665698
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 12
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A Dynamic LLM-Powered Agent Network for Task-Oriented Agent ; AIKernel Semantic
+  DSL Compiler and Deterministic Agent Execu; AgentVerse: Facilitating Multi-Agent Collaboration
+  and Explo; CAMEL: Communicative Agents for "Mind" Exploration of Large ; Distributing Accountability,
+  Not Capability: Phase Separatio; Generative Agents: Interactive Simulacra of Human Behavior;
+  OpenHands: An Open Platform for AI Software Developers as Ge; Reflexion: language agents
+  with verbal reinforcement learnin; SWE-agent: Agent-Computer Interfaces Enable Automated
+  Softwa; Self-Refine: Iterative Refinement with Self-Feedback; Toolformer: Language Models
+  Can Teach Themselves to Use Tool; Voyager: An Open-Ended Embodied Agent with Large Language
+  Mo. Scope scan by claude-opus-5: This is a tooling/infrastructure paper about declarative
+  multi-agent pipelines for asset generation, not about organizations where agents hold operational
+  or decision authority, so it fails the scope test directly. But with 12 citing papers already
+  in the library it is load-bearing method precedent for how agent workflows are specified,
+  isolated and audited, which is exactly the section 15 pointer case rather than a refusal.
+  What changes because agents hold authority: Nothing about agent authority itself changes
+  — WeaveMX is an orchestration substrate for delegated task execution, though its port contracts,
+  provenance graphs and review gates are the plumbing on which auditability and human steering
+  of agent work are later built. Unreviewed, like everything that has not been through the
+  review queue — and machine-admitted as well as machine-resolved, so the scope judgment here
+  is a model''s until a person confirms it.'
+ingested_at: '2026-12-02'
+expansion_generation: 1
+is_borrowed_background: true

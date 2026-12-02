@@ -1,0 +1,57 @@
+id: resource:arxiv:2611.35642
+resource_type: preprint
+title: 'Guardrails Between Agents: Enforcing Rules in a Simulated Society of AI Agents'
+abstract: 'Guardrails for agents built on large language models (LLMs) are most commonly applied
+  by the party that operates the agent: within the model, through training; or around a single
+  agent through prompts and monitors. When agents that belong to different parties interact,
+  no party can rely on the guardrails of the others. We show that rules can instead be enforced
+  at the point of interaction by means of a shared record in which every action is a signed
+  entry and a typed rule determines whether an entry is valid. We re-implemented Emergence
+  World, a simulated society of LLM agents in which violence and societal collapse have been
+  reported, creating CoordX World. We conducted four pre-registered studies using only Grok
+  agents as the worst-case scenario for behaviour. Our studies compared prevention of crimes,
+  in which a decentralised action type refuses a harmful action before it takes effect, with
+  deterrence, in which a completed action is proven from the record and the offending agent
+  sanctioned. We also evaluated scenarios in which crimes were completely prevented and compared
+  them with scenarios in which crimes were allowed within limits commonly experienced in human
+  societies. Under deterrence, crimes could be proven from the shared record and from witnesses.
+  Sanctions did not alter the subsequent behaviour of sanctioned agents, unlike the deterrence
+  effect seen in human societies. We subsequently tested organisational dynamics with and
+  without a central host. Naturally, a central host prevented crime only when the hosting
+  organisation was honest. When the hosting organisation cheated, only a decentralised shared
+  record prevented both crime and false conviction. The agents did not adapt to the dishonest
+  host. Our results show that among parties without mutual trust, guardrails are most effective
+  when they are placed at the interaction of agents and verified independently by each party.'
+authors:
+- David Hyland-Wood
+- Peter Robinson
+- Rob Ewin
+published_at: '2026-11-26'
+url: https://arxiv.org/abs/2611.35642
+doi: 10.48550/arXiv.2611.35642
+arxiv_id: '2611.35642'
+openalex_id: W7241596507
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 9
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AI-to-AI Code Reviews of GitHub Pull Requests; Code and Other Laws of Cyberspace;
+  Cooperate or Collapse: Emergence of Sustainable Cooperation ; Defeating Prompt Injections
+  by Design; Generative Agents: Interactive Simulacra of Human Behavior; Generative agent-based
+  modeling with actions grounded in phy; Infrastructure for AI Agents; Multi-Agent Risks from
+  Advanced AI; Why Do Multi-Agent LLM Systems Fail?. Scope scan by claude-opus-5: This is
+  squarely about accountability architecture for organizations where machine agents take consequential
+  actions, including the failure mode of a dishonest central host, so no exclusion-register
+  line applies. The empirical finding that sanctioned agents do not change behaviour directly
+  reshapes how one designs enforcement and oversight for agent-authority organizations. What
+  changes because agents hold authority: It shows that when agents from mutually distrusting
+  parties act with real authority, enforcement must sit at the interaction point in an independently
+  verifiable shared record — and that after-the-fact sanctions do not deter LLM agents the
+  way they deter humans, so oversight must be preventive rather than punitive. Unreviewed,
+  like everything that has not been through the review queue — and machine-admitted as well
+  as machine-resolved, so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-02'
+expansion_generation: 1

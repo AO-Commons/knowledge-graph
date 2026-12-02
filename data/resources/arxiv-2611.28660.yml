@@ -1,0 +1,71 @@
+id: resource:arxiv:2611.28660
+resource_type: preprint
+title: 'Persuasion from Within: Model-Based Insider Attacks in Multi-Agent LLM Debate and
+  Consensus'
+abstract: 'Large language models (LLMs) are increasingly deployed in multi-agent systems for
+  collective decision-making, such as multi-agent debate and consensus games, in which agents
+  exchange messages and update their answers over multiple rounds and a resolution mechanism
+  aggregates them into a final outcome. Most multi-agent LLM frameworks assume that every
+  participant shares the system objective. In practice, however, a malicious agent can join
+  as a legitimate member of the group and persuade the other agents toward a hidden adversarial
+  goal. We formalize such attacks as a sequential decision-making problem in which the insider
+  seeks to degrade the utility of the collective outcome. We propose a model-based insider
+  attack that learns to persuade a group of agents: the insider first learns a world model
+  of the benign agents from offline trajectories and then uses it both to train a persuasion
+  policy and to plan its messages. In two case studies involving a numerical consensus game
+  and a multi-agent debate, the learned insider is the most effective and the stealthiest
+  attack we evaluate, outperforming both prompt-based and trained LLM persuaders from prior
+  work. The attack also transfers to other target models, larger groups, and unseen datasets,
+  and remains effective under existing Byzantine-resilience defenses. The learned insider
+  also enables a new defense: adversarially training benign agents on the attack data largely
+  removes both our attack and the strongest prior persuasion attack. These results show that
+  combining world models with reinforcement learning and planning is an effective route to
+  both attacking and hardening language-based multi-agent systems.'
+authors:
+- Bangyan Ju
+- Xiaolin Sun
+- Yibin Hu
+- Zizhan Zheng
+organizations:
+- Tulane University
+affiliations:
+  Bangyan Ju:
+  - Tulane University
+  Xiaolin Sun:
+  - Tulane University
+  Yibin Hu:
+  - Tulane University
+  Zizhan Zheng:
+  - Tulane University
+published_at: '2026-11-21'
+url: https://arxiv.org/abs/2611.28660
+doi: 10.48550/arXiv.2611.28660
+arxiv_id: '2611.28660'
+openalex_id: W7239356432
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 9
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AgentVerse: Facilitating Multi-Agent Collaboration and Explo; Agentic Misalignment:
+  How LLMs Could Be Insider Threats; CAMEL: Communicative Agents for "Mind" Exploration of
+  Large ; ChatEval: Towards Better LLM-based Evaluators through Multi-; Encouraging Divergent
+  Thinking in Large Language Models thro; Generative Agents: Interactive Simulacra of Human
+  Behavior; Improving Factuality and Reasoning in Language Models throug; Multi-Agent Collaboration
+  Mechanisms: A Survey of LLMs; TruthfulQA: Measuring How Models Mimic Human Falsehoods. Scope
+  scan by claude-opus-5: The resolution mechanism here is the organization''s decision authority
+  held entirely by machine agents, so insider manipulation of debate and consensus is directly
+  a question of operating and overseeing agentic decision-making, not human collective choice.
+  No exclusion-register line applies; the deliberative-democracy line explicitly concerns
+  human collective decision-making unchanged by machines, whereas this finding exists only
+  because the deliberators are models. What changes because agents hold authority: It shows
+  that when a group of machine agents aggregates its own deliberation into a binding collective
+  outcome, a single insider agent can learn a world model of its peers and steer the group''s
+  decision while evading Byzantine-resilience defenses — making adversarial-persuasion hardening
+  a required control for any agent-held decision procedure. Unreviewed, like everything that
+  has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-02'
+expansion_generation: 1

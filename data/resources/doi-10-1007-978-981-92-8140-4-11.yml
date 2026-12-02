@@ -1,0 +1,62 @@
+id: resource:doi:10-1007-978-981-92-8140-4-11
+resource_type: peer-reviewed-paper
+title: 'Beyond Which Model Wins: Capability Profiles and Failure Fingerprints of LLM Agents
+  in Multi-agent Games'
+authors:
+- Zhendong Li
+- Feimo Li
+- Min Chen
+- Tenghai Qiu
+- Zhiqiang Pu
+organizations:
+- Chinese Academy of Sciences
+- Institute of Automation
+- University of Chinese Academy of Sciences
+affiliations:
+  Zhendong Li:
+  - Chinese Academy of Sciences
+  - Institute of Automation
+  - University of Chinese Academy of Sciences
+  Feimo Li:
+  - Chinese Academy of Sciences
+  - Institute of Automation
+  Min Chen:
+  - Chinese Academy of Sciences
+  - Institute of Automation
+  - University of Chinese Academy of Sciences
+  Tenghai Qiu:
+  - Chinese Academy of Sciences
+  - Institute of Automation
+  Zhiqiang Pu:
+  - Chinese Academy of Sciences
+  - Institute of Automation
+  - University of Chinese Academy of Sciences
+published_at: '2026-11-26'
+url: https://doi.org/10.1007/978-981-92-8140-4_11
+doi: 10.1007/978-981-92-8140-4_11
+openalex_id: W7239816842
+is_open_access: false
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 9
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AI Supported Degradation of the Self Concept: A Theoretical ; AI-to-AI Code Reviews
+  of GitHub Pull Requests; AIKernel Semantic DSL Compiler and Deterministic Agent Execu; AgentBench:
+  Evaluating LLMs as Agents; Generative Agents: Interactive Simulacra of Human Behavior; Human-level
+  play in the game of Diplomacy by combining langu; MetaGPT: Meta Programming for A Multi-Agent
+  Collaborative Fr; Playing repeated games with large language models; Why Do Multi-Agent
+  LLM Systems Fail?. Scope scan by claude-opus-5: This is an evaluation/benchmarking contribution
+  about multi-agent LLM behaviour, closely analogous to Melting Pot, which the library holds
+  as a section 15 pointer rather than ingesting. It is load-bearing for the field (nine library
+  papers cite it) but says nothing about organizations in which agents hold operational or
+  decision authority. What changes because agents hold authority: Nothing directly — it characterises
+  per-model capability and failure profiles of LLM agents in game settings rather than how
+  authority is delegated or overseen, though its failure taxonomy is the kind of evidence
+  an operator would draw on when selecting and monitoring agents. Unreviewed, like everything
+  that has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-02'
+expansion_generation: 1
+is_borrowed_background: true

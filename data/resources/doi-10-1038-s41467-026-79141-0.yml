@@ -1,0 +1,64 @@
+id: resource:doi:10-1038-s41467-026-79141-0
+resource_type: peer-reviewed-paper
+title: 'Patchwork AGI: a safety framework'
+abstract: AI safety research has focused on safeguarding individual systems, assuming an eventual
+  monolithic artificial general intelligence (AGI) or artificial superintelligence (ASI).
+  Yet, capabilities may also emerge from the collective intelligence achieved through coordination
+  in multi-agent systems. We argue this patchwork AGI hypothesis is plausible, underexplored,
+  and urgent given the rapid deployment of advanced AI agents capable of tool use, communication,
+  and collaboration. We propose a framework for patchwork AGI safety that moves beyond evaluating
+  individual agents, centring instead on the governance of agentic ecosystems through robust
+  mechanisms, detection infrastructure, containment protocols, and accountability structures
+  to mitigate risks.
+authors:
+- Nenad Tomašev
+- Matija Franklin
+- Julian Jacobs
+- Sébastien Krier
+- Simon Osindero
+organizations:
+- Google DeepMind
+affiliations:
+  Nenad Tomašev:
+  - Google DeepMind
+  Matija Franklin:
+  - Google DeepMind
+  Julian Jacobs:
+  - Google DeepMind
+  Sébastien Krier:
+  - Google DeepMind
+  Simon Osindero:
+  - Google DeepMind
+published_at: '2026-11-30'
+url: https://doi.org/10.1038/s41467-026-79141-0
+doi: 10.1038/s41467-026-79141-0
+openalex_id: W4417531168
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 22
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AI Alignment: A Comprehensive Survey; AI-to-AI Code Reviews of GitHub Pull Requests;
+  AgentVerse: Facilitating Multi-Agent Collaboration and Explo; Agentic profiles for effective
+  AI governance; An Economy of AI Agents; Artificial Intelligence, Algorithmic Pricing, and
+  Collusion; Deep reinforcement learning from human preferences; Governing AI Agents; Infrastructure
+  for AI Agents; Learning to summarize from human feedback; Lessons from complex systems science
+  for AI governance; Levels of AGI for Operationalizing Progress on the Path to A; Multi-Agent
+  Collaboration Mechanisms: A Survey of LLMs; Multi-Agent Risks from Advanced AI; Not What
+  You''ve Signed Up For: Compromising Real-World LLM-I; Open Problems in Cooperative AI; Regulating
+  advanced artificial agents; The Ethics of Advanced AI Assistants; Training Language Models
+  to Follow Instructions with Human F; Training a Helpful and Harmless Assistant with Reinforcement;
+  Virtual Agent Economies; Visibility into AI Agents. Scope scan by claude-opus-5: The work
+  is directly about designing accountability and containment for ecosystems of acting agents,
+  which is the core of the scope test rather than an adjacent institution. No exclusion-register
+  line applies; it is not human collective decision theory and removing the machine agents
+  voids the entire argument. What changes because agents hold authority: It reframes oversight
+  from per-agent evaluation to governance of the agent collective — detection, containment,
+  and accountability structures for capabilities that emerge only from coordination among
+  agents holding operational authority. Unreviewed, like everything that has not been through
+  the review queue — and machine-admitted as well as machine-resolved, so the scope judgment
+  here is a model''s until a person confirms it.'
+ingested_at: '2026-12-02'
+expansion_generation: 1

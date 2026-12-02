@@ -1,0 +1,83 @@
+id: resource:doi:10-1145-3863973
+resource_type: peer-reviewed-paper
+title: A Survey on Large Language Model-Based Game Agents
+abstract: 'Game environments provide rich, controllable settings that simulate many aspects
+  of real-world complexity. As such, game agents offer a valuable testbed for exploring capabilities
+  relevant to Artificial General Intelligence [145]. Recently, the emergence of Large Language
+  Models (LLMs) provides new opportunities to endow these agents with generalizable reasoning,
+  memory, and adaptability in complex game environments. This survey offers an up-to-date
+  review of LLM-based game agents (LLMGAs) through a unified reference architecture. At the
+  single-agent level, we synthesize existing studies around three core components: memory,
+  reasoning, and perception–action interfaces, which jointly characterize how language enables
+  agents to perceive, think, and act. At the multi-agent level, we outline how communication
+  protocols and organizational models support coordination, role differentiation, and large-scale
+  social behaviors. To contextualize these designs, we introduce a challenge-centered taxonomy
+  linking six major game genres to their dominant agent requirements, from low-latency response
+  in action games to open-ended goal formation in sandbox worlds. An extended version is available
+  at https://arxiv.org/abs/2404.02039, with a curated list of related papers continuously
+  updated at https://github.com/git-disl/awesome-LLM-game-agent-papers.'
+authors:
+- Sihao Hu
+- Tiansheng Huang
+- Gaowen Liu
+- Ramana Rao Kompella
+- Fatih İlhan
+- Selim Furkan Tekin
+- Yichang Xu
+- Yahn Zachary
+- Ling Liu
+organizations:
+- Cisco Systems
+- Georgia Institute of Technology
+affiliations:
+  Sihao Hu:
+  - Georgia Institute of Technology
+  Tiansheng Huang:
+  - Georgia Institute of Technology
+  Gaowen Liu:
+  - Cisco Systems
+  Fatih İlhan:
+  - Georgia Institute of Technology
+  Selim Furkan Tekin:
+  - Georgia Institute of Technology
+  Yichang Xu:
+  - Georgia Institute of Technology
+  Yahn Zachary:
+  - Georgia Institute of Technology
+  Ling Liu:
+  - Georgia Institute of Technology
+published_at: '2026-11-24'
+url: https://doi.org/10.1145/3863973
+doi: 10.1145/3863973
+openalex_id: W4393942320
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 18
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; ALFWorld: Aligning Text
+  and Embodied Environments for Intera; Cognitive Architectures for Language Agents; Cooperation
+  on the Fly: Exploring Language Agents for Ad Hoc; Deep reinforcement learning from human
+  preferences; ExpeL: LLM Agents Are Experiential Learners; Generative Agents: Interactive
+  Simulacra of Human Behavior; Human-level play in the game of Diplomacy by combining langu;
+  LLaMA: Open and Efficient Foundation Language Models; Large Language Models Are Zero-Shot
+  Reasoners; Large language models empowered agent-based modeling and sim; On the Utility
+  of Learning about Humans for Human-AI Coordin; Reflexion: language agents with verbal reinforcement
+  learnin; Scaling Large Language Model-based Multi-Agent Collaboration; Self-Refine: Iterative
+  Refinement with Self-Feedback; Training Language Models to Follow Instructions with Human
+  F; Tree of Thoughts: Deliberate Problem Solving with Large Lang; Voyager: An Open-Ended
+  Embodied Agent with Large Language Mo. Scope scan by claude-opus-5: This is a capability/architecture
+  survey anchored in game testbeds, akin to how Melting Pot is held as a section 15 pointer:
+  load-bearing as evaluation and coordination precedent but not itself about delegated machine
+  authority. Heavy citation by library papers reflects its role as shared background, not
+  scope. What changes because agents hold authority: Nothing directly — it surveys agent architectures
+  and multi-agent coordination in game environments rather than organizations where agents
+  hold operational authority, though its multi-agent organizational-model and communication-protocol
+  sections are the testbed literature the field builds on. Unreviewed, like everything that
+  has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-02'
+expansion_generation: 1
+is_borrowed_background: true

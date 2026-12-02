@@ -2480,18 +2480,18 @@ refused:
   first_refused_on: '2026-09-22'
 - key: doi:10.1002/widm.70143
   generation: 2
-  support: 15
+  support: 11
   cited_by: []
-  reasoning: 'This is a generic capability survey, the kind of foundational-method citation the
-    brief explicitly warns is cited by our papers without belonging; it is not load-bearing for
-    organizational design the way an agent evaluation suite like Melting Pot is. Broad LLM taxonomy
-    is background to all of AI, not specifically to agentic organizations, so even a section 15
-    pointer would be unselective. What changes because agents hold authority: Nothing — a general
-    NLP survey of LLM architectures, training and evaluation says nothing about organizations where
-    agents hold operational or decision authority.'
+  reasoning: 'This is a broad methods survey of LLM technique taxonomy, not about agents acting
+    with authority, and it is too generic to be load-bearing background for organizational design
+    (comparable to the ''optimization, neural architectures and game theory generally'' citations
+    the brief warns about). Heavy citation reflects its use as a generic reference, not its relevance
+    to agentic organizations. What changes because agents hold authority: Nothing — a general NLP
+    survey of LLM architectures, training and evaluation says nothing about how agents hold or exercise
+    organizational authority.'
   judged_by: claude-opus-5
-  refused_on: '2026-11-24'
-  times_refused: 1
+  refused_on: '2026-12-02'
+  times_refused: 2
   first_refused_on: '2026-11-24'
 - key: doi:10.1007/978-0-387-39940-9_923
   generation: 1
@@ -5002,6 +5002,22 @@ refused:
   refused_on: '2026-10-20'
   times_refused: 2
   first_refused_on: '2026-10-13'
+- key: doi:10.63090/ejair/3139.7336.0011
+  generation: 2
+  support: 10
+  cited_by: []
+  reasoning: 'This is general AI capability research (perception-language grounding, architectures,
+    data scale, caption metrics), the same category as the ''optimization, neural architectures
+    and game theory'' that the prompt says citation volume does not redeem. It is not load-bearing
+    infrastructure for studying agent-authority organizations either — no evaluation suite, governance
+    method, or accountability mechanism the field builds on — so it is a refusal rather than a section
+    15 pointer. What changes because agents hold authority: Nothing — it concerns whether a system''s
+    language is anchored in its own perception and actions, which is a capability question about
+    single embodied models, not about how authority is delegated, exercised, or audited in an organization.'
+  judged_by: claude-opus-5
+  refused_on: '2026-12-02'
+  times_refused: 1
+  first_refused_on: '2026-12-02'
 - key: doi:10.63585/vlqv1532
   generation: 1
   support: 4

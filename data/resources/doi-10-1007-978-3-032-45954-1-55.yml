@@ -1,0 +1,56 @@
+id: resource:doi:10-1007-978-3-032-45954-1-55
+resource_type: peer-reviewed-paper
+title: 'From Pixels to Structured Interaction: An Industrial Study of MCP-Driven LLM Agents
+  for UI Test Automation'
+authors:
+- Abdullah Ashraf
+- M. Sami
+- Jussi Rasku
+- Lassi Niemistö
+- Pekka Abrahamsson
+organizations:
+- Tampere University
+- Wapice (Finland)
+affiliations:
+  Abdullah Ashraf:
+  - Tampere University
+  - Wapice (Finland)
+  M. Sami:
+  - Tampere University
+  Jussi Rasku:
+  - Tampere University
+  Lassi Niemistö:
+  - Wapice (Finland)
+  Pekka Abrahamsson:
+  - Tampere University
+published_at: '2026-11-28'
+url: https://doi.org/10.1007/978-3-032-45954-1_55
+doi: 10.1007/978-3-032-45954-1_55
+openalex_id: W7240929975
+is_open_access: false
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 2 by citation expansion: cites 11
+  records already held, which is at or above the threshold of 3 for this generation. Connected
+  records: AIKernel Semantic DSL Compiler and Deterministic Agent Execu; AgentBench: Evaluating
+  LLMs as Agents; Distributing Accountability, Not Capability: Phase Separatio; GPT-4 Technical
+  Report; Language Models are Few-Shot Learners; Magentic-One: A Generalist Multi-Agent System
+  for Solving Co; Mind2Web: Towards a Generalist Agent for the Web; OSWorld: Benchmarking
+  Multimodal Agents for Open-Ended Tasks; Toolformer: Language Models Can Teach Themselves
+  to Use Tool; VisualWebArena: Evaluating Multimodal Agents on Realistic Vi; WebVoyager: Building
+  an End-to-End Web Agent with Large Mult. Scope scan by claude-opus-5: The paper is an application
+  study of agent tooling in software QA, with no organizational decision rights, accountability,
+  or oversight content, so it fails the scope test outright. It is nonetheless load-bearing
+  infrastructure evidence that multiple library papers build on when arguing how agents should
+  be given structured, auditable action channels, which fits the section 15 pointer role rather
+  than refusal. What changes because agents hold authority: Nothing about agent authority
+  changes — it reports how structured tool interfaces (MCP) rather than pixel-level control
+  affect LLM agent reliability on an industrial task, which is substrate evidence for how
+  operational capability is granted to agents, not a finding about delegated authority. Unreviewed,
+  like everything that has not been through the review queue — and machine-admitted as well
+  as machine-resolved, so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-02'
+expansion_generation: 2
+is_borrowed_background: true

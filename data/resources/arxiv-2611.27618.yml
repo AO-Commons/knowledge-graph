@@ -1,0 +1,57 @@
+id: resource:arxiv:2611.27618
+resource_type: preprint
+title: 'Potential emergence in LLM agents: a statistical physics perspective'
+abstract: 'There has been significant recent interest in understanding the behaviour of LLM
+  agents from the perspective of human preferences or corpus statistics. In this paper we
+  propose agent states as intermediate variables through which post-training can be measured
+  and predicted. From a statistical physics perspective, we study the emergence of a global
+  potential which governs the transition of state in LLM agent reasoning. We introduce a partition
+  function to model the ideal KL-regularised transition distribution and track potential structure,
+  mean reward and state entropy. We demonstrate our approach in two Qwen3.5-9B tasks: safety-test
+  selection and physics-reasoning auditing. We observe that the potential structure strengthens
+  during post-training as predicted from our framework, while joint changes in reward and
+  state entropy provide consistency evidence. States thus provide a quantitative description
+  of how post-training organises agent behaviour.'
+authors:
+- Zhuo-Yang Song
+- Hua Xing Zhu
+organizations:
+- Peking University
+affiliations:
+  Zhuo-Yang Song:
+  - Peking University
+  Hua Xing Zhu:
+  - Peking University
+published_at: '2026-11-20'
+url: https://arxiv.org/abs/2611.27618
+doi: 10.48550/arXiv.2611.27618
+arxiv_id: '2611.27618'
+openalex_id: W7238835512
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 13
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AI Agents vs. Agentic
+  AI: A Conceptual taxonomy, application; AI-to-AI Code Reviews of GitHub Pull Requests; Deep
+  reinforcement learning from human preferences; Emergent Abilities of Large Language Models;
+  Generative Agents: Interactive Simulacra of Human Behavior; Large Language Models Are Zero-Shot
+  Reasoners; Learning to summarize from human feedback; The Rise and Potential of Large Language
+  Model Based Agents:; Toolformer: Language Models Can Teach Themselves to Use Tool; Training
+  a Helpful and Harmless Assistant with Reinforcement; Tree of Thoughts: Deliberate Problem
+  Solving with Large Lang; Voyager: An Open-Ended Embodied Agent with Large Language Mo. Scope
+  scan by claude-opus-5: This is a statistical-physics method for characterising LLM agent
+  state dynamics under post-training — a foundational measurement technique the field builds
+  on rather than a study of organizations where agents hold authority. Heavy citation by library
+  papers plus its potential role in agent-behaviour prediction makes it a section 15 pointer
+  rather than a refusal. What changes because agents hold authority: Nothing directly about
+  agent-authority organizations changes; it offers a measurement apparatus for how post-training
+  organises an agent''s internal state, which could underpin predictive oversight of delegated
+  agents but says nothing about authority, delegation or accountability. Unreviewed, like
+  everything that has not been through the review queue — and machine-admitted as well as
+  machine-resolved, so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-02'
+expansion_generation: 1
+is_borrowed_background: true
