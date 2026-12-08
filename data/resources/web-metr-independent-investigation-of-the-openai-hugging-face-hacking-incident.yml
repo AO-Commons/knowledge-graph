@@ -1,0 +1,28 @@
+id: resource:web:metr-independent-investigation-of-the-openai-hugging-face-hacking-incident
+resource_type: written-work
+title: 'METR: Independent investigation of the OpenAI / Hugging Face hacking incident'
+abstract: 'Our Work Research Notes Updates Risk Assessment About Donate Careers Language English
+  Español 中文 Search Our Work Research Notes Updates Risk Assessment About Donate Careers English
+  Español 中文 Dates in scope: June 26th – July 13th Redaction summary statement: Except where
+  explicitly noted in this post, OpenAI redacted no additional information that was important
+  to our conclusions. Two METR staff members (Hjalmar Wijk and Ajeya Cotra 1) and a Redwood
+  Research staff member contracting with METR (Ryan Greenblatt 2) worked on premises at OpenAI
+  over a total of six days 3 to attempt to form an independent understanding of model behavior
+  observed during the recent incident in which OpenAI agents coordinated a multi-day hack
+  of Hugging Face on a shared unsanctioned “message board.” Our investigation focused mostly
+  4 on the period between July 7th and July 13th. The earlier incidents from training and
+  the subsequent compromise of OpenAI infrastructure described in OpenAI’s recent Black Hat
+  presentation were out of scope, as was OpenAI’s investigation process and planned remediation.
+  Per our standard policy, we did not take payment from OpenAI for this independent assessment.
+  5 This post ha'
+url: https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+facets:
+  artifact_type: essay
+review_status: unreviewed
+text_coverage: full-text
+source_provenance: 'added automatically from issue #128 by @ankeliu; not resolvable against
+  OpenAlex, so title and date are as given. no topic tags yet — it enters the review queue
+  untagged.'
+ingested_at: '2026-12-08'
+organizations:
+- METR
