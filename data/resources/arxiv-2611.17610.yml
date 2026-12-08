@@ -1,0 +1,40 @@
+id: resource:arxiv:2611.17610
+resource_type: preprint
+title: 'PACE: More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling,
+  and Test-Time Compute in Multi-Agent LLMs'
+abstract: 'Multi-agent language model evaluations often compare a communicating system with
+  a single greedy pass, which confounds coordination with extra samples and test-time compute.
+  We introduce Parity-Aware Compute Evaluation (PACE): a six-dimensional resource vector,
+  four baseline categories, and a directional rule that credits a gain only against a baseline
+  using at least as much of the declared resources and rules a gain out against any baseline
+  using no more. We audit 9 published studies. Across the 72 deduplicated baseline cells that
+  report both a greedy and a sampled baseline, the sampling gap, by which the sampled baseline
+  lowers the multi-agent difference, averages -0.036 with studies weighted equally (negative
+  in 64 cells), and 53 of the 123 paired contrasts that beat a greedy pass become nonpositive
+  against the sampled baseline. Against sampled or budget-matched baselines the mean difference
+  is -0.042; all eight Category B/C study means are negative and the one Category D study
+  is positive. In a controlled experiment with an open-weight model, debate and mixture-of-agents
+  do not clear the equal-token self-consistency frontier on MMLU-Pro (debate -0.015); on Hidden
+  Profile, split-view debate exceeds a lower-budget pool yet trails content-mismatched placebo
+  and four-choice chance. We release a seven-item checklist, an evaluation card, and command-line
+  utilities.'
+authors:
+- Seyed Mahmoud Sajjadi Mohammadabadi
+organizations:
+- University of Nevada, Reno
+affiliations:
+  Seyed Mahmoud Sajjadi Mohammadabadi:
+  - University of Nevada, Reno
+published_at: '2026-11-13'
+url: https://arxiv.org/abs/2611.17610
+doi: 10.48550/arXiv.2611.17610
+arxiv_id: '2611.17610'
+openalex_id: W7233915691
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #114 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-08'
