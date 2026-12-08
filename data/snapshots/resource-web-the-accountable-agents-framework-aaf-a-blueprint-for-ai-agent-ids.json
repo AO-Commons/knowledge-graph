@@ -1,0 +1,14 @@
+{
+ "resource_id": "resource:web:the-accountable-agents-framework-aaf-a-blueprint-for-ai-agent-ids",
+ "url": "https://www.accountableagents.ai/paper.pdf",
+ "title": "The Accountable Agents Framework (AAF): A Blueprint for AI Agent IDs",
+ "retrieved_on": "2026-12-08",
+ "sha256": "f5c380445421b362373e4d12a5a70c54c3dbe5f1066e23af431f5710e30717f4",
+ "sections": [
+  {
+   "kind": "abstract",
+   "heading": "Abstract",
+   "text": "AI agents are becoming ubiquitous online, but there is no reliable way to identify who is responsible for their actions. This creates an accountability gap and increases hesitation around agent adoption in the economy and society. To help address this challenge, we introduce the Accountable Agents Framework (AAF), a protocol-agnostic framework that uses privacy-preserving IDs to link agents to their principals, such as a legal person. Directories verify principals’ identities and issue IDs, allowing agents to make verifiable claims about themselves as they transact. IDs are pseudonymous, revealing nothing about agents on their own, but if an agent causes harm, directories can deanonymize its principal according to an established process. Services can then more safely engage in transactions with agents that present a verified ID, since harm caused by such agents can be more reliably traced back to their principal. This paper specifies requirements an effective agent ID system should meet, and discusses how accountability infrastructure can help integrate agents into society."
+  }
+ ]
+}
