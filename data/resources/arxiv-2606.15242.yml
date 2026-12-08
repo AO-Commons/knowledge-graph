@@ -1,0 +1,59 @@
+id: resource:arxiv:2606.15242
+resource_type: preprint
+title: 'Benign in Isolation, Harmful in Composition: Security Risks in Agent Skill Ecosystems'
+abstract: 'Skills are becoming the capability layer through which LLM agents turn plans into
+  actions, but their use introduces security risks such as data leakage, unauthorized operations,
+  and tool misuse. Existing vetting usually evaluates each skill in isolation, while real
+  agent tasks often invoke multiple skills in a shared execution context. This creates Skill
+  Composition Risk (SCR): a skill that appears benign alone can become harmful when its outputs,
+  trust signals, authorization cues, or side effects influence later invocations along an
+  activated path. We introduce SCR-Bench to evaluate this risk in controlled, sandboxed skill
+  environments. Rather than relying only on textual intent or surface behavior, SCR-Bench
+  records downstream state changes and path-level outcomes across composed skill executions.
+  It contains three sub-benchmarks: SCR-CapFlow for capability-flow composition, SCR-TrustLift
+  for trust-transfer composition, and SCR-AuthBlur for authorization-confusion composition.
+  Across SCR-Bench, composed paths expose risks that are largely absent under isolated evaluation.
+  In SCR-CapFlow, attack success rate reaches 33.6 percent under composition, compared with
+  near-zero isolated baselines. In SCR-TrustLift, attack success rate exceeds 96.5 percent
+  on four of five backends. In SCR-AuthBlur, the risky-approval rate increases by 71.8 percent
+  relative to the L0 isolated baseline under the L1 context setting. These results show that
+  agent skill security should be assessed at the level of activated paths rather than isolated
+  artifacts. SCR and SCR-Bench provide a foundation for path-aware risk evaluation and defense
+  in LLM agent skill ecosystems. Benchmark: https://github.com/saint-viperx/SCR_Bench.'
+authors:
+- Yi Xie
+- Jiawei Du
+- Yu Cheng
+- Jiuan Zhou
+- Zhaoxia Yin
+organizations:
+- A*STAR Research Entities
+- Agency for Science, Technology and Research
+- East China Normal University
+- Shanghai Innovation Institute
+affiliations:
+  Y Xie:
+  - East China Normal University
+  Jiawei Du:
+  - Agency for Science, Technology and Research
+  - A*STAR Research Entities
+  Yu Cheng:
+  - Shanghai Innovation Institute
+  - East China Normal University
+  Jiuan Zhou:
+  - East China Normal University
+  Zhaoxia Yin:
+  - East China Normal University
+published_at: '2026-06-13'
+url: https://arxiv.org/abs/2606.15242
+doi: 10.48550/arXiv.2606.15242
+arxiv_id: '2606.15242'
+openalex_id: W7164930602
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #123 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-08'
