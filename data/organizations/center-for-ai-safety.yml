@@ -1,0 +1,9 @@
+id: org:center-for-ai-safety
+name: Center for AI Safety
+aliases: [CAIS]
+organization_type: nonprofit
+roles: [research]
+city: San Francisco
+country: United States
+website: https://safe.ai
+source_provenance: added by hand, 2026-12-08, as the lead organization of the Accountable Agents Framework (accountableagents.ai, which links to safe.ai)

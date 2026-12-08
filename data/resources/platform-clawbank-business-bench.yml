@@ -1,10 +1,9 @@
 id: resource:platform:clawbank-business-bench
 resource_type: evaluation-suite
 title: ClawBank Business Bench
-description: A simulated AI SaaS company that starts with $1M and runs for 500 simulated days, scored on final cash. It
-  evaluates the company harness (memory, decision cadence, spending limits) around a model rather than the model alone, with
-  an open reference harness and a public results board.
+description: 'A simulated AI SaaS company that starts with $1M and runs for 500 days, scored on final cash. It tests the harness around a model, its memory, decision cadence and spending limits, with an open reference harness.'
 url: https://bench.clawbank.co
+published_at: '2026-08-01'
 organizations:
 - ClawBank
 taxonomy_topics:
@@ -19,6 +18,6 @@ facets:
   temporal_relevance: current
   applicability: directly-actionable
 source_provenance: added by hand, 2026-11-03, from bench.clawbank.co and github.com/ClawBank-co/reference-company-harness.
-  Taxonomy tags are a first pass, as for the seed corpus's deployments and evaluations, and not reviewed.
+  Taxonomy tags are a first pass, as for the seed corpus's deployments and evaluations, and not reviewed. Release month (published_at, August 2026; the day is not known and is set to the 1st) added by hand on 2026-12-08 from the AO Commons team; bench.clawbank.co itself gives no date. Description shortened by hand on 2026-12-08 to the length the aocommons.org/build panels share.
 ingested_at: '2026-11-03'
 review_status: unreviewed

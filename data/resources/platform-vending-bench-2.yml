@@ -4,6 +4,7 @@ title: Vending-Bench 2
 description: A simulated vending-machine business run by a model for a year, scored on its bank balance at the end,
   long-horizon coherence in running a business. Successor to Vending-Bench, which is deprecated.
 url: https://andonlabs.com/evals/vending-bench-2
+published_at: '2025-11-18'
 organizations:
 - Andon Labs
 taxonomy_topics:
@@ -17,6 +18,6 @@ facets:
   temporal_relevance: current
   applicability: directly-actionable
 source_provenance: added by hand, 2026-10-26, from andonlabs.com/evals/vending-bench-2. Taxonomy tags are a first pass, as for
-  the seed corpus's deployments and evaluations, and not reviewed.
+  the seed corpus's deployments and evaluations, and not reviewed. Release date (published_at) added by hand on 2026-12-08, from its release on 18 November 2025, as reported by epoch.ai/benchmarks/vending-bench-2 and NYU Shanghai RITS; the page's citation gives 2025.
 ingested_at: '2026-10-26'
 review_status: unreviewed

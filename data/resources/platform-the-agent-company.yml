@@ -5,6 +5,7 @@ description: A simulated software company in which agents work as employees on p
   engineering, HR, finance and administration, with a public leaderboard. The paper is
   resource:arxiv:2412.14161.
 url: https://the-agent-company.com
+published_at: '2024-12-18'
 organizations:
 - Carnegie Mellon University
 taxonomy_topics:
@@ -18,6 +19,6 @@ facets:
   temporal_relevance: current
   applicability: directly-actionable
 source_provenance: added by hand, 2026-10-26, from the-agent-company.com and epoch.ai/benchmarks/the-agent-company. Taxonomy tags are a first pass, as for
-  the seed corpus's deployments and evaluations, and not reviewed.
+  the seed corpus's deployments and evaluations, and not reviewed. Release date (published_at) added by hand on 2026-12-08, from the paper's arXiv submission, 2412.14161, 18 December 2024.
 ingested_at: '2026-10-26'
 review_status: unreviewed

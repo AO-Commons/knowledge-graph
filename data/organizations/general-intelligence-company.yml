@@ -1,0 +1,9 @@
+id: org:general-intelligence-company
+name: The General Intelligence Company of New York
+aliases: [General Intelligence Company]
+organization_type: company
+roles: [deployment, infrastructure]
+city: New York
+country: United States
+website: https://cofounder.co
+source_provenance: added by hand, 2026-12-08, from cofounder.co (the company named in the site's footer), which makes Cofounder and runs the companies on its live feed
