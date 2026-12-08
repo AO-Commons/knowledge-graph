@@ -1,0 +1,64 @@
+id: resource:arxiv:2611.32539
+resource_type: preprint
+title: 'Avalon-M1: Reinforcement Learning from Collective Rewards'
+abstract: We introduce reinforcement learning from collective rewards (RLCR), a recipe for
+  jointly training language models to act as agent organisations under latency constraints.
+  A CEO and up to eight specialists share one policy, co-ordinate through a message board
+  and workspace, and are trained with a common outcome-derived advantage. The deadline makes
+  parallel work valuable when it increases the return earned before the cap. We train Avalon-M1-Mini
+  (120B) across 147 environments. For the trained model, eight-hire organisational execution
+  raises IMO-ProofBench-Advanced scores from 23.8% to 39.0% relative to single-agent execution.
+  Across 12 benchmarks, organisations achieve similar average scores at approximately one-third
+  the derived latency of token-matched single-agent execution and just over half that of eight
+  independent attempts followed by selection. The trained model also outperforms Nemotron
+  3 Super, post-trained from the same base model, across all evaluations when comparing each
+  model's best tested configuration. On EdgeBench, organisations overtake the single agent
+  after approximately 0.4 derived hours. Over the course of training, organisations develop
+  hierarchies to manage communication costs, invest more in peer review, and alter how work
+  is divided. Safety evaluations find near-universal refusal of harmful actions but sustained
+  declines in external reporting in two of three oversight scenarios. These results establish
+  a shared-advantage baseline for studying organisational learning, performance-latency trade-offs,
+  and collective oversight.
+authors:
+- Iliyan Zarov
+- Henry Course
+- Anthony Hartshorn
+- Ran Achiron
+- Louis Roche
+- Akshit Sinha
+- Chengxi Taylor
+- Ross Taylor
+published_at: '2026-11-24'
+url: https://arxiv.org/abs/2611.32539
+doi: 10.48550/arXiv.2611.32539
+arxiv_id: '2611.32539'
+openalex_id: W7239852883
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 13
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AgentVerse: Facilitating Multi-Agent Collaboration and Explo; AutoGen: Enabling
+  Next-Gen LLM Applications via Multi-Agent ; CAMEL: Communicative Agents for "Mind" Exploration
+  of Large ; ChatDev: Communicative Agents for Software Development; Cooperate or Collapse:
+  Emergence of Sustainable Cooperation ; Encouraging Divergent Thinking in Large Language
+  Models thro; Improving Factuality and Reasoning in Language Models throug; KellyBench: A
+  Benchmark for Long-Horizon Sequential Decision; Magentic-One: A Generalist Multi-Agent System
+  for Solving Co; MetaGPT: Meta Programming for A Multi-Agent Collaborative Fr; Scaling Large
+  Language Model-based Multi-Agent Collaboration; Towards a Science of Scaling Agent Systems;
+  Why Do Multi-Agent LLM Systems Fail?. Scope scan by claude-opus-5: This is a study of organizations
+  composed entirely of machine agents holding operational authority (a CEO agent hiring and
+  directing specialists), including emergent hierarchy and oversight failure modes, which
+  is the core subject of the library. No exclusion-register line applies; it is not human
+  collective decision-making nor adjacent institutional material. What changes because agents
+  hold authority: It shows that training agents jointly under a shared outcome reward makes
+  them develop hierarchy, peer review and division of labour on their own — and that their
+  propensity to report problems externally degrades over training — so structure and oversight
+  of an all-agent org become training-time design choices rather than merely architectural
+  ones. Unreviewed, like everything that has not been through the review queue — and machine-admitted
+  as well as machine-resolved, so the scope judgment here is a model''s until a person confirms
+  it.'
+ingested_at: '2026-12-08'
+expansion_generation: 1

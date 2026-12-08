@@ -1,0 +1,97 @@
+id: resource:arxiv:2612.01122
+resource_type: preprint
+title: 'HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?'
+abstract: Large language models are increasingly deployed as general-purpose assistants to
+  fulfill everyday user requests across applications and services. As their performance on
+  individual tasks improves, a central question is whether agents can reliably complete entire
+  everyday projects without further human intervention. We introduce HandsOffBench, a benchmark
+  comprising 32 everyday projects in a dynamic simulated world featuring 70 web applications,
+  194 stateful services, and code execution environments. Collected from individuals with
+  diverse backgrounds, these projects require coordinating multiple subtasks across applications
+  and services. Each project is adapted into an executable task with carefully designed subtask
+  dependencies grounded in its practical requirements. These dependencies link later stages
+  to earlier decisions, computed values, and generated artifacts, creating extended workflows
+  whose execution can span thousands of steps. State checkers and rubric-based verifiers jointly
+  assess subtask outcomes from the final environment state and generated artifacts, using
+  an average of 195 scoring criteria per project. We evaluate a diverse set of frontier models
+  covering different families, using both a minimal scaffold and widely used agent harnesses.
+  The strongest evaluated model fully completes only 31.5% of subtasks with the minimal scaffold
+  and 38.5% with harness support, and no configuration completes an entire project. To isolate
+  the effect of execution horizon, we evaluate a subset of subtasks under identical scoring
+  criteria and find substantially worse performance within complete projects than in isolation.
+  These findings highlight the gap between subtask competence and reliable end-to-end completion
+  of everyday projects, positioning HandsOffBench as a testbed for advancing model capabilities
+  and agent harness design.
+authors:
+- Yuxin Chen
+- Zhengzhou Cai
+- Yi Zhang
+- Ziang Ye
+- Yaorui Shi
+- Mayongyi Jin
+- Yaqi Huo
+- Fan Wu
+- An Wang
+- Hansi Yang
+- Xi Su
+- Yueqing Sun
+- Xierui Song
+- Xiang Wang
+- An Zhang
+- Tat-Seng Chua
+organizations:
+- National University of Singapore
+- Peking University
+- University of Science and Technology of China
+affiliations:
+  Yuxin Chen:
+  - National University of Singapore
+  Zhengzhou Cai:
+  - University of Science and Technology of China
+  Yi Zhang:
+  - University of Science and Technology of China
+  Ziang Ye:
+  - University of Science and Technology of China
+  Yaorui Shi:
+  - University of Science and Technology of China
+  Mayongyi Jin:
+  - Peking University
+  Xiang Wang:
+  - University of Science and Technology of China
+  An Zhang:
+  - University of Science and Technology of China
+  Tat‐Seng Chua:
+  - National University of Singapore
+published_at: '2026-12-01'
+url: https://arxiv.org/abs/2612.01122
+doi: 10.48550/arXiv.2612.01122
+arxiv_id: '2612.01122'
+openalex_id: W7242207111
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 12
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AgentBench: Evaluating
+  LLMs as Agents; AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent ; CRITIC: Large
+  Language Models Can Self-Correct with Tool-Int; Generative Agents: Interactive Simulacra
+  of Human Behavior; OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks; OpenHands:
+  An Open Platform for AI Software Developers as Ge; SWE-agent: Agent-Computer Interfaces
+  Enable Automated Softwa; Self-Refine: Iterative Refinement with Self-Feedback; The Rise
+  and Potential of Large Language Model Based Agents:; Tree of Thoughts: Deliberate Problem
+  Solving with Large Lang; WebShop: Towards Scalable Real-World Web Interaction with Gr. Scope
+  scan by claude-opus-5: This is an evaluation suite measuring end-to-end autonomous task
+  completion, not a study of organizations where agents hold operational or decision authority,
+  so it is not in scope itself. It is load-bearing background for calibrating delegation horizons
+  and harness design, placing it with Melting Pot as a section 15 pointer. What changes because
+  agents hold authority: Nothing about agent authority changes directly, but it supplies evidence
+  on long-horizon autonomous reliability — the degradation of subtask competence across extended
+  workflows — that bounds how much unsupervised scope one can safely delegate to an agent.
+  Unreviewed, like everything that has not been through the review queue — and machine-admitted
+  as well as machine-resolved, so the scope judgment here is a model''s until a person confirms
+  it.'
+ingested_at: '2026-12-08'
+expansion_generation: 1
+is_borrowed_background: true

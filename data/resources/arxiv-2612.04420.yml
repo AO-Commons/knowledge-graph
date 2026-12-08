@@ -1,0 +1,70 @@
+id: resource:arxiv:2612.04420
+resource_type: preprint
+title: 'The Impossibility of Universal Alignment: What Must be Sacrificed?'
+abstract: 'AI alignment is commonly framed as a fixed target: an AI system learns what people
+  want and then optimizes for it. This framing breaks down when AI agents serve multiple stakeholders,
+  interact with one another, and influence the preferences they are supposed to learn. We
+  propose instead viewing alignment for general-purpose AI as an ongoing, resource-bounded,
+  multi-stakeholder process of interaction, adaptation, and revision among humans and AI agents.
+  We argue that no alignment process can satisfy all desirable properties simultaneously under
+  the assumptions of the models considered. Impossibility results from social choice and repeated-training
+  models reveal fundamental incompatibilities, making explicit trade-offs unavoidable. The
+  fundamental challenge is therefore not merely to align AI systems, but to determine which
+  properties of the alignment process to preserve, which to sacrifice, and how to govern those
+  choices. Because alignment is inherently imperfect, AI safety cannot depend on alignment
+  alone. We advocate system-level safety mechanisms that tolerate alignment failures and identify
+  five research challenges for the multiagent systems community.'
+authors:
+- Amit Sarker
+- Shlomo Zilberstein
+- Moumita Choudhury
+- Mason Nakamura
+- Saaduddin Mahmud
+organizations:
+- University of Massachusetts Amherst
+affiliations:
+  Amit Sarker:
+  - University of Massachusetts Amherst
+  Shlomo Zilberstein:
+  - University of Massachusetts Amherst
+  Moumita Choudhury:
+  - University of Massachusetts Amherst
+  Mason Nakamura:
+  - University of Massachusetts Amherst
+  Saaduddin Mahmud:
+  - University of Massachusetts Amherst
+published_at: '2026-12-01'
+url: https://arxiv.org/abs/2612.04420
+doi: 10.48550/arXiv.2612.04420
+arxiv_id: '2612.04420'
+openalex_id: W7242542786
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 15
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AI Alignment Is Neither Solvable nor Sufficient; AI Alignment with Changing and
+  Influenceable Reward Function; AI Alignment: A Comprehensive Survey; Alignment faking in
+  large language models; Concrete Problems in AI Safety; Deep reinforcement learning from
+  human preferences; Defeating Prompt Injections by Design; Multi-Agent Risks from Advanced
+  AI; Open Problems in Cooperative AI; The Alignment Problem from a Deep Learning Perspective;
+  Towards Understanding Sycophancy in Language Models; Training Language Models to Follow
+  Instructions with Human F; Training a Helpful and Harmless Assistant with Reinforcement;
+  Trust in multi-agent systems; Visibility into AI Agents. Scope scan by claude-opus-5: Although
+  it draws on social choice impossibility results, the finding does not survive removing the
+  machine: it is about agents that serve multiple principals, interact with each other, and
+  shape the preferences they learn, which makes it a design constraint on oversight and accountability
+  structures rather than the excluded human collective-decision literature at 15.1. Its prescription
+  — govern the sacrifice explicitly and add failure-tolerant system-level safeguards — is
+  directly actionable for operating organizations where agents hold decision authority. What
+  changes because agents hold authority: It establishes that no alignment process can satisfy
+  all desirable properties for agents serving multiple stakeholders, so an agent-authority
+  organization must explicitly choose and govern which alignment trade-offs it accepts and
+  must build system-level containment that tolerates residual misalignment rather than relying
+  on aligned agents. Unreviewed, like everything that has not been through the review queue
+  — and machine-admitted as well as machine-resolved, so the scope judgment here is a model''s
+  until a person confirms it.'
+ingested_at: '2026-12-08'
+expansion_generation: 1

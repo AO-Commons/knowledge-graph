@@ -1,0 +1,98 @@
+id: resource:doi:10-1007-s41019-026-00364-8
+resource_type: peer-reviewed-paper
+title: 'From Foundations to Frontiers: A Comprehensive Survey of Safety Evaluation Benchmarks
+  for Large Language Models'
+abstract: 'With the rapid advancement of large language models (LLMs), these models are increasingly
+  deployed in high-impact domains such as healthcare, finance, law, education, media, and
+  industrial systems. Despite their remarkable capabilities in language understanding and
+  generation, LLMs raise substantial safety and security concerns, including harmful content
+  generation, social bias, privacy leakage, hallucinations, and adversarial vulnerability.
+  In response, academia and industry have proposed a growing number of safety evaluation benchmarks
+  to assess these risks and support safer deployment. However, existing benchmarks often target
+  specific risks, tasks, or application scenarios, resulting in a fragmented evaluation landscape
+  with heterogeneous benchmark designs. To address this gap, this survey reviews LLM safety
+  evaluation benchmarks from three complementary perspectives: foundational safety, domain-specific
+  safety, and advanced LLM safety settings. Foundational safety benchmarks focus on general
+  risks such as toxicity, bias, privacy leakage, hallucinations, and robustness. Domain-specific
+  safety benchmarks evaluate model behavior in high-risk application contexts, including healthcare,
+  finance, law, education, media, and industrial systems. Benchmarks for advanced LLM safety
+  settings further extend safety evaluation to emerging paradigms such as multimodal models
+  and LLM-based agents. Beyond cataloging existing benchmarks, this survey summarizes common
+  benchmark design principles through the lens of dataset construction, task formulation,
+  and evaluation and quantification. Overall, this survey serves as a timely and systematic
+  reference for researchers and practitioners working toward safer and more responsible deployment
+  of LLMs.'
+authors:
+- Yongge Ma
+- Aomufei Yuan
+- Yikun Zong
+- Zongxi Liu
+- Zhewen Tan
+- Wenhan Yu
+- Zongwei Lv
+- Yongfu Zhu
+- Tong Yang
+- Bin Cui
+- Yuanpeng Li
+- Yanshu Wang
+- Lin Sun
+- Xiangzheng Zhang
+organizations:
+- Peking University
+affiliations:
+  Yongge Ma:
+  - Peking University
+  Aomufei Yuan:
+  - Peking University
+  Yikun Zong:
+  - Peking University
+  Zongxi Liu:
+  - Peking University
+  Zhewen Tan:
+  - Peking University
+  Wenhan Yu:
+  - Peking University
+  Zongwei Lv:
+  - Peking University
+  Tong Yang:
+  - Peking University
+  Bin Cui:
+  - Peking University
+  Yuanpeng Li:
+  - Peking University
+  Yanshu Wang:
+  - Peking University
+published_at: '2026-12-02'
+url: https://doi.org/10.1007/s41019-026-00364-8
+doi: 10.1007/s41019-026-00364-8
+openalex_id: W7242173005
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 16
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AI Alignment: A Comprehensive Survey; Constitutional AI: Harmlessness from AI Feedback;
+  Generative Agents: Interactive Simulacra of Human Behavior; GuardAgent: Safeguard LLM Agents
+  by a Guard Agent via Knowle; InjecAgent: Benchmarking Indirect Prompt Injections in Tool-;
+  Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena; LLaMA: Open and Efficient Foundation
+  Language Models; Large Language Model Alignment: A Survey; Measuring Massive Multitask Language
+  Understanding; Prompt Injection attack against LLM-integrated Applications; Red Teaming
+  Language Models with Language Models; Survey of Vulnerabilities in Large Language Models
+  Revealed ; The Rise and Potential of Large Language Model Based Agents:; Toolformer: Language
+  Models Can Teach Themselves to Use Tool; Training Language Models to Follow Instructions
+  with Human F; TruthfulQA: Measuring How Models Mimic Human Falsehoods. Scope scan by claude-opus-5:
+  This is a survey of safety evaluation benchmarks, load-bearing as a reference for assurance
+  and pre-deployment checks on agents but not itself about organizational authority structures;
+  it fits the section 15 pointer pattern alongside Melting Pot. No exclusion-register line
+  applies — it is adjacent evaluation infrastructure, not human collective decision-making.
+  What changes because agents hold authority: Nothing directly — it catalogs LLM safety benchmarks
+  rather than addressing how organizations delegate or oversee machine authority, though it
+  is the evaluation substrate anyone certifying an agent for operational authority would draw
+  on. Unreviewed, like everything that has not been through the review queue — and machine-admitted
+  as well as machine-resolved, so the scope judgment here is a model''s until a person confirms
+  it.'
+ingested_at: '2026-12-08'
+expansion_generation: 1
+is_borrowed_background: true

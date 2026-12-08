@@ -1,0 +1,60 @@
+id: resource:doi:10-68710-9kq8w0
+resource_type: peer-reviewed-paper
+title: 'TrustX Agent Risk Classification Framework (ARC): Risk-Tiering Internally Created
+  Agentic AI Systems'
+abstract: The proliferation of agentic AI systems across enterprise and public-sector contexts
+  has outpaced the capacity of general-purpose AI risk frameworks to classify and govern them.
+  In this paper, we introduce the TrustX Agent Risk Classification Framework, a structured,
+  repeatable instrument that can be applied to seven types of agentic AI systems and is grounded
+  in foundational pre-existing AI governance frameworks. At the core of the framework is a
+  twelve-dimension scoring rubric that robustly quantifies the risk. This rubric is combined
+  with other components, such as the GPA + IAT classification model and the five-level autonomy
+  framework derived from existing literature. These inputs produce a three-tier governance
+  output with mapped control recommendations. A specialised Coding Assistant extension is
+  also included to account for nuances specific to this type of agentic AI system. We then
+  use an illustrative example to show our framework in practice. ARC is intended for AI governance
+  practitioners, risk officers, developers, and regulators, and it will regularly undergo
+  iteration as we continue to expand it and make it more robust. The community can access
+  the interactive framework here.
+authors:
+- Hannah M. Liu
+- Rhea Saxena
+- Shiv Asthana
+organizations:
+- Imperial College London
+affiliations:
+  Hannah M. Liu:
+  - Imperial College London
+published_at: '2026-12-02'
+url: https://doi.org/10.68710/9kq8w0
+doi: 10.68710/9kq8w0
+openalex_id: W7168187591
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 17
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AI Agents That Matter;
+  AI Agents vs. Agentic AI: A Conceptual taxonomy, application; AutoGen: Enabling Next-Gen
+  LLM Applications via Multi-Agent ; Evaluating Large Language Models Trained on Code; Fully
+  Autonomous AI Agents Should Not be Developed; Harms from Increasingly Agentic Algorithmic
+  Systems; Infrastructure for AI Agents; Levels of AGI for Operationalizing Progress on the
+  Path to A; Levels of Autonomy for AI Agents; Multi-Agent Risks from Advanced AI; Not What
+  You''ve Signed Up For: Compromising Real-World LLM-I; SWE-agent: Agent-Computer Interfaces
+  Enable Automated Softwa; The Ethics of Advanced AI Assistants; The Rise and Potential of
+  Large Language Model Based Agents:; Toolformer: Language Models Can Teach Themselves to
+  Use Tool; Visibility into AI Agents. Scope scan by claude-opus-5: This is squarely about
+  classifying and controlling machine agents that act with varying degrees of delegated authority
+  inside an organization, not general-entity compliance or human collective decision-making,
+  so no exclusion-register line applies. Its five-level autonomy model and tier-to-control
+  mapping are directly usable artifacts for designing and overseeing agent-authority organizations,
+  which makes it in scope rather than a section 15 pointer. What changes because agents hold
+  authority: It gives an organization a repeatable way to tier an agent''s autonomy and risk
+  and bind that tier to mandated oversight controls, so the governance an agent is subject
+  to scales with the operational authority it actually holds. Unreviewed, like everything
+  that has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-08'
+expansion_generation: 1

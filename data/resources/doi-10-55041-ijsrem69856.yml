@@ -1,0 +1,60 @@
+id: resource:doi:10-55041-ijsrem69856
+resource_type: peer-reviewed-paper
+title: 'A Comparative Study of Architectures for LLM-Based Computer-Use Agents: Planning,
+  Grounding, Safety and Evaluation'
+abstract: 'Large language models are increasingly used as agents that operate software on
+  behalf of a user, navigating websites, issuing shell commands, editing code and controlling
+  desktop applications. Research on these computer-use agents has grown quickly, but the field
+  is fragmented across benchmarks, agent frameworks and model-centric systems that each make
+  different design assumptions. This paper presents a comparative study of representative
+  computer-use agent systems published between 2022 and 2025. We organise the literature along
+  five dimensions: the interaction surface an agent operates on, the strategy used to plan
+  and reason, the way the agent perceives and grounds its actions in an interface, the coordination
+  model when several agents or roles are involved, and the mechanisms used to keep the agent
+  safe and to judge whether it succeeded. Using these dimensions, we compare more than twenty
+  systems and benchmarks, including ReAct, Reflexion, LLMCompiler, AutoGen, MetaGPT, SeeAct,
+  CogAgent, UFO, Agent S, UI-TARS, SWE-agent, OpenHands, WebArena, OSWorld and AgentDojo.
+  The comparison shows that most systems specialise in a single surface, that reported success
+  rates remain far below human performance on realistic tasks, and that safety and cost receive
+  far less attention than task success. We close with open challenges in cross-environment
+  generalisation, robustness to prompt injection, cost-aware evaluation and reproducibility.'
+authors:
+- Aayushya Lakkawala
+- Aharnish Bagchi
+- Akshat Khandelwal
+- Kavita Namdev
+published_at: '2026-12-01'
+url: https://doi.org/10.55041/ijsrem69856
+doi: 10.55041/ijsrem69856
+openalex_id: W7244501480
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 2 by citation expansion: cites 16
+  records already held, which is at or above the threshold of 3 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AgentBench: Evaluating
+  LLMs as Agents; AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent ; InjecAgent:
+  Benchmarking Indirect Prompt Injections in Tool-; MetaGPT: Meta Programming for A Multi-Agent
+  Collaborative Fr; Mind2Web: Towards a Generalist Agent for the Web; Not What You''ve Signed
+  Up For: Compromising Real-World LLM-I; OSWorld: Benchmarking Multimodal Agents for Open-Ended
+  Tasks; OpenHands: An Open Platform for AI Software Developers as Ge; SWE-agent: Agent-Computer
+  Interfaces Enable Automated Softwa; The Rise and Potential of Large Language Model Based
+  Agents:; Toolformer: Language Models Can Teach Themselves to Use Tool; Tree of Thoughts:
+  Deliberate Problem Solving with Large Lang; VisualWebArena: Evaluating Multimodal Agents
+  on Realistic Vi; WebArena: A Realistic Web Environment for Building Autonomou; WebShop:
+  Towards Scalable Real-World Web Interaction with Gr. Scope scan by claude-opus-5: This is
+  a technical comparative survey of agent architectures, grounding, prompt-injection robustness
+  and benchmarks — load-bearing capability and evaluation substrate that the field builds
+  on, not a study of organizations where agents hold decision authority. It is the classic
+  section 15 pointer case: held as borrowed background alongside evaluation suites like Melting
+  Pot rather than ingested as in-scope. What changes because agents hold authority: Nothing
+  directly — it characterises what single-agent computer-use systems can and cannot reliably
+  do, which bounds how much operational authority is safely delegable, but it says nothing
+  about organizations or authority structures themselves. Unreviewed, like everything that
+  has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-08'
+expansion_generation: 2
+is_borrowed_background: true

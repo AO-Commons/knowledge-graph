@@ -1,0 +1,47 @@
+id: resource:doi:10-1007-978-981-92-7043-9-33
+resource_type: peer-reviewed-paper
+title: 'Towards Autonomous Decision-Making in Agentic AI: A Survey on Capabilities, Architectures,
+  and Trustworthiness'
+authors:
+- Tingting Long
+- Sheng Yue
+organizations:
+- Sun Yat-sen University
+affiliations:
+  Tingting Long:
+  - Sun Yat-sen University
+  Sheng Yue:
+  - Sun Yat-sen University
+published_at: '2027-02-12'
+url: https://doi.org/10.1007/978-981-92-7043-9_33
+doi: 10.1007/978-981-92-7043-9_33
+openalex_id: W7242564656
+is_open_access: false
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 16
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; ALFWorld: Aligning Text
+  and Embodied Environments for Intera; AgentBench: Evaluating LLMs as Agents; CAMEL: Communicative
+  Agents for "Mind" Exploration of Large ; CRITIC: Large Language Models Can Self-Correct
+  with Tool-Int; Chain-Of-Thought Prompting Elicits Reasoning in Large Langua; GPT-4 Technical
+  Report; Large Language Model based Multi-Agents: A Survey of Progres; Mind2Web: Towards
+  a Generalist Agent for the Web; ReAct: Synergizing Reasoning and Acting in Language Models;
+  Reflexion: language agents with verbal reinforcement learnin; Self-Refine: Iterative Refinement
+  with Self-Feedback; Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks; The Rise
+  and Potential of Large Language Model Based Agents:; Tree of Thoughts: Deliberate Problem
+  Solving with Large Lang; Voyager: An Open-Ended Embodied Agent with Large Language Mo. Scope
+  scan by claude-opus-5: A capability/architecture survey of single-agent autonomous decision-making
+  is foundational method literature the field builds on rather than a study of organizations
+  where agents hold authority. No exclusion-register line applies; it fits the section 15
+  pointer pattern used for evaluation suites and foundational methods. What changes because
+  agents hold authority: It characterizes the capability and trustworthiness envelope of autonomous
+  agent decision-making, which bounds what authority can safely be delegated, but it does
+  not itself address organizations or authority structures. Unreviewed, like everything that
+  has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-08'
+expansion_generation: 1
+is_borrowed_background: true

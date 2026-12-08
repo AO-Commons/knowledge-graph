@@ -1,0 +1,77 @@
+id: resource:doi:10-1007-s44163-026-02859-9
+resource_type: peer-reviewed-paper
+title: 'Retrieval-augmented generation (RAG): a comprehensive survey of architectures, optimization
+  strategies, and open challenges'
+abstract: Retrieval-Augmented Generation (RAG) has emerged as a transformative framework that
+  enhances large language models (LLMs) by integrating external knowledge retrieval with generative
+  reasoning. Traditional LLMs, despite their impressive linguistic capabilities, remain fundamentally
+  constrained by limitations such as hallucination, static parametric knowledge, and the inability
+  to access real-time or domain-specific information. These shortcomings restrict their reliability
+  in knowledge-intensive and rapidly evolving applications. RAG addresses these challenges
+  by augmenting language generation with dynamic retrieval from external knowledge sources,
+  thereby improving factual grounding, contextual relevance, and adaptability without requiring
+  costly model retraining. This survey provides a comprehensive review of the RAG ecosystem,
+  including foundational architectures, retrieval strategies, optimization methodologies,
+  and emerging paradigms such as adaptive, multimodal, and agentic RAG systems. We bring together
+  a unified taxonomy that categorizes RAG frameworks based on architecture, retrieval mechanisms,
+  knowledge sources, and interaction styles, enabling systematic comparison across major models.
+  Additionally, we analyze critical optimization strategies, practical applications, key challenges
+  including hallucination, latency, scalability, and privacy, and identify future research
+  directions centered on trustworthy, real-time, and resource-efficient RAG systems. By synthesizing
+  current advancements and unresolved limitations, this work establishes a structured understanding
+  of RAG as a foundational paradigm for next-generation AI systems. Our findings highlight
+  RAG’s growing importance in building scalable, reliable, and contextually grounded artificial
+  intelligence across diverse real-world domains.
+authors:
+- Somesh Nandi
+- M. Shreya
+- Kushagra Aatre
+- Aryan Sinha
+- P. Nischitha
+organizations:
+- R.V. College of Engineering
+affiliations:
+  Somesh Nandi:
+  - R.V. College of Engineering
+  M. Shreya:
+  - R.V. College of Engineering
+  Kushagra Aatre:
+  - R.V. College of Engineering
+  Aryan Sinha:
+  - R.V. College of Engineering
+  P. Nischitha:
+  - R.V. College of Engineering
+published_at: '2026-12-05'
+url: https://doi.org/10.1007/s44163-026-02859-9
+doi: 10.1007/s44163-026-02859-9
+openalex_id: W7243327118
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 2 by citation expansion: cites 16
+  records already held, which is at or above the threshold of 3 for this generation. Connected
+  records: AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent ; Chain-Of-Thought
+  Prompting Elicits Reasoning in Large Langua; Emergent Abilities of Large Language Models;
+  GPT-4 Technical Report; Harms from Increasingly Agentic Algorithmic Systems; LLaMA: Open
+  and Efficient Foundation Language Models; Language Models are Few-Shot Learners; Large Language
+  Models Are Zero-Shot Reasoners; Llama 2: Open Foundation and Fine-Tuned Chat Models; PaLM:
+  Scaling Language Modeling with Pathways; ReAct: Synergizing Reasoning and Acting in Language
+  Models; Self-Refine: Iterative Refinement with Self-Feedback; Toolformer: Language Models
+  Can Teach Themselves to Use Tool; Tree of Thoughts: Deliberate Problem Solving with Large
+  Lang; TruthfulQA: Measuring How Models Mimic Human Falsehoods; WebGPT: Browser-assisted
+  question-answering with human feedb. Scope scan by claude-opus-5: This is a general-purpose
+  method survey of RAG architectures and optimization — foundational technique the field builds
+  on, not a study of organizations where agents hold authority, so it belongs as a section
+  15 pointer rather than an in-scope record. Its heavy citation within the library reflects
+  the same pattern the brief warns about, where papers cite optimization and architecture
+  work generally. What changes because agents hold authority: Nothing about agent authority
+  changes because of this work; it documents the retrieval substrate that grounds agent outputs,
+  including agentic RAG variants, but says nothing about delegated decision rights or accountability.
+  Unreviewed, like everything that has not been through the review queue — and machine-admitted
+  as well as machine-resolved, so the scope judgment here is a model''s until a person confirms
+  it.'
+ingested_at: '2026-12-08'
+expansion_generation: 2
+is_borrowed_background: true

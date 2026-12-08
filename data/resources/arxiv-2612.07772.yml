@@ -1,0 +1,91 @@
+id: resource:arxiv:2612.07772
+resource_type: preprint
+title: 'Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence'
+abstract: Long-running AI agents continuously generate observations, tool results, state updates,
+  artifacts, memories, and inter-agent messages. Reusing these records requires semantic retrieval
+  together with object identity, causal provenance, temporal validity, and access scope. Existing
+  systems often distribute these responsibilities across relational databases, vector databases,
+  and hybrid storage systems, leaving applications to coordinate state evolution, cross-object
+  relationships, and evidence reconstruction. We present Plasmod, an agent-native database
+  that manages evolving execution contexts as persistent database state. Plasmod records runtime
+  activities as causally linked events and materializes them into typed canonical objects,
+  including memories, agent states, and artifacts, with explicit relations and versions. Retrieval
+  indexes are maintained as derived projections of authoritative canonical state. Four coordinated
+  execution chains support ingestion, memory evolution, query and evidence construction, and
+  multi-agent collaboration. Queries hydrate retrieved candidates from canonical objects and
+  return evidence with version, relation, provenance, and policy context. These mechanisms
+  support traceable, governed access while reducing application-level coordination. We evaluate
+  Plasmod on retrieval performance, heterogeneous object ingestion, freshness under mixed-write
+  workloads, visibility modes, dynamic state maintenance, and event-log reconstruction. Results
+  show competitive retrieval performance, efficient ingestion, and accurate dynamic state
+  access. Ablations show the contributions of event-log replay, typed materialization, evidence
+  construction, access governance, and tiered storage. Source code is available at https://github.com/CodeSoul-co/Plasmod.
+authors:
+- Zhenke Duan
+- Yongsheng Yang
+- Bo Hu
+- Fanghen Li
+- Xiaochuan Ding
+- Qianlong Xia
+- Furui Shen
+- Jianbin Qin
+- Huiju Wang
+- Xinyuan Song
+- Hanwen Ning
+organizations:
+- Chinese University of Hong Kong
+- Shenzhen University
+- University of Electronic Science and Technology of China
+- University of Science and Technology of China
+- Zhongnan University of Economics and Law
+affiliations:
+  Yongsheng Yang:
+  - Shenzhen University
+  Bo Hu:
+  - University of Electronic Science and Technology of China
+  Fanghen Li:
+  - Zhongnan University of Economics and Law
+  Xiaochuan Ding:
+  - University of Science and Technology of China
+  Jianbin Qin:
+  - Shenzhen University
+  Huiju Wang:
+  - Zhongnan University of Economics and Law
+  Xinyuan Song:
+  - Chinese University of Hong Kong
+  Hanwen Ning:
+  - Zhongnan University of Economics and Law
+published_at: '2026-12-04'
+url: https://arxiv.org/abs/2612.07772
+doi: 10.48550/arXiv.2612.07772
+arxiv_id: '2612.07772'
+openalex_id: W7247651758
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 14
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AgentVerse: Facilitating Multi-Agent Collaboration and Explo; AutoGen: Enabling
+  Next-Gen LLM Applications via Multi-Agent ; CAMEL: Communicative Agents for "Mind" Exploration
+  of Large ; Chain-Of-Thought Prompting Elicits Reasoning in Large Langua; ExpeL: LLM Agents
+  Are Experiential Learners; Generative Agents: Interactive Simulacra of Human Behavior; Improving
+  Factuality and Reasoning in Language Models throug; MetaGPT: Meta Programming for A Multi-Agent
+  Collaborative Fr; Multi-Agent Collaboration Mechanisms: A Survey of LLMs; ReAct: Synergizing
+  Reasoning and Acting in Language Models; Reflexion: language agents with verbal reinforcement
+  learnin; Toolformer: Language Models Can Teach Themselves to Use Tool; Tree of Thoughts:
+  Deliberate Problem Solving with Large Lang; Voyager: An Open-Ended Embodied Agent with Large
+  Language Mo. Scope scan by claude-opus-5: This is a database systems contribution about
+  agent memory and evidence storage, load-bearing for auditability of agent action but not
+  about organizations where agents hold decision authority. No exclusion-register line applies;
+  it sits as a section 15 infrastructure pointer rather than a scope record. What changes
+  because agents hold authority: It supplies the record substrate — causally linked event
+  logs, versioned canonical objects, provenance and policy-scoped evidence — that an oversight
+  regime would need to reconstruct why an agent acted, but it does not itself allocate or
+  constrain any authority. Unreviewed, like everything that has not been through the review
+  queue — and machine-admitted as well as machine-resolved, so the scope judgment here is
+  a model''s until a person confirms it.'
+ingested_at: '2026-12-08'
+expansion_generation: 1
+is_borrowed_background: true
