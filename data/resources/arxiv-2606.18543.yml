@@ -1,0 +1,45 @@
+id: resource:arxiv:2606.18543
+resource_type: preprint
+title: 'CEO-Bench: Can Agents Play the Long Game?'
+abstract: 'Language model agents are becoming proficient executors at isolated, short-horizon
+  tasks such as software engineering and customer service. Yet real-world challenges require
+  a combination of sophisticated skills that remain largely untested in agents: (1) navigating
+  long horizons amid uncertainty; (2) acquiring information in noisy environments; (3) adapting
+  to a changing world; (4) orchestrating multiple moving parts toward a coherent goal. We
+  introduce CEO-Bench, which evaluates these capabilities together by simulating a representative
+  real-world task: operating a startup for 500 days. An agent manages pricing, marketing,
+  budgeting, and many other aspects of a fictional company through a programmable Python interface,
+  operating in the same environment and facing the same challenges as a human CEO. Success
+  demands analyzing noisy, interconnected business databases, translating signals into sound
+  strategy, and coordinating many decisions with programming. The strongest agents write sophisticated
+  code that forecasts churn regimes, billing timing, customer losses, and future cash under
+  different scenarios. Even so, most state-of-the-art models struggle in this environment.
+  Only Claude Fable 5, GPT-5.6 Sol, and Claude Opus 4.8 finish above the $1M starting balance,
+  and all evaluated models remain below the rule-based baseline. CEO-Bench takes a first step
+  toward measuring the intelligence required to drive sustained, adaptive progress over time.'
+authors:
+- Haozhe Chen
+- Karthik Narasimhan
+- Zhuang Liu
+organizations:
+- Princeton University
+affiliations:
+  Haozhe Chen:
+  - Princeton University
+  Karthik Narasimhan:
+  - Princeton University
+  Zhuang Liu:
+  - Princeton University
+published_at: '2026-06-16'
+url: https://arxiv.org/abs/2606.18543
+doi: 10.48550/arXiv.2606.18543
+arxiv_id: '2606.18543'
+openalex_id: W7165138682
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #124 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-08'
