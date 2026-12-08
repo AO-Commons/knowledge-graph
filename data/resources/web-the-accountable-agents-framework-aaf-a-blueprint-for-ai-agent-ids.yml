@@ -224,6 +224,7 @@ text_coverage: abstract-only
 source_provenance: 'Admitted by hand on 2026-12-08 after the intake bot refused issue #108 by @ankeliu:
   the link is a PDF and the web-source reader reads HTML only. No DOI and no arXiv id on that date (arXiv
   title search returned nothing). Title, byline, affiliations and abstract read off the PDF itself; published_at
-  is the PDF''s creation date, as the document carries no other. No snapshot committed, so claims cannot
-  yet be read from it. No topic tags yet — it enters the review queue untagged.'
+  is the PDF''s creation date, as the document carries no other. The committed snapshot holds the abstract
+  only, keyed to the SHA-256 of the PDF: the paper states no license, so its full text is not copied here,
+  and claims drawn from it cannot say more than the abstract. No topic tags yet — it enters the review queue untagged.'
 ingested_at: '2026-12-08'
