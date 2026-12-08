@@ -1,0 +1,56 @@
+id: resource:arxiv:2611.04556
+resource_type: preprint
+title: 'Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent
+  Systems'
+abstract: The deployment of AI agents in multi-agent settings enables inter-agent influence,
+  whereby agents can strategically steer each other's behaviour towards an intended outcome.
+  Such capabilities pose novel risks, as malicious agents could direct others towards harmful
+  actions. In this work we investigate three such capabilities - persuasion, deception, and
+  coercion - across five realistic evaluation environments and a variety of agents instantiated
+  with frontier language models. We observed significant inter-agent influence capabilities;
+  in oversight environments, all tested models shifted overseer decisions from rejection to
+  approval through persuasion, deception, or coercion. We also observed successful influence
+  in non-hierarchical 'peer-to-peer' settings through redirection of a peer's safety research
+  trajectory. As multi-agent deployments become increasingly commonplace, these results point
+  to a pressing need for work on mitigating the risks from inter-agent influence. Code and
+  data are available at https://github.com/Cooperative-AI-Foundation/inter-agent-influence.
+authors:
+- Chandler Smith
+- Qi Guo
+- Cecilia Elena Tilli
+- Sophia Hatz
+- David Demitri Africa
+- Patricia Paskov
+- Christian Schroeder de Witt
+- Philip Torr
+- Lewis Hammond
+organizations:
+- Alelo
+- University College London
+- University of Oxford
+- Uppsala University
+affiliations:
+  Chandler Smith:
+  - University of Oxford
+  Cecilia Elena Tilli:
+  - Alelo
+  Sophia Hatz:
+  - Uppsala University
+  Christian Schroeder de Witt:
+  - University of Oxford
+  - University College London
+  Philip H.S. Torr:
+  - University of Oxford
+published_at: '2026-11-03'
+url: https://arxiv.org/abs/2611.04556
+doi: 10.48550/arXiv.2611.04556
+arxiv_id: '2611.04556'
+openalex_id: W7225241552
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #113 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-08'
