@@ -11,9 +11,10 @@
 # change moves the branches everything else is filed under — both stay in front
 # of a human on purpose.
 #
-# Only the resource file is committed. The Pages workflow rebuilds the site
-# from the corpus on its own, so two of these running at once touch different
-# files and cannot collide over the built page.
+# The record and what it brings with it (a snapshot, a reference list) are
+# committed; the built site is not. The Pages workflow rebuilds the site from
+# the corpus on its own, so two of these running at once cannot collide over
+# the built page.
 
 name: New resource to the corpus
 
@@ -186,17 +187,26 @@ jobs:
         id: commit
         if: steps.add.outcome == 'success'
         run: |
-          if [ -z "$(git status --porcelain data/resources)" ]; then
+          # All of data/, as grow.yml does. A record is not the only thing an
+          # add writes: a web record's snapshot goes to data/snapshots and a
+          # paper's reference list to data/scholarly/references.jsonl. Staging
+          # only data/resources left both behind, so web records failed the
+          # snapshot test, issue-added papers joined the citation graph with no
+          # edges, and the leftover changes made every `pull --rebase` below
+          # fail ("You have unstaged changes"), so any race lost the add.
+          if [ -z "$(git status --porcelain data/)" ]; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/resources
+          git add data/
           git commit -m "Add a resource proposed in #${{ github.event.issue.number }}" \
                      -m "Proposed by @${{ github.event.issue.user.login }}. Resolved and written by scripts/add_resource.py; unreviewed, like everything that has not been through the review queue."
           # Another issue may have landed a record between checkout and here.
-          # The records are separate files, so a rebase resolves it outright.
+          # The records are separate files, so a rebase resolves it outright;
+          # the one shared file, references.jsonl, merges as a union of lines
+          # (.gitattributes), since each line is one record's entry.
           pushed=false
           for attempt in 1 2 3; do
             if git push; then pushed=true; break; fi

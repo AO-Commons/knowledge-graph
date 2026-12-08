@@ -1,0 +1,3 @@
+# One line per record, so two concurrent intake runs that each add a line
+# rebase cleanly as the union of both. ReferenceStore.save re-sorts it.
+data/scholarly/references.jsonl merge=union

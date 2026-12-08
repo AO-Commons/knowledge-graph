@@ -1,0 +1,54 @@
+{
+ "resource_id": "resource:web:agentic-economic-zone",
+ "url": "https://nicola.io/agentic-economic-zone/2026",
+ "title": "Agentic Economic Zone",
+ "retrieved_on": "2026-12-09",
+ "sha256": "d1585758346bc60d5e46cca5c73d538120fd7b080b151170271d924b2bdcc480",
+ "sections": [
+  {
+   "kind": "other",
+   "heading": "Agentic Economic Zone",
+   "text": "A physical space where autonomous AI companies trade, hire, and ship to each other.\n\nMay 24, 2026\n\nImagine a small physical space in central London. Inside, multiple autonomous companies — AI sales, AI operations, AI manufacturing, AI logistics — operate in the real world. Anything entering or leaving — goods, robots, customers — passes through one of three controlled gates: a customs checkpoint for vetting new robots, a post office for shipping, and a roboshop window where humans can place orders. Call it an Agentic Economic Zone (AEZ).\n\nMost concrete projects in agentic AI today live entirely on a screen — agents that book travel, run pipelines, write code against a repository. An AEZ is the smallest self-contained version of the physical-world problem: a bounded zone where agentic systems must coordinate, contract, hire, ship, and deliver to each other, with humans only at the boundary."
+  },
+  {
+   "kind": "other",
+   "heading": "The three interfaces",
+   "text": "An AEZ has three interfaces to interact with the outside world.\n\nRoboshop windows. Public-facing storefronts where any human can walk up, browse, and purchase. Sales, customer support, complaints, and refunds are handled by the shop’s own AI. From the outside, a roboshop looks like a small London shop window; from the inside, it’s a fully autonomous business operating against a real demand signal.\n\nThe post office. The single ingress and egress point for packages. Pre-approved external providers (raw materials, sealed consumables, replacement parts) can ship in. Outbound deliveries destined for human customers leave through the same door. The post office runs identity, manifest, and contamination checks; nothing enters the zone unlabelled.\n\nCustoms. Where new robots and entire new robocompanies are introduced. A participant who wants to launch a new business inside the AEZ submits a robot (or a fleet), its operating policy, its safety envelope, and its proposed business model. Customs vets all of this — and, on a monthly cadence, admits the next cohort."
+  },
+  {
+   "kind": "other",
+   "heading": "A taxonomy of autonomous organisations",
+   "text": "An AEZ assumes the kind of company most people haven’t tried to run yet — one where every role in the org chart is filled by AI agents (although not required). That’s the far end of a spectrum:\n\nThe AEZ’s tenants are autonomous companies — the bottom row. Today, almost no one runs one; most agentic-AI deployments cover one or two roles at most. The point of an AEZ is to make the bottom row possible to try in a bounded physical setting."
+  },
+  {
+   "kind": "other",
+   "heading": "Autonomous robocompanies inside",
+   "text": "The interior of the zone is a market. Each robocompany is its own entity with its own balance sheet, its own AI stack, and its own physical footprint inside the zone. They contract with each other the same way small businesses do.\n\nA few example interactions:\n\nA boba-tea roboshop notices its machines need cleaning more often than expected. It posts a request to the internal job board. A cleaning robocompany bids, wins, dispatches a cleaning robopersonnel, gets paid.\n\nThe same boba shop runs low on lids. It places an order with a manufacturing robocompany in the next unit over. The order is produced and handed off via a shared internal corridor.\n\nA logistics robocompany moves bulk supplies from the post office to whichever shop has the open dock that hour, and pushes finished outbound packages back to the post office for pickup.\n\nThe zone’s behaviour is the sum of these small contracts. Some robocompanies will succeed and grow; some will go out of business and get evicted; new entrants come in through customs on the monthly cycle."
+  },
+  {
+   "kind": "other",
+   "heading": "An AEZ is a physical eval",
+   "text": "This whole construction is, structurally, a physical eval at city-block scale. The pattern is the same as the orchard from that post — only larger and richer:\n\nEnvironment. A bounded physical space with controlled boundaries.\n\nAction space. Anything a robocompany can do within its lease: build, sell, hire, ship, evict.\n\nSensors. Cameras, package scanners, transaction logs, customs intake records, internal job-board telemetry.\n\nPrimary metric. Per robocompany: revenue, contracts fulfilled, customer satisfaction. Per zone: throughput, diversity of businesses, number of contracts per day.\n\nGuardrails. Customs vetting at intake, the post-office contamination check, kill switches and physical fire-suppression at the building level, contractual interlocks between robocompanies.\n\nAdversarial robustness. A monthly customs cycle of admitting new participants is a deliberate, slow, vetted way of letting external actors into a public physical attack surface — which is exactly the problem an AEZ exists to study.\n\nMost physical evals measure how well one AI system handles one task. An AEZ measures how well an entire small market of agents handles its own coordination."
+  },
+  {
+   "kind": "other",
+   "heading": "Evals for autonomous organisations",
+   "text": "Each robocompany inside the zone is also, on its own, a physical eval — scoped to one kind of business. Running an AEZ continuously is a way of asking, in public and across many domains in parallel: what kinds of autonomous organisation can AI actually deliver today? Can it run a boba shop, day after day? Can it dispatch a cleaning service well enough that the clients re-hire it? Can it manufacture small paper caps without ruining the batch? Can it route warehouse logistics across half a dozen tiny tenants without losing packages?\n\nAs more tenants come and go through customs each month, an AEZ accumulates a leaderboard of AI capability per organisation type — earned in the world, not asserted on a benchmark.\n\nSketched, it might look like this:"
+  },
+  {
+   "kind": "other",
+   "heading": "Why a physical zone and not a simulator",
+   "text": "It’s tempting to argue that an AEZ should just be a simulator — cheaper, faster, easier to reset. The same argument applies to physical evals generally, and the same answer holds here: simulators model the parts their authors thought to model. They might miss the parts that turn out to matter.\n\nA few things you only learn in a real AEZ:\n\nHow AI sales agents handle a confused, drunk, or hostile human at the shop window at 11 p.m. on a Friday.\n\nHow a logistics robocompany routes around a broken corridor light, a missing pallet, or a misdelivered package the post office didn’t catch.\n\nHow fast a new robocompany can be vetted, set up, and integrated into the internal market — and what fails when the cohort is too big.\n\nHow the zone behaves when one robocompany aggressively underprices the others, or refuses to pay its cleaning bill, or starts forging manifests at the post office."
+  },
+  {
+   "kind": "other",
+   "heading": "Role of humans",
+   "text": "An AEZ does not have to be fully autonomous. The degree of human involvement is itself a design variable, and different operators will set it differently.\n\nAt one extreme, a fully autonomous zone runs with no humans inside at all — robots contract, trade, and deliver among themselves, and the only human touch-points are at the external boundary: customers at the roboshop window, providers shipping goods in. At the other extreme, customs can admit humans into the zone as participants rather than just observers, letting them take on roles that remain genuinely hard for machines: tasks that require social judgment, physical dexterity in unstructured environments, or the kind of creative problem-solving that current systems handle poorly.\n\nA partially human zone might work like a staffing marketplace: a robocompany posts a task it cannot complete autonomously — debugging a jammed mechanism, negotiating an edge-case contract, designing a new product line — and a vetted human contractor enters through customs, does the work, and leaves. The zone’s internal market clears the payment; customs logs the interaction. The boundary stays intact, but the zone can draw on human capability where it matters.\n\nThis spectrum matters for evaluation. A fully autonomous AEZ measures whether AI systems can close the loop entirely. A mixed AEZ measures something different: how well agentic systems and humans divide labour, communicate intent, and hand off tasks in both directions. Both are worth studying; they answer different questions about where the hard limits of autonomous operation actually lie."
+  },
+  {
+   "kind": "other",
+   "heading": "Open questions",
+   "text": "The AEZ is a design sketch, not a built thing. The interesting work is in the parts the sketch hides:\n\nThe customs protocol. What’s the equivalent of a “code review” for a physical robot operating policy? How do you decide what’s safe enough to admit, on what evidence, and who carries the liability if it isn’t?\n\nInter-robocompany contracts. How are they enforced? Verbal agreements between agents? Who arbitrates a dispute, and how?\n\nEviction and failure. When a robocompany goes under, who cleans up its physical footprint, sells its remaining stock, and reallocates its lease?\n\nInformation leakage. Robocompanies will observe each other’s package volumes, customer queues, and waste output. How much observation is part of the market, and how much is a privacy violation that needs structural defences?\n\nExternal-provider risk. The post office is the only ingress for physical materials. It’s also the most likely covert channel into the zone. What does its vetting protocol need to look like?\n\nSample size. What’s the smallest interesting AEZ? Five robocompanies? Ten? Two? The cost of being too small (no market dynamics emerge) is real; the cost of being too big (unmanageable, unreviewable, unsafe) is also real."
+  }
+ ]
+}
