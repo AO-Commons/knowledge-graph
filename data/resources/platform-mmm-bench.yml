@@ -1,8 +1,8 @@
 id: resource:platform:mmm-bench
 resource_type: evaluation-suite
 title: MMM-Bench
-description: Three frontier models each start five businesses of their own devising on Pion, with $1,000 each and real
-  customers, and run them for 77 hours without human help, compared on profit. In the first run none of the 15 made a profit.
+description: Make Me a Million-Bench. Three frontier models each start five businesses of their own devising on Pion, with
+  $1,000 each and real customers, and run them for 77 hours without human help. In the first run none of the 15 made a profit.
 url: https://andonlabs.com/evals/mmm-bench
 published_at: '2026-12-04'
 organizations:
@@ -18,7 +18,7 @@ facets:
   temporal_relevance: current
   applicability: directly-actionable
 source_provenance: added by hand, 2026-12-08, from andonlabs.com/evals/mmm-bench. Taxonomy tags are a first pass, as for
-  Vending-Bench 2, and not reviewed. Release date (published_at) added by hand on 2026-12-08, from the first run's results, reported 4 December 2026 after the run of 30 November to 3 December (andonlabs.com/evals/mmm-bench; ai-tldr.dev coverage).
+  Vending-Bench 2, and not reviewed. Release date (published_at) added by hand on 2026-12-08, from the first run's results, reported 4 December 2026 after the run of 30 November to 3 December (andonlabs.com/evals/mmm-bench; ai-tldr.dev coverage). Description given the full name, Make Me a Million-Bench, by hand on 2026-12-09, from the page's own title (andonlabs.com/evals/mmm-bench).
 ingested_at: '2026-12-08'
 review_status: unreviewed
 role: benchmark
