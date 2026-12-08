@@ -1,0 +1,28 @@
+id: resource:web:anthropic-measuring-ai-agent-autonomy-in-practice
+resource_type: written-work
+title: 'Anthropic: Measuring AI agent autonomy in practice'
+abstract: 'AI agents are here, and already they’re being deployed across contexts that vary
+  widely in consequence, from email triage to cyber espionage. Understanding this spectrum
+  is critical for deploying AI safely, yet we know surprisingly little about how people actually
+  use agents in the real world. We analyzed millions of human-agent interactions across both
+  Claude Code and our public API using our privacy-preserving tool, to ask: How much autonomy
+  do people grant agents? How does that change as people gain experience? Which domains are
+  agents operating in? And are the actions taken by agents risky? We found that: Claude Code
+  is working autonomously for longer. Among the longest-running sessions, the length of time
+  Claude Code works before stopping has nearly doubled in three months, from under 25 minutes
+  to over 45 minutes. This increase is smooth across model releases, which suggests it isn’t
+  purely a result of increased capabilities, and that existing models are capable of more
+  autonomy than they exercise in practice. Experienced users in Claude Code auto-approve more
+  frequently, but interrupt more often. As users gain experience with Claude Code, they tend
+  to stop reviewing each act'
+url: https://www.anthropic.com/research/measuring-agent-autonomy
+facets:
+  artifact_type: essay
+review_status: unreviewed
+text_coverage: full-text
+source_provenance: 'added automatically from issue #133 by @ankeliu; not resolvable against
+  OpenAlex, so title and date are as given. no topic tags yet — it enters the review queue
+  untagged.'
+ingested_at: '2026-12-08'
+organizations:
+- Anthropic
