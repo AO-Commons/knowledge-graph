@@ -1,0 +1,57 @@
+id: resource:arxiv:2603.10028
+resource_type: preprint
+title: 'How to Count AIs: Individuation and Liability for AI Agents'
+abstract: 'Very soon, millions of AI agents will proliferate across the economy, autonomously
+  taking billions of actions. Inevitably, things will go wrong. Humans will be defrauded,
+  injured, and even killed. Law will somehow have to govern the coming wave. But when an AI
+  causes harm, the first question to answer before anyone can be held accountable is: Which
+  AI did it? Identifying AIs is unusually difficult. AIs lack bodies. They can copy, split,
+  merge, and swarm at will. Even today, a “single” AI agent is often an ensemble of instances
+  based on multiple models. The complexity will only multiply as AI capabilities improve.
+  This Article is the first to comprehensively diagnose the legal problem of identifying AIs.
+  For AI agents to be effectively governed, the Article argues, two kinds of identity are
+  required: “thin” and “thick.” Thin identification is the project of tying every action taken
+  by an AI to some human principal. Thin identity will be essential for law to hold accountable
+  the humans who make and use AI agents. Thick identification is the project of distinguishing
+  between AI agents, qua agents. It requires sorting millions of AI entities into discrete,
+  persistent units with stable, coherent goals. Thick identity is essential for governing
+  AIs’ behavior directly in the many contexts where principal-agent problems prevent humans
+  from perfectly controlling AIs.This Article is also the first to present a solution to the
+  twin identity problem. We call it the “Algorithmic Corporation” or “A-corp,” a legal-fictional
+  entity that can hold property, make contracts, and litigate in its own name. An A-corp is
+  owned by humans. But it is designed to be run by AIs. The A-corp solves the thin identity
+  problem by tying AI actions to a human owner. And it solves the thick identity problem via
+  emergent self-organization. A-corps will own the resources that AIs need to accomplish their
+  goals. AIs that control A-corps will thus have strong incentives to share control only with
+  other AIs that share their goals. In equilibrium, both incentive and selection mechanisms
+  will force A-corps to self-organize into persistent, legally legible entities with coherent
+  underlying goals. These coherent, agentic entities will respond rationally to legal incentives,
+  like liability.'
+authors:
+- Yonathan Arbel
+- Peter Salib
+- Simon Goldstein
+organizations:
+- University of Alabama
+- University of Hong Kong
+- University of Houston
+affiliations:
+  Yonathan A. Arbel:
+  - University of Alabama
+  Simon Goldstein:
+  - University of Hong Kong
+  Peter Salib:
+  - University of Houston
+published_at: '2026-11-30'
+url: https://arxiv.org/abs/2603.10028
+doi: 10.48550/arXiv.2603.10028
+arxiv_id: '2603.10028'
+openalex_id: W7134916640
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #121 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-08'
