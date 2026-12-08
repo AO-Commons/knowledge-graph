@@ -1,0 +1,47 @@
+id: resource:arxiv:2611.05417
+resource_type: preprint
+title: Organizing Intelligence
+abstract: 'When will advances in AI lead to economic transformation? We develop a model of
+  how intelligence, the ability to achieve goals, matters for organizations, the key unit
+  of economic production. Agents (human or AI) with multidimensional capabilities sort endogenously
+  into competing firms. A firm''s productivity depends on its agents'' capabilities; we distinguish
+  competence, which shifts productivity levels, from coordination, which governs how productivity
+  scales with size. Two differences between AI and humans drive transformation: AI expertise
+  is reproducible while humans'' are in fixed supply, and AIs may not face the same human
+  limits on coordination. We analyze how equilibrium market structure, productivity, employment,
+  and wages evolve as AI capabilities improve. When AI is more capable than the average human,
+  organizations of complementary humans can nonetheless outperform AI. Increases in AI competence
+  can change the composition of workers within firms and decrease firm size. As AI coordination
+  improves, however, this can break the Coasean ceiling on firm size and the market structure
+  undergoes a phase transition toward large, concentrated AI-heavy firms. Changes in human
+  employment are gradual when AI displaces workers within mixed human-AI firms, or sudden
+  when AI firms outcompete human firms. We decompose wage changes into a technology effect,
+  which changes the value of humans within existing firms, and a reorganization effect as
+  firms adjust size and composition. Reorganization can reverse the technology effect on wages.'
+authors:
+- Alex Imas
+- Andrew Koh
+- Shane Legg
+organizations:
+- Columbia University
+- University of Chicago
+affiliations:
+  Alex Imas:
+  - Columbia University
+  Andrew Koh:
+  - University of Chicago
+  Shane Legg:
+  - University of Chicago
+published_at: '2026-10-31'
+url: https://arxiv.org/abs/2611.05417
+doi: 10.48550/arXiv.2611.05417
+arxiv_id: '2611.05417'
+openalex_id: W7225314543
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #111 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-08'
