@@ -1,0 +1,38 @@
+id: resource:arxiv:2602.20628
+resource_type: preprint
+title: When can we trust untrusted monitoring? A safety case sketch across collusion strategies
+abstract: AIs are increasingly being deployed with greater autonomy and capabilities, which
+  increases the risk that a misaligned AI may be able to cause catastrophic harm. Untrusted
+  monitoring -- using one untrusted model to oversee another -- is one approach to reducing
+  risk. Justifying the safety of an untrusted monitoring deployment is challenging because
+  developers cannot safely deploy a misaligned model to test their protocol directly. In this
+  paper, we develop upon existing methods for rigorously demonstrating safety based on pre-deployment
+  testing. We relax assumptions that previous AI control research made about the collusion
+  strategies a misaligned AI might use to subvert untrusted monitoring. We develop a taxonomy
+  covering passive self-recognition, causal collusion (hiding pre-shared signals), acausal
+  collusion (hiding signals via Schelling points), and combined strategies. We create a safety
+  case sketch to clearly present our argument, explicitly state our assumptions, and highlight
+  unsolved challenges. We identify conditions under which passive self-recognition could be
+  a more effective collusion strategy than those studied previously. Our work builds towards
+  more robust evaluations of untrusted monitoring.
+authors:
+- Nelson Gardner-Challis
+- Jonathan Bostock
+- Georgiy Kozhevnikov
+- Morgan Sinclaire
+- Joan Velja
+- Alessandro Abate
+- Charlie Griffin
+published_at: '2026-02-24'
+url: https://arxiv.org/abs/2602.20628
+doi: 10.48550/arXiv.2602.20628
+arxiv_id: '2602.20628'
+openalex_id: W7131376169
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #126 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-08'
