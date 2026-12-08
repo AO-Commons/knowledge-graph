@@ -1,0 +1,22 @@
+id: resource:web:agentic-economic-zone
+resource_type: written-work
+title: Agentic Economic Zone
+abstract: 'A physical space where autonomous AI companies trade, hire, and ship to each other.
+  May 24, 2026 Imagine a small physical space in central London. Inside, multiple autonomous
+  companies — AI sales, AI operations, AI manufacturing, AI logistics — operate in the real
+  world. Anything entering or leaving — goods, robots, customers — passes through one of three
+  controlled gates: a customs checkpoint for vetting new robots, a post office for shipping,
+  and a roboshop window where humans can place orders. Call it an Agentic Economic Zone (AEZ).
+  Most concrete projects in agentic AI today live entirely on a screen — agents that book
+  travel, run pipelines, write code against a repository. An AEZ is the smallest self-contained
+  version of the physical-world problem: a bounded zone where agentic systems must coordinate,
+  contract, hire, ship, and deliver to each other, with humans only at the boundary.'
+url: https://nicola.io/agentic-economic-zone/2026
+facets:
+  artifact_type: essay
+review_status: unreviewed
+text_coverage: full-text
+source_provenance: 'added automatically from issue #134 by @ankeliu; not resolvable against
+  OpenAlex, so title and date are as given. no topic tags yet — it enters the review queue
+  untagged.'
+ingested_at: '2026-12-08'
