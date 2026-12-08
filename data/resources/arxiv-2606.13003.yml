@@ -1,0 +1,72 @@
+id: resource:arxiv:2606.13003
+resource_type: preprint
+title: The Illusion of Multi-Agent Advantage
+abstract: Prevailing wisdom posits that Multi-Agent Systems (MAS) are superior to Single-Agent
+  Systems (SAS), citing advantages like context protection, parallel processing and distributed
+  decision-making. However, empirical support for this claim relies primarily on comparisons
+  with SAS baselines using benchmarks that prioritize isolated reasoning tasks, which do not
+  adequately assess these advantages. Focusing on automatically generated MAS that are designed
+  for enhanced generalizability over manually-designed counterparts, we perform a rigorous,
+  systematic evaluation against SAS, specifically Chain-of-Thought with Self-Consistency (CoT-SC).
+  Across traditional reasoning datasets and tasks with interactive multi-step workflows (e.g.,
+  BrowseComp-Plus), we demonstrate that automatic MAS consistently underperform CoT-SC despite
+  being up to 10x more expensive. To isolate these failures from limitations inherent to task
+  structure, we introduce a diagnostic synthetic dataset tailored for MAS featuring explicit
+  task decomposition, context separation and parallelization potential. We show that expert-architected
+  MAS consistently outperforms automatically generated architectures in both raw performance
+  and cost-efficiency on this dataset, demonstrating that existing evaluation frameworks mask
+  critical architectural gaps and inefficiencies of complex MAS by failing to account for
+  the marginal utility of increased computational cost. Critically, systematic deconstruction
+  of the generated MAS architectures reveals that current automated design paradigms produce
+  architectural bloat that prioritizes superficial complexity which does not translate into
+  functional utility, exposing a fundamental misalignment with multi-agent principles.
+authors:
+- Prathyusha Jwalapuram
+- Hehai Lin
+- Chuyuan Li
+- Fangkai Jiao
+- Sudong Wang
+- Yifei Ming
+- Zixuan Ke
+- Chengwei Qin
+- Giuseppe Carenini
+- Shafiq Joty
+organizations:
+- Nanyang Technological University
+- Salesforce
+- The Hong Kong University of Science and Technology (Guangzhou)
+- University of British Columbia
+affiliations:
+  Prathyusha Jwalapuram:
+  - Salesforce
+  Hehai Lin:
+  - The Hong Kong University of Science and Technology (Guangzhou)
+  Chuyuan Li:
+  - University of British Columbia
+  Fangkai Jiao:
+  - Nanyang Technological University
+  Sudong Wang:
+  - The Hong Kong University of Science and Technology (Guangzhou)
+  Yifei Ming:
+  - Salesforce
+  Zixuan Ke:
+  - Salesforce
+  Chengwei Qin:
+  - The Hong Kong University of Science and Technology (Guangzhou)
+  Giuseppe Carenini:
+  - University of British Columbia
+  Shafiq Joty:
+  - Salesforce
+published_at: '2026-06-11'
+url: https://arxiv.org/abs/2606.13003
+doi: 10.48550/arXiv.2606.13003
+arxiv_id: '2606.13003'
+openalex_id: W7164514529
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #125 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-08'
