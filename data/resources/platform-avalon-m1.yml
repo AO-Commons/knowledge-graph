@@ -30,7 +30,7 @@ facets:
   temporal_relevance: current
   applicability: directly-actionable
 tool:
-  layer: control-plane
+  layer: dedicated-llm
   agent_model: Instances of one shared policy. A CEO agent plans the task and hires specialists;
     up to nine agents on episodes lasting over five hours. The whole team is rewarded as one.
     Roles are not fixed — the organisation learns to hire lead engineers and reviewers over
@@ -70,7 +70,7 @@ source_provenance: 'Admitted by hand on 2026-11-06. In scope on the first questi
   reference the report accesses is dated 2026-10-19, so it is no earlier than that. Taxonomy
   tags are a first pass assigned by hand and unreviewed. Added by hand on 2026-11-06 rather
   than through the citation scan: General Reasoning publishes to its own site rather than
-  to arXiv, so nothing in the corpus cites it and the scan cannot reach it.'
+  to arXiv, so nothing in the corpus cites it and the scan cannot reach it. Layer moved by hand on 2026-12-08 from control-plane to dedicated-llm: it is a model trained to work as an organization''s members, not a tool for managing agents.'
 ingested_at: '2026-11-06'
 review_status: unreviewed
 role: anchor

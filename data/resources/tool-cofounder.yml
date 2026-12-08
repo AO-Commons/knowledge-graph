@@ -1,0 +1,28 @@
+id: resource:tool:cofounder
+resource_type: platform
+title: Cofounder
+description: '"Cofounder runs your entire company with AI." "Set a goal and Cofounder works out how to hit it, then does
+  the work": running ads, posting to social, building apps and reaching out to customers. Some steps, such as incorporating
+  an LLC or opening a bank account, wait for the founder''s approval.'
+url: https://cofounder.co
+organizations:
+- The General Intelligence Company of New York
+taxonomy_topics:
+- '8.1'
+- '13.1'
+- '16.1'
+facets:
+  artifact_type: code-tool
+  evidence_strength: expert-synthesis
+  source_independence: tooling-vendor
+  maturity_of_subject: limited-deployment
+  temporal_relevance: current
+  applicability: directly-actionable
+tool:
+  layer: hosted-platform
+  maintainer: The General Intelligence Company of New York
+  status: active
+source_provenance: added by hand, 2026-12-08, from cofounder.co. The platform; the companies it runs are listed as one
+  deployment (resource:platform:cofounder). Taxonomy tags are a first pass, as for Pion, and not reviewed.
+ingested_at: '2026-12-08'
+review_status: unreviewed

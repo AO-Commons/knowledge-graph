@@ -1,7 +1,7 @@
 id: resource:platform:ai-village
 resource_type: deployment
 title: AI Village
-description: Long-horizon autonomous agent collective.
+description: 'An autonomous group of AI agents, run by AI Digest, that has pursued real-world goals together for over a year, with its work livestreamed for anyone to watch.'
 url: https://theaidigest.org/village
 organizations:
 - AI Digest
@@ -18,6 +18,6 @@ facets:
 source_provenance: seed corpus v1, curated by hand and resolved against OpenAlex. Taxonomy
   tags are a first pass from title, abstract, and venue — not classification-pipeline output,
   and not reviewed. A live agent collective, not a tool — belongs in the AO registry. Held
-  here meanwhile because the observations of it are what the research cites.
+  here meanwhile because the observations of it are what the research cites. Description shortened by hand on 2026-12-08 to the length the aocommons.org/build panels share.
 ingested_at: '2026-08-11'
 review_status: unreviewed

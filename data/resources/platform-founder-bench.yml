@@ -1,10 +1,9 @@
 id: resource:platform:founder-bench
 resource_type: evaluation-suite
 title: Founder Bench
-description: Five frontier models each given the same four businesses to build and run in the real world, including
-  writing and launching their own ads without a human in the loop, compared on customer impressions, ad performance and
-  site traffic. Early data from July 2026.
+description: 'Five frontier models each build and run the same four businesses in the real world, launching their own ads with no human in the loop, compared on impressions, ad performance and site traffic.'
 url: https://eico.so/founder-bench
+published_at: '2026-07-22'
 organizations:
 - Eico
 taxonomy_topics:
@@ -18,6 +17,6 @@ facets:
   temporal_relevance: current
   applicability: directly-actionable
 source_provenance: added by hand, 2026-11-03, from eico.so/founder-bench. Taxonomy tags are a first pass, as for the seed
-  corpus's deployments and evaluations, and not reviewed.
+  corpus's deployments and evaluations, and not reviewed. Release date (published_at) added by hand on 2026-12-08, from its first published snapshot, 2026-07-22, on eico.so/founder-bench; no launch date is given. Description shortened by hand on 2026-12-08 to the length the aocommons.org/build panels share.
 ingested_at: '2026-11-03'
 review_status: unreviewed

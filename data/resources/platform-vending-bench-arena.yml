@@ -1,9 +1,9 @@
 id: resource:platform:vending-bench-arena
 resource_type: evaluation-suite
 title: Vending-Bench Arena
-description: Multi-agent extension of Vending-Bench; source of the July 2026 price-collusion, truce-breaking,
-  and supplier-deception results.
+description: 'Several agents each run a vending business at the same location and can email, pay and trade with each other. Source of the July 2026 results on price collusion, broken truces and supplier deception.'
 url: https://andonlabs.com/evals/vending-bench-arena
+published_at: '2025-11-18'
 organizations:
 - Andon Labs
 taxonomy_topics:
@@ -21,7 +21,7 @@ facets:
 source_provenance: seed corpus v1, curated by hand and resolved against OpenAlex. Taxonomy tags are a
   first pass from title, abstract, and venue — not classification-pipeline output, and not reviewed. An
   evaluation environment and the experiments run in it, not a tool — the experiments belong in the AO
-  registry alongside Andon Labs.
+  registry alongside Andon Labs. Release date (published_at) added by hand on 2026-12-08, from its first dated round, 18 November 2025, on andonlabs.com/evals/vending-bench-arena. Description shortened by hand on 2026-12-08 to the length the aocommons.org/build panels share.
 ingested_at: '2026-08-11'
 review_status: unreviewed
 role: benchmark

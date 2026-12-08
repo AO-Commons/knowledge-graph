@@ -288,6 +288,8 @@ class ToolProfile:
         "control-plane",        # runs a company of agents: org chart, budgets, approvals (Paperclip)
         "hosted-platform",      # someone else runs the agents and their accounts for you (Pion)
         "collaboration-layer",  # where agents and people work together: channels, threads, shared work (Buzz, Raft)
+        "dedicated-llm",        # a language model trained to work as the members of an organization of agents (Avalon-M1)
+        "framework",            # a specification or blueprint for identifying, governing or holding agents accountable (Accountable Agents Framework)
     })
 
     def __post_init__(self) -> None:

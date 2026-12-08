@@ -1,0 +1,29 @@
+id: resource:tool:accountable-agents-framework
+resource_type: framework
+title: Accountable Agents Framework
+description: 'Pseudonymous IDs that tie each agent to the person or organization it acts for, issued by directories that verify that principal. Counterparties can check an agent before they transact, and harm an agent causes can be traced to who is responsible.'
+url: https://www.accountableagents.ai/
+organizations:
+- Center for AI Safety
+taxonomy_topics:
+- '6.3'
+facets:
+  artifact_type: framework-guideline
+  evidence_strength: expert-synthesis
+  source_independence: independent-academic
+  maturity_of_subject: theoretical-proposal
+  temporal_relevance: current
+  applicability: adaptable-with-modification
+tool:
+  layer: framework
+  agent_model: 'Not an agent runtime. A specification for identifying agents: an ID links an agent to its principal, such as
+    a legal person, and the agent presents it as it transacts.'
+  human_controls: 'Directories verify principals and issue the IDs. The IDs are pseudonymous, "but if an agent causes harm,
+    directories can deanonymize its principal according to an established process."'
+  maintainer: Center for AI Safety, with co-authors from many institutions
+  status: proposed
+source_provenance: 'added by hand, 2026-12-08, from accountableagents.ai ("The Accountable Agents Framework (AAF) — A Blueprint
+  for AI Agent IDs"), which carries the paper''s abstract and author list: lead authors from the Center for AI Safety, senior
+  authors Dan Hendrycks and Gillian K. Hadfield. Taxonomy tag (6.3, identity) is a first pass and not reviewed.'
+ingested_at: '2026-12-08'
+review_status: unreviewed
