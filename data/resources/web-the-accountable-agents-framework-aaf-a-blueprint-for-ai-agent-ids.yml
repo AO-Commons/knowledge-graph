@@ -1,0 +1,229 @@
+id: resource:web:the-accountable-agents-framework-aaf-a-blueprint-for-ai-agent-ids
+resource_type: written-work
+title: 'The Accountable Agents Framework (AAF): A Blueprint for AI Agent IDs'
+abstract: AI agents are becoming ubiquitous online, but there is no reliable way to identify who is responsible
+  for their actions. This creates an accountability gap and increases hesitation around agent adoption
+  in the economy and society. To help address this challenge, we introduce the Accountable Agents Framework
+  (AAF), a protocol-agnostic framework that uses privacy-preserving IDs to link agents to their principals,
+  such as a legal person. Directories verify principals’ identities and issue IDs, allowing agents to
+  make verifiable claims about themselves as they transact. IDs are pseudonymous, revealing nothing about
+  agents on their own, but if an agent causes harm, directories can deanonymize its principal according
+  to an established process. Services can then more safely engage in transactions with agents that present
+  a verified ID, since harm caused by such agents can be more reliably traced back to their principal.
+  This paper specifies requirements an effective agent ID system should meet, and discusses how accountability
+  infrastructure can help integrate agents into society.
+authors:
+- Adam Khoja
+- Leo Wu
+- Wayne Chang
+- Dazza Greenwood
+- Sam Boger
+- Jakub Kraus
+- Anita Srinivasan
+- Ian W Eisenberg
+- Christian Turner
+- Ankit Agarwal
+- Yonathan A. Arbel
+- Ben Bariach
+- Daniel Carpenter
+- Stephen Casper
+- Inyoung Cheong
+- James Fox
+- Rokas Gipiškis
+- Simon Goldstein
+- Thomas Hardjono
+- Zoë Hitzig
+- Gail Hodges
+- Edward Hughes
+- Jieun Hwang
+- Brian Jabarian
+- William Marks
+- Soham Mehta
+- Niloofar Mireshghallah
+- Matthew Mittelsteadt
+- Evan Miyazono
+- Tim O’Reilly
+- Simon Osindero
+- Alex Pentland
+- Richard Ren
+- Anka Reuel
+- Noah Ringler
+- Peter Salib
+- Ido Salomon
+- Bruce Schneier
+- Christian Schroeder de Witt
+- Leon Staufer
+- Audrey Tang
+- Nenad Tomašev
+- Tricia Wang
+- Kevin Wei
+- Gabriel Weil
+- E. Glen Weyl
+- Jesse Wright
+- Roman Yampolskiy
+- Jonathan Zittrain
+- Dan Hendrycks
+- Gillian K. Hadfield
+organizations:
+- Center for AI Safety
+- Spruce Systems
+- Civics.com
+- Stanford University
+- SASH
+- MATS
+- Credo AI
+- University of Georgia
+- Skyfire
+- University of Alabama
+- Center for Law & AI Risk
+- University of Oxford
+- Harvard University
+- Berkman Klein Center, Harvard University
+- Schmidt Sciences
+- AI Standards Lab
+- Vilnius University
+- University of Hong Kong
+- Massachusetts Institute of Technology
+- Johns Hopkins University
+- OpenID Foundation
+- Inherent Laboratories
+- Personal Information Protection Commission, Republic of Korea
+- Carnegie Mellon University
+- AfterQuery
+- Foundation for American Innovation
+- Institute for AI Policy and Strategy
+- Atlas Ignota
+- O’Reilly Media
+- AI Disclosures Project
+- Google DeepMind
+- Institute for Security and Technology
+- University of Houston
+- Institute for Law & AI
+- University of Toronto
+- Advanced AI Society
+- Oxford Martin AI Governance Initiative
+- Microsoft Research
+- University of Louisville
+- Vector Institute
+affiliations:
+  Adam Khoja:
+  - Center for AI Safety
+  Leo Wu:
+  - Center for AI Safety
+  Wayne Chang:
+  - Spruce Systems
+  Dazza Greenwood:
+  - Civics.com
+  - Stanford University
+  Sam Boger:
+  - SASH
+  Jakub Kraus:
+  - Center for AI Safety
+  Anita Srinivasan:
+  - MATS
+  Ian W Eisenberg:
+  - Credo AI
+  Christian Turner:
+  - University of Georgia
+  Ankit Agarwal:
+  - Skyfire
+  Yonathan A. Arbel:
+  - University of Alabama
+  - Center for Law & AI Risk
+  Ben Bariach:
+  - University of Oxford
+  Daniel Carpenter:
+  - Harvard University
+  Stephen Casper:
+  - Harvard University
+  Inyoung Cheong:
+  - Berkman Klein Center, Harvard University
+  James Fox:
+  - Schmidt Sciences
+  Rokas Gipiškis:
+  - AI Standards Lab
+  - Vilnius University
+  Simon Goldstein:
+  - University of Hong Kong
+  Thomas Hardjono:
+  - Massachusetts Institute of Technology
+  Zoë Hitzig:
+  - Johns Hopkins University
+  Gail Hodges:
+  - OpenID Foundation
+  Edward Hughes:
+  - Inherent Laboratories
+  Jieun Hwang:
+  - Personal Information Protection Commission, Republic of Korea
+  Brian Jabarian:
+  - Carnegie Mellon University
+  William Marks:
+  - Berkman Klein Center, Harvard University
+  - AfterQuery
+  Soham Mehta:
+  - Foundation for American Innovation
+  Niloofar Mireshghallah:
+  - Carnegie Mellon University
+  Matthew Mittelsteadt:
+  - Institute for AI Policy and Strategy
+  Evan Miyazono:
+  - Atlas Ignota
+  Tim O’Reilly:
+  - O’Reilly Media
+  - AI Disclosures Project
+  Simon Osindero:
+  - Google DeepMind
+  Alex Pentland:
+  - Stanford University
+  Richard Ren:
+  - Center for AI Safety
+  Anka Reuel:
+  - Stanford University
+  Noah Ringler:
+  - Institute for Security and Technology
+  Peter Salib:
+  - University of Houston
+  - Institute for Law & AI
+  Bruce Schneier:
+  - University of Toronto
+  Christian Schroeder de Witt:
+  - University of Oxford
+  Leon Staufer:
+  - SASH
+  Audrey Tang:
+  - University of Oxford
+  Nenad Tomašev:
+  - Google DeepMind
+  Tricia Wang:
+  - Advanced AI Society
+  Kevin Wei:
+  - Oxford Martin AI Governance Initiative
+  Gabriel Weil:
+  - University of Houston
+  - Institute for Law & AI
+  E. Glen Weyl:
+  - Microsoft Research
+  Jesse Wright:
+  - University of Oxford
+  Roman Yampolskiy:
+  - University of Louisville
+  Jonathan Zittrain:
+  - Berkman Klein Center, Harvard University
+  Dan Hendrycks:
+  - Center for AI Safety
+  Gillian K. Hadfield:
+  - Johns Hopkins University
+  - University of Toronto
+  - Vector Institute
+published_at: '2026-11-24'
+url: https://www.accountableagents.ai/paper.pdf
+facets:
+  artifact_type: technical-report
+review_status: unreviewed
+text_coverage: abstract-only
+source_provenance: 'Admitted by hand on 2026-12-08 after the intake bot refused issue #108 by @ankeliu:
+  the link is a PDF and the web-source reader reads HTML only. No DOI and no arXiv id on that date (arXiv
+  title search returned nothing). Title, byline, affiliations and abstract read off the PDF itself; published_at
+  is the PDF''s creation date, as the document carries no other. No snapshot committed, so claims cannot
+  yet be read from it. No topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-08'
