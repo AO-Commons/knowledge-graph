@@ -1,0 +1,78 @@
+id: resource:arxiv:2610.05912
+resource_type: preprint
+title: 'MiniCorp: The Last Mile to an AI Agent Corporation'
+abstract: 'The last mile toward enterprise AI requires understanding how agents coordinate
+  and make reliable decisions in complex, evolving organizations. However, training or adapting
+  agents for such settings requires large-scale longitudinal enterprise data, which remain
+  scarce, costly, and often privacy-restricted. Historical archives are usually incomplete
+  and cannot reveal outcomes of alternative decisions. We introduce MiniCorp, a closed-loop
+  enterprise simulator for studying multi-agent coordination and long-horizon business decision-making
+  while generating synthetic enterprise data at scale. Using an e-commerce company, MiniCorp
+  connects two interacting worlds: an external world that simulates customers, adaptive competitors,
+  and market mechanisms; and an internal world where agents hold persistent organizational
+  roles, coordinate across functions, and make business decisions. These decisions affect
+  market outcomes, which inform subsequent actions. MiniCorp records communications, decisions,
+  and outcomes in their business context, while checkpointing enables counterfactual replay.
+  End-to-end fidelity tests show market responses consistent with empirical evidence on pricing,
+  advertising, and stockouts. Experiments with five frontier models over 26 simulated weeks
+  reveal gaps in their business operational capabilities, including underinvestment in long-term
+  growth and failures to revise harmful decisions. Equipping agents with skills distilled
+  from real-world e-commerce operating strategies increases gross profit by 52-106% across
+  all five models. We derive MiniCorp-Ops, a 110-task operational benchmark with verifiable
+  evaluation criteria, from recorded trajectories. These results establish MiniCorp as an
+  environment for diagnosing and improving agents'' business operational capabilities and
+  a scalable source of longitudinal and counterfactual enterprise data for agent training
+  and evaluation.'
+authors:
+- Jingying Zeng
+- Zhenwei Dai
+- Tianyu Zhang
+- Xiaoyin Chen
+- Jinjin Tian
+- Yidan Shi
+- Jinning Li
+- Changho Shin
+- Dylan Zhang
+- Yuxuan Lu
+- Junlin Wang
+- Qi He
+- Tongshuang Wu
+- Dakuo Wang
+- Kai-Wei Chang
+- Yoshua Bengio
+organizations:
+- Microsoft
+- Northeastern University
+- Princeton University
+- University of California, Los Angeles
+- University of Illinois Urbana-Champaign
+affiliations:
+  Jingying Zeng:
+  - Microsoft
+  Zhenwei Dai:
+  - Microsoft
+  Jinning Li:
+  - University of Illinois Urbana-Champaign
+  Changho Shin:
+  - Princeton University
+  Dylan Zhang:
+  - University of Illinois Urbana-Champaign
+  Yuxuan Lu:
+  - Northeastern University
+  Dakuo Wang:
+  - Northeastern University
+  Kai-Wei Chang:
+  - University of California, Los Angeles
+published_at: '2026-10-05'
+url: https://arxiv.org/abs/2610.05912
+doi: 10.48550/arXiv.2610.05912
+arxiv_id: '2610.05912'
+openalex_id: W7220732423
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #115 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-08'
