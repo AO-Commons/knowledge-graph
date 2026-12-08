@@ -1,0 +1,51 @@
+id: resource:arxiv:2609.34821
+resource_type: preprint
+title: 'CEO Arena: Evaluating Long-Horizon Multi-Agent Decision-Making in Competitive Markets'
+abstract: Long-horizon competition tests agents' ability to coordinate business decisions
+  under uncertainty and adapt to changing rival strategies. We introduce CEO Arena, a benchmark
+  that uses matched replacement evaluation to assess operating returns alongside an agent's
+  effects on rivals and the market. Each CEO agent is compared with a reference policy in
+  the same company under the same economic seed, holding other agents' identities and assignments
+  fixed while all agents adapt. In a shared eight-company market spanning 500 simulated days,
+  CEOs make sequential decisions on pricing, procurement, marketing, research and development,
+  and service using private company information and noisy market signals, under resource constraints
+  and delayed feedback. We evaluate eight LLM-based CEO agents in 27 main runs and 26 robustness
+  runs. In the main evaluation, most agents have negative mean returns, and private gains
+  can accompany market losses. Robustness analyses suggest that aggregate patterns extend
+  beyond the original rule-based baseline; four of the 56 directed pairs show relatively stable
+  effects. Memory, action, and accounting traces suggest demand capture and rivals' pricing
+  and spending responses as possible explanations. CEO Arena provides a controlled testbed
+  for studying long-horizon agent competition, strategic interaction, and market externalities.
+authors:
+- An Yan
+- Yu Huo
+- Zhiwei Shang
+- Yiran Peng
+- Chenglin Wu
+organizations:
+- Chinese University of Hong Kong
+- Chinese University of Hong Kong, Shenzhen
+- Fudan University
+- The Hong Kong University of Science and Technology (Guangzhou)
+affiliations:
+  An Yan:
+  - Fudan University
+  Yu Huo:
+  - Chinese University of Hong Kong
+  Zhiwei Shang:
+  - Chinese University of Hong Kong, Shenzhen
+  Yiran Peng:
+  - The Hong Kong University of Science and Technology (Guangzhou)
+published_at: '2026-09-28'
+url: https://arxiv.org/abs/2609.34821
+doi: 10.48550/arXiv.2609.34821
+arxiv_id: '2609.34821'
+openalex_id: W7214744135
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #116 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-08'
