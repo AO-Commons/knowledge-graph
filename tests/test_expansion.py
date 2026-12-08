@@ -436,3 +436,21 @@ class TestOneBadCandidateDoesNotEndTheRun:
         selection = select(candidates, judge=judge, metadata=metadata, base=2, budget=10)
         assert [c.key for c in selection.unresolvable] == ["broken"]
         assert [c.key for c, _ in selection.admitted] == ["openalex:W1"]
+
+
+@pytest.mark.parametrize("identifier,expected", [
+    ("2210.03629", "2210.03629"),
+    ("2210.03629v3", "2210.03629"),
+    ("10.48550/arXiv.2210.03629", "2210.03629"),
+    ("arxiv:2210.03629", "2210.03629"),
+    ("https://arxiv.org/abs/2210.03629", "2210.03629"),
+    ("10.1038/s41586-026-10805-z", None),
+    ("W4304195432", None),
+    ("", None),
+])
+def test_the_scope_scan_finds_the_arxiv_id_to_read(identifier, expected):
+    """For a preprint the scan reads arXiv's title and abstract, not
+    OpenAlex's, which can belong to a deposit merged into the work (#98)."""
+    from ao_commons_kg.cli import _arxiv_id
+
+    assert _arxiv_id(identifier) == expected

@@ -289,6 +289,14 @@ def match_organizations(raw: str, organizations: dict) -> tuple[list[str], list[
     return named, new
 
 
+def _same_title(a: str, b: str) -> bool:
+    """Equal once case and punctuation are ignored, or one is the other plus a
+    subtitle. Loose on purpose: it decides whether to *report* a disagreement,
+    and a capitalisation difference is not one worth a maintainer's time."""
+    fa, fb = (re.sub(r"[^a-z0-9]+", " ", t.lower()).strip() for t in (a, b))
+    return fa == fb or fa.startswith(fb) or fb.startswith(fa)
+
+
 def _slug(text: str) -> str:
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", text.lower())).strip("-")
 
@@ -376,9 +384,20 @@ def paper_record(ident: dict, fields: dict, *, topics: list[str], author: str, i
                     + ", who arXiv does not list as an author — arXiv's byline was used"
                 )
             authors = preprint.authors
-        if not title:
+        # The title and abstract too, not only when OpenAlex left them empty.
+        # OpenAlex folds deposits that point at a paper (Zenodo uploads, data
+        # bundles) into the paper's work and can then show the deposit's
+        # title and abstract. Seven records arrived that way carrying another
+        # work's title (#98), and the scope scan judged the wrong text.
+        if preprint.title:
+            if title and not _same_title(title, preprint.title):
+                gaps.append(
+                    f"OpenAlex titled it {title!r}, arXiv {preprint.title!r} — arXiv's "
+                    "title and abstract were used. OpenAlex may have merged another "
+                    "work into this one, so its affiliations and openalex_id are suspect"
+                )
             title = preprint.title
-        if not abstract:
+        if preprint.abstract:
             abstract = preprint.abstract
             gaps = [g for g in gaps if "no abstract" not in g]
 

@@ -442,6 +442,40 @@ class TestBylines:
         _, gaps = self._build(["Joel Z. Leibo", "Helena Rong"])
         assert not any("does not list" in gap for gap in gaps)
 
+    def test_arxiv_title_and_abstract_outrank_openalex(self, monkeypatch):
+        """OpenAlex can merge a deposit into a paper's work and show the
+        deposit's title and abstract. Seven records arrived that way (#98)."""
+        import add_resource
+
+        monkeypatch.setattr(add_resource.openalex, "resolve_work", lambda i, f: FakeWork())
+        fields = read_issue(FROM_SITE)
+        feed = ("<feed><entry><id>http://arxiv.org/abs/2502.14143v1</id>"
+                "<title>Mind Viruses</title><summary>The real abstract.</summary>"
+                "<author><name>Joel Z Leibo</name></author></entry></feed>")
+        payload, gaps = paper_record(
+            identify(fields["identifier"]), fields, topics=[], author="a", issue=1,
+            fetch_openalex=lambda url: {}, fetch_arxiv=lambda url: feed,
+        )
+        assert payload["title"] == "Mind Viruses"
+        assert payload["abstract"] == "The real abstract."
+        assert any("Governable Agent Organizations" in g and "Mind Viruses" in g for g in gaps)
+
+    def test_a_case_or_subtitle_difference_is_not_reported(self, monkeypatch):
+        import add_resource
+
+        monkeypatch.setattr(add_resource.openalex, "resolve_work", lambda i, f: FakeWork())
+        fields = read_issue(FROM_SITE)
+        feed = ("<feed><entry><id>http://arxiv.org/abs/2502.14143v1</id>"
+                "<title>Governable agent organizations: a study</title>"
+                "<summary>An abstract.</summary>"
+                "<author><name>Joel Z Leibo</name></author></entry></feed>")
+        payload, gaps = paper_record(
+            identify(fields["identifier"]), fields, topics=[], author="a", issue=1,
+            fetch_openalex=lambda url: {}, fetch_arxiv=lambda url: feed,
+        )
+        assert payload["title"] == "Governable agent organizations: a study"
+        assert not any("OpenAlex titled it" in g for g in gaps)
+
     def test_an_unreachable_arxiv_never_blocks_the_add(self, monkeypatch):
         """A byline check is a nicety. Losing a contribution to it would be a
         poor trade."""

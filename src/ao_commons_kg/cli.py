@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -43,6 +44,13 @@ REFERENCES = REPO / "data" / "scholarly" / "references.jsonl"
 CANDIDATES = REPO / "data" / "candidates"
 GOLD = REPO / "evals" / "gold" / "tags.yml"
 ALIASES = REPO / "taxonomy" / "aliases.yaml"
+
+
+def _arxiv_id(identifier: str) -> str | None:
+    """The arXiv id inside a bare id, an arXiv DOI or an arXiv URL, if any."""
+    found = re.search(r"(?:^|arxiv[./:]|/abs/)(\d{4}\.\d{4,5})(?:v\d+)?$",
+                      (identifier or "").strip(), re.I)
+    return found.group(1) if found else None
 
 
 def _parent_edges(topics) -> list[Relationship]:
@@ -749,6 +757,7 @@ def cmd_grow(args) -> int:
         print(f"{len(candidates)} cited works not held")
 
     fetch_oa = http_fetcher()
+    fetch_arxiv = arxiv.http_fetcher()
 
     def metadata(candidate) -> dict:
         """Only ever called for candidates that cleared the threshold, which
@@ -765,8 +774,21 @@ def cmd_grow(args) -> int:
             work = resolve_work(identifier, fetch_oa)
         except (OpenAlexError, ValueError, KeyError, IndexError):
             return {}
-        return {"title": work.title, "abstract": work.abstract,
-                "date": work.publication_date}
+        found = {"title": work.title, "abstract": work.abstract,
+                 "date": work.publication_date}
+        # For a preprint the scan reads the submission's own title and
+        # abstract. OpenAlex can show a deposit merged into the paper's work,
+        # and the scan then judges a different text from the one admitted
+        # (#98: ReAct went in as core on another paper's abstract).
+        if arxiv_id := _arxiv_id(identifier):
+            try:
+                preprint = arxiv.resolve(arxiv_id, fetch_arxiv)
+            except Exception:  # noqa: BLE001 — OpenAlex's text is still a judgment input
+                preprint = None
+            if preprint and preprint.title:
+                found["title"] = preprint.title
+                found["abstract"] = preprint.abstract or found["abstract"]
+        return found
 
     judge = None
     if not args.propose_only:
