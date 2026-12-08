@@ -1,0 +1,50 @@
+id: resource:arxiv:2609.11030
+resource_type: preprint
+title: 'The Agent Incident Registry: Toward Preventing Repeated AI Agent Failures'
+abstract: 'AI agents increasingly act through tools and delegated authority, but general incident
+  repositories rarely capture the mechanisms needed to compare public failures with agent-security
+  evaluations. We present the Agent Incident Registry (AIR) (Project page: https://enkryptai.com/air),
+  a source-linked catalog containing 487 records of agent-related events disclosed from 2022
+  through 2026. Each record includes supporting evidence, a stable identifier, and missingness-aware
+  labels for causal role, disclosure class, mechanism, and outcome. Among the 336 generative-system
+  records in which the agent acted, 81 involved realized harm (24\%). Realized outcomes concentrate
+  in in-the-wild and safety-failure records, while responsible disclosures and research demonstrations
+  are overwhelmingly demonstrated; the aggregate share therefore characterizes collection
+  composition rather than deployment risk. After initial curation, a second human reviewer
+  checked all 487 records and their existing labels for completeness and correctness. In a
+  deployment-analogue audit, InjecAgent''s 1,054 cases occupy three of AIR''s twelve surfaces
+  and are all attacker-triggered, whereas AIR contains 92 no-adversary safety failures. AIR
+  supports source-grounded case retrieval and evaluation-scope auditing, not failure-rate
+  or control-efficacy estimation.'
+authors:
+- Divyanshu Kumar
+- Rohith HN
+- Nitin Aravind Birur
+- Sahil Agarwal
+- Prashanth Harshangi
+organizations:
+- Anaconda
+affiliations:
+  Divyanshu Kumar:
+  - Anaconda
+  Rohith HN:
+  - Anaconda
+  Nitin Aravind Birur:
+  - Anaconda
+  Sahil Agarwal:
+  - Anaconda
+  Prashanth Harshangi:
+  - Anaconda
+published_at: '2026-09-10'
+url: https://arxiv.org/abs/2609.11030
+doi: 10.48550/arXiv.2609.11030
+arxiv_id: '2609.11030'
+openalex_id: W7212229987
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #118 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-08'
