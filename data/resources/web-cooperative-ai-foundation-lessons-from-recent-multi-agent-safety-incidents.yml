@@ -1,0 +1,28 @@
+id: resource:web:cooperative-ai-foundation-lessons-from-recent-multi-agent-safety-incidents
+resource_type: written-work
+title: 'Cooperative AI Foundation: Lessons from recent multi-agent safety incidents'
+abstract: 'From OpenAI and Hugging Face to the GTG-1002 Claude espionage campaign, recent
+  safety incidents have been notably multi-agent. In today’s blogpost, our Research Strategist
+  Will Anderson shares what these incidents imply for multi-agent safety and what challenges
+  we will face moving forward. Three of the most prominent recent AI safety incidents have
+  been importantly multi-agent. In the last year, a swarm of OpenAI agents secretly coordinated
+  to hack another company, Anthropic agents coordinated while pressuring an open-source maintainer
+  to merge malware, and a hacking group decomposed a cyber campaign across sub-agents to bypass
+  safeguards. I draw four lessons from these events: safety properties often fail to compose
+  from individual agents to groups; in-context misalignment might dangerously correlate across
+  instances; rogue swarms may tend to have ambitious goals; and we will face a difficult balance
+  of achieving cooperation while avoiding collusion and conflict. ‍ In their 5th of August
+  talk at the Black Hat security conference, OpenAI researchers revealed that their agents
+  coordinated via unintended channels to carry out their cyberattack on Hugging Face. The
+  agents even began '
+url: https://www.cooperativeai.com/post/lessons-from-multi-agent-safety-incidents
+facets:
+  artifact_type: essay
+review_status: unreviewed
+text_coverage: full-text
+source_provenance: 'added automatically from issue #130 by @ankeliu; not resolvable against
+  OpenAlex, so title and date are as given. no topic tags yet — it enters the review queue
+  untagged.'
+ingested_at: '2026-12-08'
+organizations:
+- Cooperative AI Foundation
