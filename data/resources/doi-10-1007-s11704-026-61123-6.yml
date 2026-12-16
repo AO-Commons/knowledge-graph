@@ -1,0 +1,55 @@
+id: resource:doi:10-1007-s11704-026-61123-6
+resource_type: peer-reviewed-paper
+title: 'Agent systems with harness engineering: a systematic survey'
+authors:
+- Xinyu Tang
+- Han Peng
+- Guoxin Chen
+- Yuze Shi
+- Zitao Su
+- Peiyu Liu
+- Wayne Xin Zhao
+- Yawen Li
+- Zhe Xue
+published_at: '2026-12-15'
+url: https://doi.org/10.1007/s11704-026-61123-6
+doi: 10.1007/s11704-026-61123-6
+openalex_id: W7252275573
+is_open_access: false
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 28
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: ALFWorld: Aligning Text and Embodied Environments for Intera; Agent-R1: A Unified
+  and Modular Framework for Agentic Reinfo; AgentBench: Evaluating LLMs as Agents; AgentVerse:
+  Facilitating Multi-Agent Collaboration and Explo; AutoAgents: A Framework for Automatic
+  Agent Generation; CAMEL: Communicative Agents for "Mind" Exploration of Large ; Chain-Of-Thought
+  Prompting Elicits Reasoning in Large Langua; ChatDev: Communicative Agents for Software
+  Development; Encouraging Divergent Thinking in Large Language Models thro; ExpeL: LLM Agents
+  Are Experiential Learners; Generative Agents: Interactive Simulacra of Human Behavior; Intelligent
+  agents: theory and practice; Large Language Models Are Zero-Shot Reasoners; MetaGPT: Meta
+  Programming for A Multi-Agent Collaborative Fr; OSWorld: Benchmarking Multimodal Agents
+  for Open-Ended Tasks; OpenHands: An Open Platform for AI Software Developers as Ge; Proximal
+  Policy Optimization Algorithms; ReAct: Synergizing Reasoning and Acting in Language Models;
+  Reflexion: language agents with verbal reinforcement learnin; Role play with large language
+  models; SWE-agent: Agent-Computer Interfaces Enable Automated Softwa; Self-Refine: Iterative
+  Refinement with Self-Feedback; Toolformer: Language Models Can Teach Themselves to Use Tool;
+  Tree of Thoughts: Deliberate Problem Solving with Large Lang; VisualWebArena: Evaluating
+  Multimodal Agents on Realistic Vi; Voyager: An Open-Ended Embodied Agent with Large Language
+  Mo; WebShop: Towards Scalable Real-World Web Interaction with Gr; WebVoyager: Building an
+  End-to-End Web Agent with Large Mult. Scope scan by claude-opus-5: A systematic survey of
+  agent harness construction is a foundational method the field builds on rather than a study
+  of organizations where machines hold decision authority, which is exactly the section 15
+  pointer case (cf. Melting Pot). Heavy citation by 28 library papers confirms it is load-bearing
+  background, not in-scope organizational work, and no exclusion-register line applies. What
+  changes because agents hold authority: Nothing about agent authority changes directly, but
+  it consolidates the engineering substrate — scaffolding, tool interfaces, context and control
+  loops — that determines what an agent can actually be permitted to do when it holds operational
+  authority. Unreviewed, like everything that has not been through the review queue — and
+  machine-admitted as well as machine-resolved, so the scope judgment here is a model''s until
+  a person confirms it.'
+ingested_at: '2026-12-16'
+expansion_generation: 1
+is_borrowed_background: true

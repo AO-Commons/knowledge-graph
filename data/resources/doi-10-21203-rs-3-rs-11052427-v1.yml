@@ -1,0 +1,188 @@
+id: resource:doi:10-21203-rs-3-rs-11052427-v1
+resource_type: preprint
+title: 'Complex Problem Solving in Large Language Models: A Statistical Control Survey and
+  Diagnostic Framework'
+abstract: 'Complex problem solving (CPS) with large language models (LLMs) is often framed
+  as a matter of stronger reasoning or longer generation. Yet early-step error amplification,
+  prompt brittleness, and failures to revise incorrect commitments are difficult to explain
+  by missing knowledge or expressive capacity alone. This survey interprets CPS as a sequential
+  estimation-and-decision problem over a latent solution state. A controller maintains a belief
+  about an unobserved solution trajectory, updates it as noisy intermediate evidence arrives,
+  and decides whether to commit, verify, branch, roll back, or abstain to minimize expected
+  loss. Reasoning supplies candidate transitions and interpretations, whereas process control
+  shapes and evaluates those proposals and regulates subsequent transitions and observations.
+  Within this framework, we organize existing methods around five components: explicit state
+  representation, transition structuring, validation and constraint enforcement, search and
+  rollback, and uncertainty management. We also interpret evaluation metrics according to
+  the statistical quantities they estimate. The framework further yields a diagnostic hypothesis:
+  interventions should be most effective when they target the error or uncertainty component
+  implicated by an observed failure. We distinguish systematic, stochastic, and irreducible
+  error together with epistemic and aleatoric uncertainty, and call this alignment problem--control
+  fit and its failure control mismatch. For example, additional sampling may reduce sampling
+  variability while leaving a shared systematic error unchanged. This perspective clarifies
+  what current methods estimate and control, what remains uncontrolled, and why reliable validation,
+  targeted recovery, calibrated uncertainty, and matched-budget evaluation are central open
+  problems.'
+authors:
+- Jiazhang Cai
+- Tao Wang
+- Ruidong Zhang
+- Siyuan Li
+- Terry Ma
+- Luyang Fang
+- Haoran Lu
+- Huimin Cheng
+- Yingchuan Zhang
+- Shushan Wu
+- Rui Xie
+- Lin Tang
+- Chao Huang
+- Rongjie Liu
+- Ziyu Liu
+- Meizhi Yu
+- Yongkai Chen
+- Yifan Zhou
+- Zeliang Sun
+- Chang Liu
+- Zhen Xiang
+- Wei Xiao
+- Zixin Rao
+- Xinyi Liu
+- Yutong Hu
+- Mengrui Zhang
+- Jing Zhang
+- Weidi Luo
+- Jincheng Yu
+- Zhengliang Liu
+- Weihang You
+- Hanqi Jiang
+- Yi Pan
+- Junhao Chen
+- Xinliang Li
+- Tianming Liu
+- Wenxuan Zhong
+- Ping Ma
+organizations:
+- Boston University
+- Carnegie Mellon University
+- Harvard University
+- Icahn School of Medicine at Mount Sinai
+- Stanford University
+- The University of Texas MD Anderson Cancer Center
+- The University of Texas at Arlington
+- University of Arizona
+- University of Central Florida
+- University of Georgia
+affiliations:
+  Jiazhang Cai:
+  - Icahn School of Medicine at Mount Sinai
+  Tao Wang:
+  - University of Georgia
+  Ruidong Zhang:
+  - University of Georgia
+  Siyuan Li:
+  - University of Georgia
+  Terry Ma:
+  - Carnegie Mellon University
+  Luyang Fang:
+  - University of Georgia
+  Haoran Lu:
+  - University of Georgia
+  Huimin Cheng:
+  - Boston University
+  Yingchuan Zhang:
+  - University of Georgia
+  Shushan Wu:
+  - University of Georgia
+  Rui Xie:
+  - University of Central Florida
+  Lin Tang:
+  - Boston University
+  Chao Huang:
+  - University of Georgia
+  Rongjie Liu:
+  - University of Georgia
+  Ziyu Liu:
+  - University of Georgia
+  Meizhi Yu:
+  - University of Georgia
+  Yongkai Chen:
+  - Harvard University
+  Yifan Zhou:
+  - University of Georgia
+  Zeliang Sun:
+  - University of Georgia
+  Chang Liu:
+  - University of Central Florida
+  Zhen Xiang:
+  - University of Georgia
+  Wei Xiao:
+  - The University of Texas MD Anderson Cancer Center
+  Zixin Rao:
+  - University of Georgia
+  Xinyi Liu:
+  - University of Georgia
+  Yutong Hu:
+  - University of Georgia
+  Mengrui Zhang:
+  - Stanford University
+  Jing Zhang:
+  - The University of Texas at Arlington
+  Weidi Luo:
+  - University of Georgia
+  Jincheng Yu:
+  - University of Arizona
+  Zhengliang Liu:
+  - University of Georgia
+  Weihang You:
+  - University of Georgia
+  Hanqi Jiang:
+  - University of Georgia
+  Yi Pan:
+  - University of Georgia
+  Junhao Chen:
+  - University of Georgia
+  Xinliang Li:
+  - University of Georgia
+  Tianming Liu:
+  - University of Georgia
+  Wenxuan Zhong:
+  - University of Georgia
+  Ping Ma:
+  - University of Georgia
+published_at: '2026-12-10'
+url: https://doi.org/10.21203/rs.3.rs-11052427/v1
+doi: 10.21203/rs.3.rs-11052427/v1
+openalex_id: W7213910937
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 18
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: Beyond the Imitation Game: Quantifying and extrapolating the; Chain-Of-Thought
+  Prompting Elicits Reasoning in Large Langua; Do As I Can, Not As I Say: Grounding Language
+  in Robotic Aff; Encouraging Divergent Thinking in Large Language Models thro; Evaluating
+  Large Language Models Trained on Code; Generative Agents: Interactive Simulacra of Human
+  Behavior; How Can We Know When Language Models Know? On the Calibratio; Judging LLM-as-a-Judge
+  with MT-Bench and Chatbot Arena; Large Language Models Are Zero-Shot Reasoners; Large Language
+  Monkeys: Scaling Inference Compute with Repea; Measuring Massive Multitask Language Understanding;
+  Proximal Policy Optimization Algorithms; Scaling Large Language Model-based Multi-Agent
+  Collaboration; Self-Refine: Iterative Refinement with Self-Feedback; Toolformer: Language
+  Models Can Teach Themselves to Use Tool; Training Language Models to Follow Instructions
+  with Human F; Tree of Thoughts: Deliberate Problem Solving with Large Lang; Voyager: An
+  Open-Ended Embodied Agent with Large Language Mo. Scope scan by claude-opus-5: This is a
+  methods survey on LLM problem-solving control, not about organizations where machines hold
+  operational or decision authority, so it fails the scope test on its own terms. It is nonetheless
+  load-bearing — eighteen library papers build on its framing of validation, recovery and
+  calibrated uncertainty — which places it in section 15 as a pointer rather than an ingested
+  record. What changes because agents hold authority: Nothing directly about agent authority
+  changes; it supplies the diagnostic vocabulary (systematic vs. stochastic error, epistemic
+  vs. aleatoric uncertainty, commit/verify/rollback/abstain decisions) that underlies reliability
+  and abstention policies an agentic organization would depend on. Unreviewed, like everything
+  that has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-16'
+expansion_generation: 1
+is_borrowed_background: true

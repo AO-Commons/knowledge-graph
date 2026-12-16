@@ -1,0 +1,82 @@
+id: resource:arxiv:2612.17004
+resource_type: preprint
+title: 'RSIGames-Play: A Receipt-Grounded Framework for Cross-Episode Game Learning, Execution
+  Contracts, and Reproducibility Boundaries'
+abstract: A language-model agent that plays a real-time game can make two kinds of mistakes.
+  It can choose a bad action, or it can believe that an action happened when the game actually
+  did something else. Cross-episode learning makes the second kind worse, because a rule distilled
+  from misattributed outcomes carries the error into every later episode. We present RSIGames-Play,
+  an open-source framework that connects games through two-function adapters, grounds every
+  action claim in a receipt from the game, and learns rules across episodes only from receipt-backed,
+  paired evidence. Its receipt-grounded execution (RGE) contract stamps each snapshot with
+  a session, a revision, and an expiry, re-checks each intent at the execution boundary, persists
+  it before dispatch, releases it only on a matching terminal receipt, and keeps ambiguous
+  outcomes as unknown. A learning interface accepts a proposal only if it cites completed
+  receipts and pre-declares a two-arm comparison, and it returns supported, refuted, or unknown.
+  We examine the evidence at a pinned commit. In the real-time boss game CAIRNFALL, a learner
+  starting from empty knowledge wrote a 17-rule controller that won 28 of 30 sealed-seed games
+  (Wilson 95% interval [0.79, 0.98]), and all three SHA-256 commitments match. An archive
+  of 62 episodes (1,050 native steps) replays exactly. A receipt-derived rule predicts lava
+  deaths on 53 unseen seeds with no false positives, but its first paired test in play stays
+  at ceiling, because the adapter already gives the agent the same information. After the
+  pinned commit, GPT-6.2 Sol played 15.16 hours of GTA VI story mode through the same contract
+  without human intervention, reported here as an unranked showcase. We grade every claim
+  by reproducibility level, from artifact hashes through native replay to live re-execution.
+authors:
+- Lin Wang
+- YiJun Jiang
+- JunYe Chen
+- Yan Mo
+- YeYu Su
+- Shuaiqi Cheng
+- Zhidian Yuan
+- ChiHeng Xu
+organizations:
+- Peking University
+- Stevens Institute of Technology
+- The Hong Kong University of Science and Technology (Guangzhou)
+- Tsinghua University
+affiliations:
+  Yan Mo:
+  - Stevens Institute of Technology
+  Yeyu Su:
+  - Peking University
+  Shuaiqi Cheng:
+  - The Hong Kong University of Science and Technology (Guangzhou)
+  Zhidian Yuan:
+  - Tsinghua University
+published_at: '2026-12-10'
+url: https://arxiv.org/abs/2612.17004
+doi: 10.48550/arXiv.2612.17004
+arxiv_id: '2612.17004'
+openalex_id: W7250371001
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 12
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A Survey on Large Language Model-Based Game Agents; AI Agents That Matter; Cognitive
+  Architectures for Language Agents; Concrete Problems in AI Safety; ExpeL: LLM Agents Are
+  Experiential Learners; Generative Agents: Interactive Simulacra of Human Behavior; Human-level
+  play in the game of Diplomacy by combining langu; Not What You''ve Signed Up For: Compromising
+  Real-World LLM-I; Reflexion: language agents with verbal reinforcement learnin; Toolformer:
+  Language Models Can Teach Themselves to Use Tool; Tree of Thoughts: Deliberate Problem Solving
+  with Large Lang; Voyager: An Open-Ended Embodied Agent with Large Language Mo. Scope scan
+  by claude-opus-5: The work is about the action-attribution and verification boundary of
+  an autonomous agent''s operational authority, plus graded reproducibility of its claims,
+  which changes how agent-initiated actions are authorized, logged and audited in an agentic
+  organization. No exclusion-register line applies; it is not human collective decision-making,
+  token design, or general entity regulation, and it is more than an evaluation suite because
+  the contract itself is an authority-bounding mechanism. What changes because agents hold
+  authority: It supplies an execution-and-audit contract under which an agent''s authority
+  to act is bounded by confirmed receipts rather than self-reported belief — intents are persisted
+  before dispatch, released only on a matching terminal receipt, ambiguous outcomes held as
+  unknown, and learned rules promoted only from receipt-backed paired evidence — which is
+  directly how you would oversee and hold accountable a machine agent that acts on real systems.
+  Unreviewed, like everything that has not been through the review queue — and machine-admitted
+  as well as machine-resolved, so the scope judgment here is a model''s until a person confirms
+  it.'
+ingested_at: '2026-12-16'
+expansion_generation: 1

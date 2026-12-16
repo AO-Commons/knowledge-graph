@@ -1,0 +1,103 @@
+id: resource:arxiv:2612.17246
+resource_type: preprint
+title: Understanding and Harnessing Latent Knowledge in Large Foundation Models
+abstract: Large foundation models (LFMs) acquire knowledge that they do not always express
+  or use reliably. For example, rephrasing a question can disrupt factual recall, while a
+  model can answer a visual question correctly without using the image. To study this gap,
+  we define latent knowledge as learned information and regularities whose expression or use
+  is limited under specified task and access conditions. We trace its formation and organization,
+  relate it to parametric and implicit knowledge and to dark knowledge in distillation, and
+  compare studies by content, internal carrier, method, and supporting evidence. Behavioral
+  comparisons reveal when answers change, but attributing a change to knowledge access requires
+  accounting for the evidence each condition provides. Probes can recover information absent
+  from an answer, while targeted interventions on components and computational paths test
+  whether the model uses it to reach a decision. When performance improves, we must also ask
+  where the information comes from. A prompt may cue prior knowledge, a supervised readout
+  may learn part of the task, and a donor model may supply an item-specific clue. We therefore
+  assess reuse by asking how recipients perform on new inputs, whether they still need the
+  donor at inference, and which original capabilities they retain. We also review how studies
+  measure accessibility and stability, use internal signals to assess answer reliability and
+  model capabilities, and weigh gains against computational costs. Open questions include
+  how to validate perceptual and action knowledge that is hard to verbalize, distinguish elicitation
+  from new learning, and trace changes across architectures and updates. For scientific discovery,
+  world models, and agents, the question is whether inferred regularities withstand independent
+  tests, guide prediction and action in new settings, and can be revised in light of counterexamples.
+authors:
+- Fei Shen
+- Linrui Xu
+- Chuancheng Shi
+- Chenhang Cui
+- Yixin Xiang
+- Yue Feng
+- Shuyi Miao
+- Jian Yu
+- Xiaohao Liu
+- Jinhe Bi
+- Pengyang Shao
+- Yanpeng Sun
+- Xiaobo Xia
+- Tat-Seng Chua
+organizations:
+- National University of Singapore
+affiliations:
+  Fei Shen:
+  - National University of Singapore
+  Linrui Xu:
+  - National University of Singapore
+  Chuancheng Shi:
+  - National University of Singapore
+  Chenhang Cui:
+  - National University of Singapore
+  Yixin Xiang:
+  - National University of Singapore
+  Yue Feng:
+  - National University of Singapore
+  Shuyi Miao:
+  - National University of Singapore
+  Jian Yu:
+  - National University of Singapore
+  Xiaohao Liu:
+  - National University of Singapore
+  Jinhe Bi:
+  - National University of Singapore
+  Pengyang Shao:
+  - National University of Singapore
+  Yanpeng Sun:
+  - National University of Singapore
+  Xiaobo Xia:
+  - National University of Singapore
+  Tat-Seng Chua:
+  - National University of Singapore
+published_at: '2026-12-10'
+url: https://arxiv.org/abs/2612.17246
+doi: 10.48550/arXiv.2612.17246
+arxiv_id: '2612.17246'
+openalex_id: W7250379850
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 2 by citation expansion: cites 15
+  records already held, which is at or above the threshold of 3 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AutoGen: Enabling Next-Gen
+  LLM Applications via Multi-Agent ; Beyond the Imitation Game: Quantifying and extrapolating
+  the; CAMEL: Communicative Agents for "Mind" Exploration of Large ; Constitutional AI: Harmlessness
+  from AI Feedback; Holistic Evaluation of Language Models; Large Language Models Are Zero-Shot
+  Reasoners; Learning to summarize from human feedback; Llama 2: Open Foundation and Fine-Tuned
+  Chat Models; Measuring Massive Multitask Language Understanding; Performative Prediction;
+  Reflexion: language agents with verbal reinforcement learnin; Training Language Models to
+  Follow Instructions with Human F; Training a Helpful and Harmless Assistant with Reinforcement;
+  Tree of Thoughts: Deliberate Problem Solving with Large Lang. Scope scan by claude-opus-5:
+  This is a model-interpretability/capability survey — load-bearing for assessing whether
+  an agent''s stated reasoning reflects what it actually knows and uses, which matters for
+  oversight and reliability signals, but it is not about organizations where agents hold authority.
+  It belongs as a section 15 pointer alongside other foundational method literature. What
+  changes because agents hold authority: Nothing about agent authority changes directly; the
+  survey concerns whether models possess and reliably express knowledge, which underpins but
+  does not address organizational delegation or accountability. Unreviewed, like everything
+  that has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-16'
+expansion_generation: 2
+is_borrowed_background: true

@@ -1,0 +1,73 @@
+id: resource:doi:10-58776-ijitcsa-v4i3-280
+resource_type: peer-reviewed-paper
+title: 'TaskWeave: Budget-Aware Hierarchical Tool Routing for Tool-Using Agents under Executable
+  Feedback'
+abstract: 'Long-horizon agentic systems routinely interleave planning, generation, verification,
+  and repair through heterogeneous tools, yet they remain fragile under fixed round and token
+  budgets. The central systems problem is not merely whether an agent can recover from failure,
+  but whether it can decide which corrective tool to invoke, when to stop, and how to spend
+  a limited recovery budget without degenerating into expensive low-yield retries. This paper
+  reconstructs that problem as budget-aware hierarchical tool routing. We present TaskWeave,
+  a closed-loop routing layer that separates failure diagnosis from repair execution and routes
+  failed trajectories through a hierarchy of corrective tools ranging from deterministic low-cost
+  patching to deep regeneration. The framework maintains an explicit round–token budget, produces
+  structured diagnostic state from execution traces and hidden-test feedback, triggers repair
+  only when the estimated value of intervention exceeds a configurable threshold, and retrieves
+  failure-type-indexed priors from a memory of past failures to reduce repeated mistakes.
+  To keep the evidentiary scope defensible, we validate the framework on executable-feedback
+  multi-agent code generation, where correctness is grounded by hidden tests and perturbations
+  can be replayed deterministically through manifest-based fault injection. Under identical
+  budgets and fault manifests, TaskWeave achieves 63.41% Pass@1 on HumanEval, 53.05% on HumanEval+,
+  and 46.84% on MBPP, corresponding to recovery ratios of 95.65%, 89.29%, and 115.75%, respectively.
+  Across datasets, collaboration topologies, and backbone models, the main pattern is consistent:
+  structured diagnosis plus hierarchical routing restores most of the recoverable performance
+  while materially reducing token cost per unit recovery relative to unguided self-refinement,
+  always-regenerate strategies, and defense-style checker baselines. The results support a
+  conservative but important claim: budget-aware routing is a better abstraction than undifferentiated
+  retrying for resilient tool-using agents. At the same time, the empirical evidence in this
+  paper remains code-centric; broader multimodal deployment is an architectural extension
+  rather than an experimentally settled conclusion.'
+authors:
+- Pathin kanwal Munish
+- Mohan Satin Nayudu
+organizations:
+- Quantum University
+affiliations:
+  Pathin kanwal Munish:
+  - Quantum University
+  Mohan Satin Nayudu:
+  - Quantum University
+published_at: '2026-12-11'
+url: https://doi.org/10.58776/ijitcsa.v4i3.280
+doi: 10.58776/ijitcsa.v4i3.280
+openalex_id: W7250732087
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 14
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AgentVerse: Facilitating Multi-Agent Collaboration and Explo; AutoAgents: A Framework
+  for Automatic Agent Generation; AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent
+  ; ChatDev: Communicative Agents for Software Development; Evaluating Large Language Models
+  Trained on Code; Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena; Large Language
+  Model based Multi-Agents: A Survey of Progres; Magentic-One: A Generalist Multi-Agent System
+  for Solving Co; MetaGPT: Meta Programming for A Multi-Agent Collaborative Fr; Mind2Web:
+  Towards a Generalist Agent for the Web; Multi-Agent Collaboration Mechanisms: A Survey of
+  LLMs; OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks; Reflexion: language
+  agents with verbal reinforcement learnin; Self-Refine: Iterative Refinement with Self-Feedback.
+  Scope scan by claude-opus-5: TaskWeave is a method paper on resilient tool routing validated
+  by Pass@1 on code benchmarks, not a study of organizations where machine agents hold operational
+  or decision authority, so it fails the scope test on its own terms. It is nonetheless load-bearing
+  infrastructure that the library''s papers build on for budgeted escalation and failure diagnosis,
+  which is exactly the section 15 pointer case rather than a refusal. What changes because
+  agents hold authority: Little changes directly: the paper is a systems-level efficiency
+  result about when a tool-using agent should escalate repair under a fixed round-token budget,
+  though its explicit value-of-intervention threshold and failure-indexed memory are the kind
+  of stop/escalate machinery an agent-authority operator would reuse. Unreviewed, like everything
+  that has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-16'
+expansion_generation: 1
+is_borrowed_background: true

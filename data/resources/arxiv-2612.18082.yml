@@ -1,0 +1,216 @@
+id: resource:arxiv:2612.18082
+resource_type: preprint
+title: 'CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications'
+abstract: 'While research on multi-agent systems has shown their potential to handle increasingly
+  complex tasks, we aim to provide a research infrastructure for finding the scaling laws
+  of agents, which we hypothesize emerge from scaling the number of agents, environments,
+  and evolution. Guided by this, we propose CAMEL, a multi-agent framework built on four core
+  principles: evolvability, scalability, statefulness, and code-as-prompt. It provides a suite
+  of plug-and-play modular components, with interfaces designed for both autonomous coding
+  agents and human developers. We empirically evaluate the framework on 30+ benchmarks and
+  applications across several domains, demonstrating its generality and effectiveness. CAMEL
+  is open-sourced under the Apache-2.0 license and has received over 18,000 stars and 2,200
+  forks.'
+authors:
+- CAMEL-AI. org
+- Guohao Li
+- Wendong Fan
+- Ziyi Yang
+- Aznaur Aliev
+- Ahmed Awelkair
+- Canyu Chen
+- Hongyi Chen
+- Junting Chen
+- Linyao Chen
+- Zikang Chen
+- Ziqi Chen
+- Lixue Cheng
+- Zifeng Ding
+- Yiqun Duan
+- Peilin Feng
+- Hejia Geng
+- Hasan Abed Al Kader Hammoud
+- Rui Han
+- Hesam Sheikh Hassani
+- Yuan He
+- Bonian Hu
+- Xianglong Hu
+- Shengsong Huang
+- Hani Itani
+- Xiaotian Jin
+- Neil Johnson
+- Shiyang Lai
+- Wenxuan Li
+- Yue Li
+- Yihan Lin
+- Yuzhe Lin
+- Lihua Liu
+- Yuzhen Mao
+- Rishabh
+- Jino Rohit
+- Yachao Shang
+- Parth Sharma
+- Qijia Shen
+- Xiangyu Shi
+- Yunmeng Shu
+- Ishneet Sukhvinder Singh
+- Zhilong Song
+- Tao Sun
+- Tanuj Taneja
+- Maoquan Wang
+- Yifeng Wang
+- Keli Wen
+- Bowei Xia
+- Chengxing Xie
+- Yao Xie
+- Yuqin Xie
+- Yujie Xiong
+- Huihui Xu
+- Tianqi Xu
+- Anjie Yang
+- Qianshuo Ye
+- Ziyu Ye
+- Lei Zhang
+- Puzhen Zhang
+- Qizheng Zhang
+- Tong Zhang
+- Wenjun Zhang
+- Yuwen Ebony Zhang
+- Zaibin Zhang
+- Zecheng Zhang
+- Zeyu Zhang
+- Yue Zhao
+- Yunfei Zhao
+- Waleed Alzarooni
+- Chios Chen
+- Liheng Chen
+- Sixiang Chen
+- Sizhou Chen
+- Lawrence Leroy Tze Yao Chieng
+- Wuzhenhan Dai
+- Tianyu Fu
+- Xin Guo
+- Zhaoyang Han
+- Jonathan Hedley
+- Enhao Huang
+- Siqi Huang
+- Xingyue Huang
+- Zhiqi Huang
+- Xiangru Jian
+- Shufan Jiang
+- Can Jin
+- Xuanfa Jin
+- Komal Kumar
+- Yueming Lai
+- Yutao Lai
+- Huatao Li
+- Hao Liang
+- Kevin Qinghong Lin
+- Tengxuan Liu
+- Zhuohan Long
+- Samuele Marro
+- Wei Pang
+- Kanglu Pei
+- Siyuan Qian
+- Rushi Qiang
+- Sisi Qu
+- Qiushi Sun
+- Ziyan Wang
+- Zhenhao Wong
+- Minghao Wu
+- Mingyan Wu
+- Qingpo Wuwu
+- Zhiheng Xi
+- Xiaofei Xie
+- Guochen Yan
+- Yingxuan Yang
+- Yuhang Yao
+- Rui Ye
+- Zhenfei Yin
+- Jialin Yu
+- Jiongchi Yu
+- Sukwon Yun
+- Boer Zhang
+- Guibin Zhang
+- Hejia Zhang
+- Junming Zhang
+- Kevin Zhang
+- Liwen Zhang
+- Xinnan Zhang
+- Zhiyu Zhao
+- Dongzhuoran Zhou
+- Heng Zhou
+- Yang Zhou
+- Yuqicheng Zhu
+- Zeyu Zhu
+- Boualem Benatallah
+- Abdelhamid Bouchachia
+- Josep Carmona
+- Siheng Chen
+- Tianlong Chen
+- Hisham Cholakkal
+- Yali Du
+- James Evans
+- Yi R. Fung
+- Tao Gui
+- Xi He
+- Ivan Laptev
+- Yiming Li
+- Francesco Pinto
+- Fabio Pizzati
+- Chen Qian
+- Kui Ren
+- Qibing Ren
+- Christian Schroeder
+- Mike Zheng Shou
+- Dacheng Tao
+- Athanasios V. Vasilakos
+- Benyou Wang
+- Yu Wang
+- Zhongyu Wei
+- Mengyue Yang
+- Zhaohui Yang
+- Chao Zhang
+- Shanghang Zhang
+- Weinan Zhang
+- Wentao Zhang
+- Liang Zheng
+- M. Tamer Özsu
+- Bernard Ghanem
+- Philip Torr
+published_at: '2026-12-11'
+url: https://arxiv.org/abs/2612.18082
+doi: 10.48550/arXiv.2612.18082
+arxiv_id: '2612.18082'
+openalex_id: W7251522996
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 16
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AgentVerse: Facilitating Multi-Agent Collaboration and Explo; AutoGen: Enabling
+  Next-Gen LLM Applications via Multi-Agent ; CAMEL: Communicative Agents for "Mind" Exploration
+  of Large ; Chain-Of-Thought Prompting Elicits Reasoning in Large Langua; ChatDev: Communicative
+  Agents for Software Development; Generative Agents: Interactive Simulacra of Human Behavior;
+  InjecAgent: Benchmarking Indirect Prompt Injections in Tool-; Judging LLM-as-a-Judge with
+  MT-Bench and Chatbot Arena; MetaGPT: Meta Programming for A Multi-Agent Collaborative Fr;
+  Not What You''ve Signed Up For: Compromising Real-World LLM-I; OSWorld: Benchmarking Multimodal
+  Agents for Open-Ended Tasks; OpenHands: An Open Platform for AI Software Developers as Ge;
+  ReAct: Synergizing Reasoning and Acting in Language Models; Social Simulacra: Creating Populated
+  Prototypes for Social C; Tree of Thoughts: Deliberate Problem Solving with Large Lang; Voyager:
+  An Open-Ended Embodied Agent with Large Language Mo. Scope scan by claude-opus-5: CAMEL
+  is a general multi-agent engineering framework and benchmark infrastructure, not a study
+  of organizations where agents hold operational or decision authority, so it fails the scope
+  test on its own terms. But with 16 citing papers in the library it is genuinely load-bearing
+  foundational method for the field, which is exactly the section 15 borrowed-background case
+  alongside Melting Pot. What changes because agents hold authority: Nothing about agent authority
+  changes because of this work; it supplies the infrastructure substrate (modular components,
+  statefulness, scaling of agent populations) on which agentic organizations are commonly
+  built. Unreviewed, like everything that has not been through the review queue — and machine-admitted
+  as well as machine-resolved, so the scope judgment here is a model''s until a person confirms
+  it.'
+ingested_at: '2026-12-16'
+expansion_generation: 1
+is_borrowed_background: true

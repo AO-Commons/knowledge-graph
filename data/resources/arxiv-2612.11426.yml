@@ -1,0 +1,83 @@
+id: resource:arxiv:2612.11426
+resource_type: preprint
+title: 'Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration'
+abstract: 'Large Language Model (LLM)-based agents face persistent limitations on complex,
+  long-horizon tasks, including bounded context windows, narrow reasoning trajectories, and
+  limited self-correction. Multi-agent systems address these limitations through collaborative
+  intelligence, defined as the system-level capability to solve complex tasks via specialized
+  roles, parallel exploration, and cross-verification. This paper presents a systematic review
+  of collaborative intelligence in LLM-based multi-agent systems, providing a comprehensive
+  overview of its foundations, key mechanisms, and future directions. Specifically, we first
+  introduce the fundamental concepts of individual intelligence, multi-agent systems, and
+  collaborative intelligence, establishing the basis for understanding multi-agent collaboration.
+  We then examine three interconnected aspects of collaborative intelligence: (i) Collaborative
+  Organization, which examines how agents are organized through system architectures, collaborative
+  patterns, and interaction modes; (ii) Runtime Coordination, which investigates how collaboration
+  is executed through organization selection, inter-agent communication, and runtime state
+  management; and (iii) System Evolution, which explores how execution feedback drives the
+  evolution of individual agents, collaborative systems, and the policies governing their
+  continuous improvement. These aspects provide a comprehensive view of how multi-agent systems
+  are structured, coordinated, and continuously improved. Beyond these core mechanisms, we
+  summarize open challenges spanning trustworthiness, self-improvement risks, scaling limits,
+  communication bottlenecks, and fair evaluation, alongside a target-oriented taxonomy of
+  benchmarks and representative application domains. Related resources are collected for the
+  community at https://github.com/DEEP-JLU/Awesome-Multi-Agent-Collaboration.'
+authors:
+- Yuanyu Fu
+- Ruicheng Ma
+- Yuyuan Feng
+- Nanqing Wang
+- Chenyang Wang
+- Changrui Zhang
+- Haoyu Dou
+- Yilin Xiao
+- Juan Chen
+- Jiapu Wang
+- Cunquan Qu
+- Qi Wang
+- Xin Wang
+- Xiao Huang
+- Qinggang Zhang
+- Yi Chang
+published_at: '2026-12-07'
+url: https://arxiv.org/abs/2612.11426
+doi: 10.48550/arXiv.2612.11426
+arxiv_id: '2612.11426'
+openalex_id: W7248764519
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 26
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A Dynamic LLM-Powered Agent Network for Task-Oriented Agent ; A survey on large
+  language model based autonomous agents; AgentVerse: Facilitating Multi-Agent Collaboration
+  and Explo; Agentic Harness Engineering: Observability-Driven Automatic ; Algorithmic Collusion
+  by Large Language Models; AutoAgents: A Framework for Automatic Agent Generation; AutoGen:
+  Enabling Next-Gen LLM Applications via Multi-Agent ; CAMEL: Communicative Agents for "Mind"
+  Exploration of Large ; ChatDev: Communicative Agents for Software Development; ChatEval:
+  Towards Better LLM-based Evaluators through Multi-; Cognitive Architectures for Language
+  Agents; CompeteAI: Understanding the Competition Dynamics in Large L; Cooperate or Collapse:
+  Emergence of Sustainable Cooperation ; Detecting Multi-Agent Collusion Through Multi-Agent
+  Interpre; Encouraging Divergent Thinking in Large Language Models thro; EvoTeam: Multi-Agent
+  Collaboration via Evolving Teams; Generative Agents: Interactive Simulacra of Human Behavior;
+  Improving Factuality and Reasoning in Language Models throug; Large Language Model based
+  Multi-Agents: A Survey of Progres; Magentic-One: A Generalist Multi-Agent System for Solving
+  Co; MetaGPT: Meta Programming for A Multi-Agent Collaborative Fr; Multi-Agent Collaboration
+  Mechanisms: A Survey of LLMs; Strategic Collusion of LLM Agents: Market Division in Multi-;
+  The Rise and Potential of Large Language Model Based Agents:; What Improves, Who Drives
+  It: A Roadmap Towards Reliable Rec; Why Do Multi-Agent LLM Systems Fail?. Scope scan by
+  claude-opus-5: The paper is directly about how machine agents are organized, coordinated,
+  and allowed to evolve their own policies, which is the internal-structure question of an
+  agentic organization, not adjacent human collective decision-making. Its open-challenge
+  sections on trustworthiness, self-improvement risk, and evaluation fairness bear on oversight
+  and accountability of delegated agent authority; no exclusion-register line applies. What
+  changes because agents hold authority: It supplies the design vocabulary — architectures,
+  role specialization, collaborative patterns, runtime coordination and state management,
+  and feedback-driven system evolution — for structuring an organization whose operational
+  work is carried out and self-modified by machine agents rather than people. Unreviewed,
+  like everything that has not been through the review queue — and machine-admitted as well
+  as machine-resolved, so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-16'
+expansion_generation: 1

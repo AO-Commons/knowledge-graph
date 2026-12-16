@@ -1,0 +1,101 @@
+id: resource:doi:10-3389-fninf-2026-1998090
+resource_type: peer-reviewed-paper
+title: 'Agentic artificial intelligence: a survey of architectures, multi-agent collaboration,
+  evaluation and open challenges'
+abstract: Large language models (LLMs) are no longer used only for answering a single question
+  in a chat window. They are increasingly placed inside systems that plan a task, call external
+  tools, remember past events, observe the result of their own actions and try again when
+  something fails. Such systems are commonly referred to as agentic AI and they are being
+  adopted in software engineering, web automation, scientific discovery and healthcare. However,
+  the literature on this topic has expanded rapidly and in several directions, so the terminology,
+  design choices and evaluation practices are often not comparable across papers. In this
+  review, we survey the research on LLM-based agentic AI with a focus on presenting the key
+  ideas. We first trace how the classical notion of an intelligent agent is connected with
+  the modern LLM-based agent, and we give a small formal description of the agent loop. We
+  then organize existing work into a taxonomy that covers the core components of a single
+  agent (profile, perception, memory, reasoning and planning, tool use, reflection), the ways
+  in which several agents are organized to collaborate, and the main application domains.
+  A large part of the review is dedicated to evaluation, where we compare widely used benchmarks
+  and discuss why success rate alone is an incomplete measure when cost and reliability are
+  ignored. We also summarize the security and safety risks that appear when a model is allowed
+  to take real actions, including indirect prompt injection and harmful tool use, together
+  with the mitigation strategies proposed so far. Open problems such as long-horizon reliability,
+  memory management, efficient evaluation and human oversight are discussed at the end, since
+  we believe they will shape the next phase of research on agentic AI.
+authors:
+- Mohd Dilshad Ansari
+- Saikiran Gogineni
+- Harun Elkiran
+- Yuvaraju Chinnam
+- Goddumarri Suryanarayana
+- Jawad Rasheed
+organizations:
+- Istanbul Medipol University
+- Malla Reddy University
+- SRM University
+- Symbiosis International (Deemed University)
+- Yıldız Technical University
+affiliations:
+  Mohd Dilshad Ansari:
+  - SRM University
+  Saikiran Gogineni:
+  - Malla Reddy University
+  Harun Elkiran:
+  - Istanbul Medipol University
+  Yuvaraju Chinnam:
+  - Malla Reddy University
+  Goddumarri Suryanarayana:
+  - Symbiosis International (Deemed University)
+  Jawad Rasheed:
+  - Yıldız Technical University
+published_at: '2026-12-11'
+url: https://doi.org/10.3389/fninf.2026.1998090
+doi: 10.3389/fninf.2026.1998090
+openalex_id: W7250379585
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 45
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A Survey on the Memory Mechanism of Large Language Model-bas; A survey on large
+  language model based autonomous agents; AI Agents That Matter; AI Agents vs. Agentic AI:
+  A Conceptual taxonomy, application; ALFWorld: Aligning Text and Embodied Environments for
+  Intera; AgentBench: Evaluating LLMs as Agents; AutoGen: Enabling Next-Gen LLM Applications
+  via Multi-Agent ; CAMEL: Communicative Agents for "Mind" Exploration of Large ; Chain-Of-Thought
+  Prompting Elicits Reasoning in Large Langua; ChatDev: Communicative Agents for Software
+  Development; ChatEval: Towards Better LLM-based Evaluators through Multi-; Cognitive Architectures
+  for Language Agents; Concrete Problems in AI Safety; Constitutional AI: Harmlessness from
+  AI Feedback; Deep reinforcement learning from human preferences; Do As I Can, Not As I Say:
+  Grounding Language in Robotic Aff; Emergent Abilities of Large Language Models; Encouraging
+  Divergent Thinking in Large Language Models thro; Evaluating Large Language Models Trained
+  on Code; GPT-4 Technical Report; Generative Agents: Interactive Simulacra of Human Behavior;
+  Harms from Increasingly Agentic Algorithmic Systems; InjecAgent: Benchmarking Indirect Prompt
+  Injections in Tool-; Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena; Language Models
+  are Few-Shot Learners; Large Language Model based Multi-Agents: A Survey of Progres; Large
+  Language Models Are Zero-Shot Reasoners; Llama 2: Open Foundation and Fine-Tuned Chat Models;
+  MedAgents: Large Language Models as Collaborators for Zero-s; MetaGPT: Meta Programming
+  for A Multi-Agent Collaborative Fr; Mind2Web: Towards a Generalist Agent for the Web; Multi-Agent
+  Collaboration Mechanisms: A Survey of LLMs; Not What You''ve Signed Up For: Compromising
+  Real-World LLM-I; OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks; Reflexion:
+  language agents with verbal reinforcement learnin; SWE-agent: Agent-Computer Interfaces
+  Enable Automated Softwa; Self-Refine: Iterative Refinement with Self-Feedback; Toolformer:
+  Language Models Can Teach Themselves to Use Tool; Training Language Models to Follow Instructions
+  with Human F; Tree of Thoughts: Deliberate Problem Solving with Large Lang; VisualWebArena:
+  Evaluating Multimodal Agents on Realistic Vi; Voyager: An Open-Ended Embodied Agent with
+  Large Language Mo; WebGPT: Browser-assisted question-answering with human feedb; WebShop:
+  Towards Scalable Real-World Web Interaction with Gr; Why Do Multi-Agent LLM Systems Fail?.
+  Scope scan by claude-opus-5: This is a general technical survey of LLM agent design and
+  evaluation, not a study of organizations where agents hold operational or decision authority,
+  so it fails the scope test on its own terms. But its taxonomy of multi-agent organization,
+  evaluation beyond success rate, and action-taking risk (prompt injection, harmful tool use)
+  is load-bearing vocabulary the library''s papers build on, which is exactly the section
+  15 pointer role. What changes because agents hold authority: Nothing directly — it catalogues
+  agent architectures, collaboration patterns, benchmarks and action-taking risks rather than
+  how authority is delegated, exercised or accounted for inside an organization. Unreviewed,
+  like everything that has not been through the review queue — and machine-admitted as well
+  as machine-resolved, so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-16'
+expansion_generation: 1
+is_borrowed_background: true

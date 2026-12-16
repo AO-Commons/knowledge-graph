@@ -1,0 +1,72 @@
+id: resource:doi:10-61710-x774d277
+resource_type: peer-reviewed-paper
+title: 'Large Language Models: A Review of Architectures, Model Engineering, Training Paradigms,
+  Evaluation, Applications, and Open Challenges'
+abstract: 'Large language models have evolved from a niche area of natural language processing
+  into more akin to infrastructure in less than 10 years. They now reside in classrooms, clinics,
+  code editors and research pipelines. In this review, the questions that are to be asked
+  about that shift are: “What are these systems?”, “How are these systems built?”, “How can
+  anyone know if these systems work?”, and “Where do these systems fail?” It is a narrative
+  review and selection of sources was not undertaken in an exhaustive protocol-driven search,
+  but was done for influence and a good representation of a line of work. The account is organised
+  along five dimensions architecture, training and adaptation, knowledge augmentation, evaluation,
+  and the limits on deployment. Three arguments run through it. The first is that scale is
+  no longer the sole driver of progress: since 2023 much of the gains have come from better
+  data, sparse computation and post-training, and parameter count alone is an insufficient
+  indicator of what a model can do; it must be considered together with active parameters,
+  computational cost, memory requirements, training data and inference budget. The second
+  concerns hallucination, which is usually treated as an engineering defect but is better
+  read as a rational response to how models are scored — if a wrong answer and an admission
+  of ignorance both earn zero, guessing is the winning strategy. The third is that benchmark
+  scores are not as good as they are sometimes thought to be; public benchmarks are subject
+  to training-data contamination. These arguments lead to seven research directions (summarized
+  in the conclusion), where a number of them are relevant to the needs of Arabic and other
+  low-resource languages.'
+authors:
+- Nadia Mahmood Hussien
+- Samira Kader Hussain
+- Basim K. Abbas
+organizations:
+- Mustansiriyah University
+affiliations:
+  Nadia Mahmood Hussien:
+  - Mustansiriyah University
+  Samira Kader Hussain:
+  - Mustansiriyah University
+  Basim K. Abbas:
+  - Mustansiriyah University
+published_at: '2026-12-15'
+url: https://doi.org/10.61710/x774d277
+doi: 10.61710/x774d277
+openalex_id: W7251766396
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 2 by citation expansion: cites 19
+  records already held, which is at or above the threshold of 3 for this generation. Connected
+  records: Beyond the Imitation Game: Quantifying and extrapolating the; Chain-Of-Thought
+  Prompting Elicits Reasoning in Large Langua; Constitutional AI: Harmlessness from AI Feedback;
+  Deep reinforcement learning from human preferences; Emergent Abilities of Large Language
+  Models; Evaluating Large Language Models Trained on Code; Holistic Evaluation of Language
+  Models; Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena; LLaMA: Open and Efficient
+  Foundation Language Models; Language Models are Few-Shot Learners; Large Language Models
+  Are Zero-Shot Reasoners; Llama 2: Open Foundation and Fine-Tuned Chat Models; Measuring
+  Massive Multitask Language Understanding; Not What You''ve Signed Up For: Compromising Real-World
+  LLM-I; ReAct: Synergizing Reasoning and Acting in Language Models; Reflexion: language agents
+  with verbal reinforcement learnin; Toolformer: Language Models Can Teach Themselves to Use
+  Tool; Training Language Models to Follow Instructions with Human F; TruthfulQA: Measuring
+  How Models Mimic Human Falsehoods. Scope scan by claude-opus-5: A narrative review of LLM
+  architectures, training and evaluation is foundational substrate rather than material about
+  organizations where machines hold authority, so it fits section 15''s borrowed-background
+  role alongside evaluation suites. It is cited broadly by the library''s papers as the technical
+  base, which justifies a pointer but not ingestion into scope. What changes because agents
+  hold authority: Nothing directly — it is a general LLM survey — though its points on benchmark
+  contamination and hallucination-as-scoring-artifact inform how one would evaluate the components
+  that agents are built from. Unreviewed, like everything that has not been through the review
+  queue — and machine-admitted as well as machine-resolved, so the scope judgment here is
+  a model''s until a person confirms it.'
+ingested_at: '2026-12-16'
+expansion_generation: 2
+is_borrowed_background: true

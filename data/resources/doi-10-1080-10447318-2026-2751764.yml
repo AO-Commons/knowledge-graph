@@ -1,0 +1,66 @@
+id: resource:doi:10-1080-10447318-2026-2751764
+resource_type: peer-reviewed-paper
+title: 'Agentic AI Ethics and Governance: A Framework for AI Systems That Plan, Act, and Adapt'
+abstract: Agentic AI ethics and governance require evaluating how systems plan, act, and adapt
+  across action sequences. This paper develops a five-dimensional evaluative framework named
+  TRACE that comprises Temporal Consistency, Responsive Accountability, Adaptive Alignment,
+  Contextual Sensitivity, and Evaluative Transparency. We synthesized documented failure modes
+  and conducted an analysis of developer-reported risks in 9,160 public GitHub issue threads
+  from seven open-source agentic AI repositories. Among 6,111 agentic-relevant threads, Temporal
+  Consistency was most prevalent (38.9%), followed by Adaptive Alignment (29.0%), Evaluative
+  Transparency (14.2%), Responsive Accountability (12.9%), and Contextual Sensitivity (8.9%),
+  highlighting failures of agentic conduct, including loops, unstable memory, persistent state
+  errors, repeated retries, and cumulative inconsistency. TRACE spans agent, sociotechnical,
+  and institutional levels and provides practical indicators across the agent lifecycle. The
+  framework extends ethical evaluation beyond discrete outputs to the acceptability of agentic
+  conduct across time, contexts, and levels of autonomy, offering a structured basis for research,
+  system evaluation, and governance.
+authors:
+- Gabriel Rongyang Lau
+- Fiona Fui-Hoon Nah
+- Andree Hartanto
+organizations:
+- Nanyang Technological University
+- Singapore Management University
+affiliations:
+  Gabriel Rongyang Lau:
+  - Nanyang Technological University
+  Fiona Fui‐Hoon Nah:
+  - Singapore Management University
+  Andree Hartanto:
+  - Singapore Management University
+published_at: '2026-12-09'
+url: https://doi.org/10.1080/10447318.2026.2751764
+doi: 10.1080/10447318.2026.2751764
+openalex_id: W7249927022
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 17
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AI Agents vs. Agentic AI: A Conceptual taxonomy, application; Accountability in
+  artificial intelligence: what it is and ho; Agentic Misalignment: How LLMs Could Be Insider
+  Threats; Agentic profiles for effective AI governance; Alignment faking in large language
+  models; Complacency and Bias in Human Use of Automation: An Attentio; Evaluating AI Alignment
+  in LLMs: Output Analysis of Value Pr; Four Responsibility Gaps with Artificial Intelligence:
+  Why t; Fully Autonomous AI Agents Should Not be Developed; Generative Agents: Interactive
+  Simulacra of Human Behavior; Harms from Increasingly Agentic Algorithmic Systems; Humans
+  and Automation: Use, Misuse, Disuse, Abuse; Infrastructure for AI Agents; Multi-Agent Risks
+  from Advanced AI; The Ethics of Advanced AI Assistants; The responsibility gap: Ascribing
+  responsibility for the act; Visibility into AI Agents. Scope scan by claude-opus-5: No exclusion-register
+  line applies: this is agent-specific governance and accountability design, not human collective
+  decision-making, voting mechanism, or general entity regulation. The framework''s institutional-level
+  indicators and lifecycle accountability mapping directly inform how one would oversee and
+  hold accountable an organization in which agents plan and act with real authority. What
+  changes because agents hold authority: It gives oversight bodies a multi-level (agent, sociotechnical,
+  institutional) evaluative vocabulary and empirically-weighted failure taxonomy — temporal
+  consistency, responsive accountability, adaptive alignment, contextual sensitivity, evaluative
+  transparency — for judging the acceptability of an agent''s conduct across action sequences
+  rather than individual outputs, which is precisely the problem that arises when an agent
+  holds delegated operational authority. Unreviewed, like everything that has not been through
+  the review queue — and machine-admitted as well as machine-resolved, so the scope judgment
+  here is a model''s until a person confirms it.'
+ingested_at: '2026-12-16'
+expansion_generation: 1
