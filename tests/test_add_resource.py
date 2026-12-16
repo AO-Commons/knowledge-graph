@@ -476,6 +476,25 @@ class TestBylines:
         assert payload["title"] == "Governable agent organizations: a study"
         assert not any("OpenAlex titled it" in g for g in gaps)
 
+    def test_an_affiliation_for_someone_off_the_byline_is_dropped(self, monkeypatch):
+        """OpenAlex keys affiliations by its own spelling. Once arXiv's byline
+        replaces OpenAlex's, a key like "邢兆卿" or a misattributed "Jun Li"
+        matches nobody and must not be committed."""
+        import add_resource
+        from types import SimpleNamespace
+
+        class WithAuthorships(FakeWork):
+            authorships = [
+                SimpleNamespace(name="Helena Rong", institutions=["Tsinghua University"]),
+                SimpleNamespace(name="邢兆卿", institutions=["Jilin University"]),
+            ]
+
+        monkeypatch.setattr(add_resource.openalex, "resolve_work",
+                            lambda i, f: WithAuthorships())
+        payload, gaps = self._build(["Joel Z Leibo", "Helena Rong"])
+        assert set(payload["affiliations"]) == {"Helena Rong"}
+        assert any("邢兆卿" in g and "dropped" in g for g in gaps)
+
     def test_an_unreachable_arxiv_never_blocks_the_add(self, monkeypatch):
         """A byline check is a nicety. Losing a contribution to it would be a
         poor trade."""
