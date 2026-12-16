@@ -422,6 +422,23 @@ def paper_record(ident: dict, fields: dict, *, topics: list[str], author: str, i
             + (f" What the sources said: {' '.join(gaps)}" if gaps else "")
         )
 
+    # Affiliations come from OpenAlex's authorships, but the byline may now be
+    # arXiv's, and the two spell people differently: OpenAlex has keyed
+    # affiliations to "邢兆卿" for Zhaoqing Xing, to "Max Kleiman-weiner A",
+    # and to a "Jun Li" who is on no byline at all. A key that matches nobody
+    # on the final byline is dropped and reported, never committed — it fails
+    # the corpus checks and starts a second identity for the person.
+    byline = apply_index(authors, known_names or {})
+    affiliations = _affiliations(work)
+    stray = [who for who in affiliations if not any(same_person(who, a) for a in byline)]
+    if stray:
+        affiliations = {k: v for k, v in affiliations.items() if k not in stray}
+        gaps.append(
+            "OpenAlex gave affiliations for " + ", ".join(repr(s) for s in stray)
+            + ", who match no one on the byline — dropped; a person can attach "
+            "them to the right author"
+        )
+
     kind = "preprint" if ident.get("arxiv") else TYPES.get(work.type if work else "", "peer-reviewed-paper")
     if ident.get("arxiv"):
         resource_id = f"resource:arxiv:{ident['arxiv']}"
@@ -440,9 +457,9 @@ def paper_record(ident: dict, fields: dict, *, topics: list[str], author: str, i
         # The corpus is the authority on how a person's name is spelled, so a
         # freshly fetched byline is folded onto the spellings already held
         # rather than introducing a second one.
-        "authors": apply_index(authors, known_names or {}),
+        "authors": byline,
         "organizations": _fold_orgs(list(work.institutions) if work else []),
-        "affiliations": _affiliations(work),
+        "affiliations": affiliations,
         "published_at": (work.publication_date if work else None) or None,
         "url": url,
         "doi": doi,
