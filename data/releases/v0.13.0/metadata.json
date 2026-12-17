@@ -1,0 +1,32 @@
+{
+  "version": "v0.13.0",
+  "taxonomy_version": "v3",
+  "counts": {
+    "topics": 103,
+    "resources": 579,
+    "entities": 0,
+    "claims": 1182,
+    "organizations": 215,
+    "people": 3947,
+    "relationships": 24110,
+    "nodes": 6493
+  },
+  "relation_counts": {
+    "ABOUT": 1982,
+    "ADDRESSES": 77,
+    "AFFILIATED_WITH": 1166,
+    "AUTHORED": 4974,
+    "BEARS_ON": 79,
+    "CITES": 732,
+    "MAKES_CLAIM": 1182,
+    "PARENT_OF": 87,
+    "SIMILAR_TO": 11072,
+    "TAGGED_WITH": 2759
+  },
+  "confidence_counts": {
+    "EXTRACTED": 10081,
+    "INFERRED": 2138
+  },
+  "license": "CC-BY-4.0",
+  "attribution": "AO Commons — https://github.com/AO-Commons/knowledge-graph"
+}

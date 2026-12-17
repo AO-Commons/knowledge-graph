@@ -80,7 +80,7 @@ python3 -m pip install -e ".[scholarly]"
 aokg taxonomy --stats          # what loaded, per section
 aokg resolve                   # metadata and reference lists from OpenAlex
 aokg grow --propose-only       # papers the citation graph suggests adding
-aokg build --version v0.12.0   # a portable, checksummed release
+aokg build --version v0.13.0   # a portable, checksummed release
 pytest
 ```
 
