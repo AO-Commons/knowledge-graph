@@ -193,3 +193,44 @@ class TestTheExitCodes:
 
         code, payload = self._run(tmp_path, BODY, monkeypatch, read=fine)
         assert code == 0 and payload["kept"] == 3
+
+
+# --- the reply itself -------------------------------------------------------
+#
+# The first reading run stopped mid-string: thinking had used most of a
+# 16,000-token limit, and the log said "not JSON", which pointed at the parser.
+
+class _Block:
+    def __init__(self, text, kind="text"):
+        self.text, self.type = text, kind
+
+
+class _Reply:
+    def __init__(self, text, stop="end_turn"):
+        self.content = [_Block("", "thinking"), _Block(text)]
+        self.stop_reason = stop
+
+
+class TestTheReply:
+    def test_a_reply_cut_off_at_the_limit_says_so(self):
+        with pytest.raises(reader.ReadingError, match="cut off at the output limit"):
+            reader.reply_text(_Reply('{"claims": [{"text": "unfin', stop="max_tokens"))
+
+    def test_a_declined_reading_says_so(self):
+        with pytest.raises(reader.ReadingError, match="declined"):
+            reader.reply_text(_Reply("", stop="refusal"))
+
+    def test_a_finished_reply_is_its_text_without_the_thinking(self):
+        assert reader.reply_text(_Reply('{"claims": []}')) == '{"claims": []}'
+
+    def test_a_quote_holding_a_code_fence_does_not_cut_the_json(self):
+        claim = {"text": "t", "quote": "the prompt began ```python and ended"}
+        reply = "```json\n" + json.dumps({"claims": [claim]}) + "\n```"
+        assert reader.parse(reply) == [claim]
+
+    def test_a_fenced_reply_with_prose_around_it_still_parses(self):
+        reply = 'Here are the claims.\n```json\n{"claims": [{"text": "t"}]}\n```\nDone.'
+        assert reader.parse(reply) == [{"text": "t"}]
+
+    def test_the_limit_leaves_room_beyond_the_thinking(self):
+        assert reader.MAX_TOKENS >= 64000
