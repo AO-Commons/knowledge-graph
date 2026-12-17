@@ -1,0 +1,131 @@
+id: resource:arxiv:2310.19201
+resource_type: preprint
+title: Open Problems in DAOs
+abstract: Decentralized autonomous organizations (DAOs) are a new, rapidly-growing class of
+  organizations governed by smart contracts. Here we describe how researchers can contribute
+  to the emerging science of DAOs and other digitally-constituted organizations. From granular
+  privacy primitives to mechanism designs to model laws, we identify high-impact problems
+  in the DAO ecosystem where existing gaps might be tackled through a new data set or by applying
+  tools and ideas from existing research fields such as political science, computer science,
+  economics, law, and organizational science. Our recommendations encompass exciting research
+  questions as well as promising business opportunities. We call on the wider research community
+  to join the global effort to invent the next generation of organizations.
+authors:
+- Joshua Tan
+- Tara Merk
+- Sarah Hubbard
+- Eliza R. Oak
+- Helena Rong
+- Joni Pirovich
+- Ellie Rennie
+- Rolf Hoefer
+- Michael Zargham
+- Jason Potts
+- Chris Berg
+- Reuben Youngblom
+- Primavera De Filippi
+- Seth Frey
+- Jeff Strnad
+- Morshed Mannan
+- Kelsie Nabben
+- Silke Noa Elrifai
+- Jake Hartnell
+- Benjamin Mako Hill
+- Tobin South
+- Ryan L. Thomas
+- Jonathan Dotan
+- Ariana Spring
+- Alexia Maddox
+- Woojin Lim
+- Kevin Owocki
+- Ari Juels
+- Dan Boneh
+organizations:
+- Centre National de la Recherche Scientifique
+- Columbia University
+- Cornell Tech
+- European University Institute
+- Harvard University
+- Indiana University
+- Institut Català de Ciències del Clima
+- La Trobe University
+- Massachusetts Institute of Technology
+- RMIT University
+- Stanford University
+- University of California, Davis
+- University of Oxford
+- University of Washington
+- Université Panthéon-Assas
+- Vienna University of Economics and Business
+- Wentworth Institute of Technology
+- Yale University
+affiliations:
+  Joshua Tan:
+  - University of Oxford
+  Tara Merk:
+  - Centre National de la Recherche Scientifique
+  Sarah Hubbard:
+  - Harvard University
+  Eliza R. Oak:
+  - Yale University
+  Helena Rong:
+  - Columbia University
+  Ellie Rennie:
+  - RMIT University
+  Michael Zargham:
+  - Vienna University of Economics and Business
+  Jason Potts:
+  - RMIT University
+  Chris Berg:
+  - RMIT University
+  Reuben Youngblom:
+  - Stanford University
+  Primavera De Filippi:
+  - Centre National de la Recherche Scientifique
+  - Harvard University
+  Seth Frey:
+  - Indiana University
+  - University of California, Davis
+  Jeff Strnad:
+  - Vienna University of Economics and Business
+  Morshed Mannan:
+  - European University Institute
+  Kelsie Nabben:
+  - RMIT University
+  - European University Institute
+  Silke Noa Elrifai:
+  - Université Panthéon-Assas
+  - Stanford University
+  Benjamin Mako Hill:
+  - University of Washington
+  Tobin South:
+  - Massachusetts Institute of Technology
+  Ryan L. Thomas:
+  - Wentworth Institute of Technology
+  Jonathan Dotan:
+  - La Trobe University
+  - Stanford University
+  Ariana Spring:
+  - La Trobe University
+  Alexia Maddox:
+  - La Trobe University
+  Woojin Lim:
+  - Harvard University
+  Ari Juels:
+  - Institut Català de Ciències del Clima
+  - Cornell Tech
+  Dan Boneh:
+  - Vienna University of Economics and Business
+published_at: '2023-10-29'
+url: https://arxiv.org/abs/2310.19201
+doi: 10.48550/arXiv.2310.19201
+arxiv_id: '2310.19201'
+openalex_id: W4388093245
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #143 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-17'
