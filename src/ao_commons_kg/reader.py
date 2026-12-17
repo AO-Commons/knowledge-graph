@@ -157,14 +157,23 @@ def parse(reply: str) -> list[dict]:
     text = (reply or "").strip()
     if not text:
         raise ReadingError("the model returned nothing")
+    # The whole reply first, from its first brace to its last. Taking the
+    # first fenced block first broke on a quote that itself contained three
+    # backticks: the "block" ended inside the JSON.
+    candidates = []
+    if (start := text.find("{")) >= 0 and (end := text.rfind("}")) > start:
+        candidates.append(text[start:end + 1])
     if fenced := re.search(r"```(?:json)?\s*(.+?)```", text, re.S):
-        text = fenced.group(1).strip()
-    if (start := text.find("{")) > 0:
-        text = text[start:]
-    try:
-        payload = json.loads(text)
-    except json.JSONDecodeError as error:
-        raise ReadingError(f"the model's reply is not JSON: {error}") from error
+        candidates.append(fenced.group(1).strip())
+    payload, error = None, None
+    for candidate in candidates or [text]:
+        try:
+            payload = json.loads(candidate)
+            break
+        except json.JSONDecodeError as problem:
+            error = error or problem
+    if payload is None:
+        raise ReadingError(f"the model's reply is not JSON: {error}")
     claims = payload.get("claims") if isinstance(payload, dict) else None
     if not isinstance(claims, list):
         raise ReadingError("the reply has no `claims` list")
@@ -176,8 +185,15 @@ def parse(reply: str) -> list[dict]:
     return [c for c in claims if isinstance(c, dict)]
 
 
+#: Room for the reply. The model thinks before it answers and thinking counts
+#: against this limit, so 16,000 left a long paper about 3,000 tokens of JSON:
+#: the first reading run (2026-12-18, How to Count AIs) stopped mid-string at
+#: character 11,786. Streamed, so a limit this size does not hit the HTTP timeout.
+MAX_TOKENS = 64000
+
+
 def anthropic_reader(model: str = DEFAULT_MODEL, *, api_key: str | None = None,
-                     max_tokens: int = 16000):
+                     max_tokens: int = MAX_TOKENS):
     """A reader backed by the Anthropic API.
 
     Returns a callable so the drafting stays injectable and testable without a
@@ -199,19 +215,39 @@ def anthropic_reader(model: str = DEFAULT_MODEL, *, api_key: str | None = None,
 
     def read(system: str, paper: str) -> str:
         try:
-            response = client.messages.create(
+            with client.messages.stream(
                 model=model,
                 max_tokens=max_tokens,
                 system=[{"type": "text", "text": system,
                          "cache_control": {"type": "ephemeral"}}],
                 messages=[{"role": "user", "content": paper}],
-            )
+            ) as stream:
+                response = stream.get_final_message()
         except Exception as error:   # noqa: BLE001 — every failure is one failure
             raise ReadingError(f"the model could not be reached: {error}") from error
-        return "".join(block.text for block in response.content
-                       if getattr(block, "type", "") == "text")
+        return reply_text(response)
 
     return read
+
+
+def reply_text(response) -> str:
+    """The text of a reply, refusing one that did not finish.
+
+    A reply cut off at the output limit parses as broken JSON and used to be
+    reported as "not JSON", which sends whoever reads the log looking at the
+    parser. Saying it was cut off says what to change. A refusal is named for
+    the same reason.
+    """
+    stop = getattr(response, "stop_reason", None)
+    if stop == "max_tokens":
+        raise ReadingError(
+            "the reply was cut off at the output limit before the claims were "
+            "complete — a longer paper than the limit allows for, not a bad "
+            "paper; raise reader.MAX_TOKENS")
+    if stop == "refusal":
+        raise ReadingError("the model declined to read this paper")
+    return "".join(block.text for block in response.content
+                   if getattr(block, "type", "") == "text")
 
 
 def draft(title: str, authors: list[str], sections: list[Section], *,
