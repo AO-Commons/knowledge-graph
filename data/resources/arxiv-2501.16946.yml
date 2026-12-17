@@ -56,3 +56,4 @@ source_provenance: 'admitted automatically at generation 1 by citation expansion
 ingested_at: '2026-09-19'
 expansion_generation: 1
 is_borrowed_background: true
+text_coverage: full-text

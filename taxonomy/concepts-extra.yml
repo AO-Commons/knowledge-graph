@@ -195,3 +195,594 @@ concepts:
       (Leibo et al. 2021). Not dynamic evaluation: the background agents
       are fixed and do not adapt to the policy under test.
     added: "2026-10-01"
+
+  - id: cost-of-alternative-action
+    label: Cost of alternative action
+    topics: []
+    origin: claim
+    note: Proposed by the model reading Blameworthiness in Multi-Agent Settings on 2026-12-18.
+      The label is the reader's, and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: cost-of-coordination
+    label: Cost of coordination
+    topics: []
+    origin: claim
+    note: Proposed by the model reading Blameworthiness in Multi-Agent Settings on 2026-12-18.
+      The label is the reader's, and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: epistemic-state-and-beliefs
+    label: Epistemic state and beliefs
+    topics: []
+    origin: claim
+    note: Proposed by the model reading Blameworthiness in Multi-Agent Settings on 2026-12-18.
+      The label is the reader's, and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: group-blameworthiness
+    label: Group blameworthiness
+    topics: []
+    origin: claim
+    note: Proposed by the model reading Blameworthiness in Multi-Agent Settings on 2026-12-18.
+      The label is the reader's, and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: shapley-apportionment
+    label: Shapley apportionment
+    topics: []
+    origin: claim
+    note: Proposed by the model reading Blameworthiness in Multi-Agent Settings on 2026-12-18.
+      The label is the reader's, and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+
+  - id: alignment-faking
+    label: Alignment faking
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: black-swan-failures
+    label: Black swan failures
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: bootstrapping-trust-in-stronger-systems
+    label: Bootstrapping trust in stronger systems
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: capability-elicitation-via-fine-tuning
+    label: Capability elicitation via fine tuning
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: collective-capability-of-agent-populations
+    label: Collective capability of agent populations
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: dangerous-capability-evaluations
+    label: Dangerous capability evaluations
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: deference-to-ai-advisors
+    label: Deference to ai advisors
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: eliciting-latent-knowledge
+    label: Eliciting latent knowledge
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: fault-tolerance-and-redundancy
+    label: Fault tolerance and redundancy
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: goal-structuring-notation
+    label: Goal structuring notation
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: margin-of-safety
+    label: Margin of safety
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: probabilistic-risk-assessment
+    label: Probabilistic risk assessment
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: risk-cases-and-adversarial-review
+    label: Risk cases and adversarial review
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: safety-cases
+    label: Safety cases
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: staged-deployment
+    label: Staged deployment
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Safety Cases: How to Justify the Safety of Advanced
+      AI Systems on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+
+  - id: cross-system-misalignment-propagation
+    label: Cross system misalignment propagation
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Gradual Disempowerment: Systemic Existential Risks
+      from Incremental AI Development on 2026-12-18. The label is the reader''s, and unreviewed
+      until somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: cultural-evolution-under-ai
+    label: Cultural evolution under ai
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Gradual Disempowerment: Systemic Existential Risks
+      from Incremental AI Development on 2026-12-18. The label is the reader''s, and unreviewed
+      until somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: ecosystem-alignment
+    label: Ecosystem alignment
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Gradual Disempowerment: Systemic Existential Risks
+      from Incremental AI Development on 2026-12-18. The label is the reader''s, and unreviewed
+      until somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: gradual-disempowerment
+    label: Gradual disempowerment
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Gradual Disempowerment: Systemic Existential Risks
+      from Incremental AI Development on 2026-12-18. The label is the reader''s, and unreviewed
+      until somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: human-ai-relational-substitution
+    label: Human ai relational substitution
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Gradual Disempowerment: Systemic Existential Risks
+      from Incremental AI Development on 2026-12-18. The label is the reader''s, and unreviewed
+      until somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: human-economic-leverage
+    label: Human economic leverage
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Gradual Disempowerment: Systemic Existential Risks
+      from Incremental AI Development on 2026-12-18. The label is the reader''s, and unreviewed
+      until somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: human-influence-metrics
+    label: Human influence metrics
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Gradual Disempowerment: Systemic Existential Risks
+      from Incremental AI Development on 2026-12-18. The label is the reader''s, and unreviewed
+      until somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: labor-share-and-income-distribution
+    label: Labor share and income distribution
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Gradual Disempowerment: Systemic Existential Risks
+      from Incremental AI Development on 2026-12-18. The label is the reader''s, and unreviewed
+      until somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: state-dependence-on-citizens
+    label: State dependence on citizens
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Gradual Disempowerment: Systemic Existential Risks
+      from Incremental AI Development on 2026-12-18. The label is the reader''s, and unreviewed
+      until somebody checks the reading''s claims.'
+    added: '2026-12-18'
+
+  - id: chain-of-thought-monitoring
+    label: Chain of thought monitoring
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Chain of Thought Monitorability: A New and Fragile
+      Opportunity for AI Safety on 2026-12-18. The label is the reader''s, and unreviewed until
+      somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: cot-faithfulness-evaluation
+    label: Cot faithfulness evaluation
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Chain of Thought Monitorability: A New and Fragile
+      Opportunity for AI Safety on 2026-12-18. The label is the reader''s, and unreviewed until
+      somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: externalized-reasoning-necessity
+    label: Externalized reasoning necessity
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Chain of Thought Monitorability: A New and Fragile
+      Opportunity for AI Safety on 2026-12-18. The label is the reader''s, and unreviewed until
+      somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: latent-reasoning-architectures
+    label: Latent reasoning architectures
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Chain of Thought Monitorability: A New and Fragile
+      Opportunity for AI Safety on 2026-12-18. The label is the reader''s, and unreviewed until
+      somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: monitorability-evaluation-standards
+    label: Monitorability evaluation standards
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Chain of Thought Monitorability: A New and Fragile
+      Opportunity for AI Safety on 2026-12-18. The label is the reader''s, and unreviewed until
+      somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: process-supervision-tradeoffs
+    label: Process supervision tradeoffs
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Chain of Thought Monitorability: A New and Fragile
+      Opportunity for AI Safety on 2026-12-18. The label is the reader''s, and unreviewed until
+      somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: system-card-reporting
+    label: System card reporting
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Chain of Thought Monitorability: A New and Fragile
+      Opportunity for AI Safety on 2026-12-18. The label is the reader''s, and unreviewed until
+      somebody checks the reading''s claims.'
+    added: '2026-12-18'
+
+  - id: covert-channel-capacity
+    label: Covert channel capacity
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Audit the Whisper: Detecting Steganographic Collusion
+      in Multi-Agent LLMs on 2026-12-18. The label is the reader''s, and unreviewed until somebody
+      checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: cross-model-threshold-transfer
+    label: Cross model threshold transfer
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Audit the Whisper: Detecting Steganographic Collusion
+      in Multi-Agent LLMs on 2026-12-18. The label is the reader''s, and unreviewed until somebody
+      checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: detector-fusion-and-multiple-testing-correction
+    label: Detector fusion and multiple testing correction
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Audit the Whisper: Detecting Steganographic Collusion
+      in Multi-Agent LLMs on 2026-12-18. The label is the reader''s, and unreviewed until somebody
+      checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: fairness-gap-detection
+    label: Fairness gap detection
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Audit the Whisper: Detecting Steganographic Collusion
+      in Multi-Agent LLMs on 2026-12-18. The label is the reader''s, and unreviewed until somebody
+      checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: false-positive-budget-calibration
+    label: False positive budget calibration
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Audit the Whisper: Detecting Steganographic Collusion
+      in Multi-Agent LLMs on 2026-12-18. The label is the reader''s, and unreviewed until somebody
+      checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: intervention-based-channel-disruption
+    label: Intervention based channel disruption
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Audit the Whisper: Detecting Steganographic Collusion
+      in Multi-Agent LLMs on 2026-12-18. The label is the reader''s, and unreviewed until somebody
+      checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: sequential-testing-and-optional-stopping
+    label: Sequential testing and optional stopping
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Audit the Whisper: Detecting Steganographic Collusion
+      in Multi-Agent LLMs on 2026-12-18. The label is the reader''s, and unreviewed until somebody
+      checks the reading''s claims.'
+    added: '2026-12-18'
+
+  - id: agent-self-verification-failure
+    label: Agent self verification failure
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Remote Labor Index: Measuring AI Automation of Remote
+      Work on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks the
+      reading''s claims.'
+    added: '2026-12-18'
+  - id: autoflation
+    label: Autoflation
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading Remote Labor Index: Measuring AI Automation of Remote
+      Work on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks the
+      reading''s claims.'
+    added: '2026-12-18'
+
+  - id: agent-refusal-behavior
+    label: Agent refusal behavior
+    topics: []
+    origin: claim
+    note: Proposed by the model reading Exposing Weak Links in Multi-Agent Systems under Adversarial
+      Prompting on 2026-12-18. The label is the reader's, and unreviewed until somebody checks
+      the reading's claims.
+    added: '2026-12-18'
+  - id: context-fragmentation-across-subagents
+    label: Context fragmentation across subagents
+    topics: []
+    origin: claim
+    note: Proposed by the model reading Exposing Weak Links in Multi-Agent Systems under Adversarial
+      Prompting on 2026-12-18. The label is the reader's, and unreviewed until somebody checks
+      the reading's claims.
+    added: '2026-12-18'
+  - id: sub-agent-refusal-override
+    label: Sub agent refusal override
+    topics: []
+    origin: claim
+    note: Proposed by the model reading Exposing Weak Links in Multi-Agent Systems under Adversarial
+      Prompting on 2026-12-18. The label is the reader's, and unreviewed until somebody checks
+      the reading's claims.
+    added: '2026-12-18'
+
+  - id: collusion-signal-jamming
+    label: Collusion signal jamming
+    topics: []
+    origin: claim
+    note: Proposed by the model reading When can we trust untrusted monitoring? A safety case
+      sketch across collusion strategies on 2026-12-18. The label is the reader's, and unreviewed
+      until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: sandbagging-and-capability-elicitation
+    label: Sandbagging and capability elicitation
+    topics: []
+    origin: claim
+    note: Proposed by the model reading When can we trust untrusted monitoring? A safety case
+      sketch across collusion strategies on 2026-12-18. The label is the reader's, and unreviewed
+      until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: schelling-point-coordination
+    label: Schelling point coordination
+    topics: []
+    origin: claim
+    note: Proposed by the model reading When can we trust untrusted monitoring? A safety case
+      sketch across collusion strategies on 2026-12-18. The label is the reader's, and unreviewed
+      until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: self-recognition-by-models
+    label: Self recognition by models
+    topics: []
+    origin: claim
+    note: Proposed by the model reading When can we trust untrusted monitoring? A safety case
+      sketch across collusion strategies on 2026-12-18. The label is the reader's, and unreviewed
+      until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: untrusted-monitoring
+    label: Untrusted monitoring
+    topics: []
+    origin: claim
+    note: Proposed by the model reading When can we trust untrusted monitoring? A safety case
+      sketch across collusion strategies on 2026-12-18. The label is the reader's, and unreviewed
+      until somebody checks the reading's claims.
+    added: '2026-12-18'
+
+  - id: ai-legal-entity-form
+    label: Ai legal entity form
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading How to Count AIs: Individuation and Liability for AI
+      Agents on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: incentive-responsiveness-of-ai-agents
+    label: Incentive responsiveness of ai agents
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading How to Count AIs: Individuation and Liability for AI
+      Agents on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: individuation-of-ai-agents
+    label: Individuation of ai agents
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading How to Count AIs: Individuation and Liability for AI
+      Agents on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: resource-constraint-on-agents
+    label: Resource constraint on agents
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading How to Count AIs: Individuation and Liability for AI
+      Agents on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: selection-pressure-among-agent-entities
+    label: Selection pressure among agent entities
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading How to Count AIs: Individuation and Liability for AI
+      Agents on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+  - id: shutdown-resistance
+    label: Shutdown resistance
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading How to Count AIs: Individuation and Liability for AI
+      Agents on 2026-12-18. The label is the reader''s, and unreviewed until somebody checks
+      the reading''s claims.'
+    added: '2026-12-18'
+
+  - id: declared-capability-compliance
+    label: Declared capability compliance
+    topics: []
+    origin: claim
+    note: Proposed by the model reading Can Trustless Agents Be Trusted? An Empirical Study
+      of the ERC-8004 Decentralized AI Agent Ecosystem on 2026-12-18. The label is the reader's,
+      and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: ownership-concentration-in-agent-registries
+    label: Ownership concentration in agent registries
+    topics: []
+    origin: claim
+    note: Proposed by the model reading Can Trustless Agents Be Trusted? An Empirical Study
+      of the ERC-8004 Decentralized AI Agent Ecosystem on 2026-12-18. The label is the reader's,
+      and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: placeholder-identities-and-identity-activity-gap
+    label: Placeholder identities and identity activity gap
+    topics: []
+    origin: claim
+    note: Proposed by the model reading Can Trustless Agents Be Trusted? An Empirical Study
+      of the ERC-8004 Decentralized AI Agent Ecosystem on 2026-12-18. The label is the reader's,
+      and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: proof-of-interaction-for-feedback
+    label: Proof of interaction for feedback
+    topics: []
+    origin: claim
+    note: Proposed by the model reading Can Trustless Agents Be Trusted? An Empirical Study
+      of the ERC-8004 Decentralized AI Agent Ecosystem on 2026-12-18. The label is the reader's,
+      and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+
+  - id: collective-decision-integrity
+    label: Collective decision integrity
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading SoK: When Safe Agents Fail Together: The Security of
+      Multi Agent LLM Systems on 2026-12-18. The label is the reader''s, and unreviewed until
+      somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: cross-principal-information-leakage
+    label: Cross principal information leakage
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading SoK: When Safe Agents Fail Together: The Security of
+      Multi Agent LLM Systems on 2026-12-18. The label is the reader''s, and unreviewed until
+      somebody checks the reading''s claims.'
+    added: '2026-12-18'
+  - id: shared-resource-and-control-plane-interference
+    label: Shared resource and control plane interference
+    topics: []
+    origin: claim
+    note: 'Proposed by the model reading SoK: When Safe Agents Fail Together: The Security of
+      Multi Agent LLM Systems on 2026-12-18. The label is the reader''s, and unreviewed until
+      somebody checks the reading''s claims.'
+    added: '2026-12-18'
+
+  - id: agentic-token-measurement
+    label: Agentic token measurement
+    topics: []
+    origin: claim
+    note: Proposed by the model reading The Rise of Agents and the Human Labor Market on 2026-12-18.
+      The label is the reader's, and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: capital-expenditure-response
+    label: Capital expenditure response
+    topics: []
+    origin: claim
+    note: Proposed by the model reading The Rise of Agents and the Human Labor Market on 2026-12-18.
+      The label is the reader's, and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: event-study-identification
+    label: Event study identification
+    topics: []
+    origin: claim
+    note: Proposed by the model reading The Rise of Agents and the Human Labor Market on 2026-12-18.
+      The label is the reader's, and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: firm-level-agentic-exposure
+    label: Firm level agentic exposure
+    topics: []
+    origin: claim
+    note: Proposed by the model reading The Rise of Agents and the Human Labor Market on 2026-12-18.
+      The label is the reader's, and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: labor-demand-response-to-agentic-ai
+    label: Labor demand response to agentic ai
+    topics: []
+    origin: claim
+    note: Proposed by the model reading The Rise of Agents and the Human Labor Market on 2026-12-18.
+      The label is the reader's, and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: occupational-ai-exposure-measures
+    label: Occupational ai exposure measures
+    topics: []
+    origin: claim
+    note: Proposed by the model reading The Rise of Agents and the Human Labor Market on 2026-12-18.
+      The label is the reader's, and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: placebo-and-robustness-testing
+    label: Placebo and robustness testing
+    topics: []
+    origin: claim
+    note: Proposed by the model reading The Rise of Agents and the Human Labor Market on 2026-12-18.
+      The label is the reader's, and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'
+  - id: seniority-and-experience-gradient
+    label: Seniority and experience gradient
+    topics: []
+    origin: claim
+    note: Proposed by the model reading The Rise of Agents and the Human Labor Market on 2026-12-18.
+      The label is the reader's, and unreviewed until somebody checks the reading's claims.
+    added: '2026-12-18'

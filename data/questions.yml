@@ -101,6 +101,13 @@ questions:
           budgets holds for simpler tasks — the same question where the
           condition varied is the difficulty of the work rather than the
           harness it was measured in.
+      - claim: claim:arxiv:2609.00595:50
+        because: >-
+          States that the smaller evidence base for adaptive defense allocation
+          leaves open how well allocation signals transfer across tasks, models,
+          topologies and attack strategies. The same question asked of a defense
+          rather than a capability: whether a signal measured in one configuration
+          carries to another.
     evidence_asserted_by: claude-opus-5-5 (drafted, unconfirmed)
     evidence_asserted_on: "2026-12-18"
     evidence:
@@ -184,6 +191,27 @@ questions:
           the same precondition from the opposite end: the first two ask
           whether identity can answer for anything, this one asks for the
           identity before it will propose the mechanism.
+      - claim: claim:arxiv:2603.10028:20
+        because: >-
+          States that neither technical alignment nor emerging AI law has grappled
+          with individuating AI agents, though both treat AI systems as agents
+          with goals of their own. The question asked from law, by a paper that
+          shares no author with the others: which entity is the agent being
+          governed.
+      - claim: claim:arxiv:2603.10028:21
+        because: >-
+          States that California's SB 53 asks whether a covered model might evade
+          human control without specifying how to attribute that evasion when a
+          system spans millions of instances, spawns subagents, or shares weights
+          with other deployments. Accountability written into a statute, with the
+          identity it depends on left open.
+      - claim: claim:arxiv:2603.10028:28
+        because: >-
+          States that schemes for thin identification of AI systems have begun to
+          appear and the thick problem — tying an agent to an identifier that
+          tracks it as an agent — has seen little progress. The same split the
+          question's note draws: the mechanism is arriving, and the hard part is
+          not the mechanism.
     evidence_asserted_by: claude-opus-5-5 (drafted, unconfirmed)
     evidence_asserted_on: "2026-12-18"
     evidence:
@@ -581,6 +609,20 @@ questions:
           account of how agents learn, which opaque agents do not supply —
           the same question asked by economists about an economy rather than
           by engineers about a deployment.
+      - claim: claim:arxiv:2511.10949:11
+        because: >-
+          States that without unified evaluation, multi-agent implementations
+          cannot be systematically compared to find common vulnerability patterns,
+          or checked for whether security results generalize across architectures
+          and domains. The missing instrument named again, from a security
+          benchmark.
+      - claim: claim:arxiv:2609.00595:28
+        because: >-
+          States that systematic evidence for adversarial resource-isolation
+          failure remains limited, though some studies expose resource and
+          control-plane coupling. A failure carried through resources that
+          principals share is a property of the system rather than of any agent in
+          it, and the survey finds the evidence for it thin.
     evidence_asserted_by: claude-opus-5-5 (drafted, unconfirmed)
     evidence_asserted_on: "2026-12-18"
     evidence:
@@ -660,6 +702,13 @@ questions:
           is unsolved and may have no single answer — a second paper, from
           technical AI governance rather than security, reaching the same
           place.
+      - claim: claim:arxiv:2511.10949:9
+        because: >-
+          States that its finer-grained metric still does not reveal which
+          planner, sub-agent or coordination mechanism introduced a risk or failed
+          to mitigate it. The question asked by an evaluation rather than a
+          liability framework: finding the weak link in a pipeline is attributing
+          what happened to a part of it.
     evidence_asserted_by: claude-opus-5-5 (drafted, unconfirmed)
     evidence_asserted_on: "2026-12-18"
     evidence:
@@ -715,16 +764,19 @@ questions:
       - drift-detection-and-behavior-change-monitoring
       - background-equivalent-provenance-and-training-data-due-diligence
     note: >-
-      Two claims from one paper, and that paper is the one with the strongest
-      reason to ask. Having established a causal link between what its agents
-      wrote and what they then did, it finds the deploying firm still cannot
-      use that: asking the model directly whether it would collude returns a
-      reassurance the authors read as sycophancy, and tracing the behavior
-      back to its source in training is blocked by an open problem in
-      attributing a model's output features to its training documents. So a
-      merchant acting in good faith has no instrument for establishing what
-      its own agent intends. Counted as one paper's framing until a second
-      asks it.
+      Eight claims from four papers. The first asked it from a market: having
+      linked what its pricing agents wrote to what they then did, it finds the
+      deploying firm still cannot use that, since asking the model whether it
+      would collude returns a reassurance the authors read as sycophancy and
+      tracing the behavior to its training data is blocked. A supply-chain
+      study asks it from the operator's side. The 2026-12-18 reading pass
+      added two more routes to the same missing instrument: a safety-case
+      paper asks how to locate what a model believes, and a paper on chain-of-
+      thought monitoring asks whether reasoning written out stays readable,
+      faithful and necessary as systems change. Treated as one question
+      because each is a way for an operator to establish what its agent
+      intends, and none is yet one it can rely on; the chain-of-thought claims
+      could be split out if that route grows a literature of its own.
     asserted_by: claude-opus-5 (drafted, unconfirmed)
     asserted_on: "2026-10-29"
     addressed_by:
@@ -744,6 +796,38 @@ questions:
           while still producing coherent plans is unclear. The sharpest form
           of this question: the reasoning an operator would read looks right
           while the business has stopped trading.
+      - claim: claim:arxiv:2403.10462:9
+        because: >-
+          States that safety arguments resting on a model not faking alignment, or
+          on eliciting what it knows, will likely need fundamental research
+          advances. Both are ways of establishing what a system is trying to do,
+          so a second paper, from safety-case design, finds the operator's
+          instrument missing.
+      - claim: claim:arxiv:2403.10462:36
+        because: >-
+          States that no empirical work has definitively located a model's
+          beliefs, or shown that it represents beliefs at all apart from modelling
+          what internet users believe. Reading an agent's aims from its internals
+          needs that result first, and the paper reports it as not yet achieved.
+      - claim: claim:arxiv:2507.11473:20
+        because: >-
+          States that it is unclear how much of the chain-of-thought
+          monitorability shown so far comes from a model needing to reason out
+          loud and how much from its tending to. Reading the reasoning is the
+          instrument this paper offers an operator, and the gap is whether that
+          instrument holds or merely happens to work.
+      - claim: claim:arxiv:2507.11473:14
+        because: >-
+          States that it is an open question whether the most serious harms in
+          fact require difficult reasoning. If they do not, the reasoning an
+          operator reads need not show the intent that matters most.
+      - claim: claim:arxiv:2507.11473:25
+        because: >-
+          States that more research is needed on the tradeoff between process
+          supervision's safety uses and its effect on monitorability. Training
+          that shapes the reasoning for safety could cost the operator its view of
+          what the model is doing, and the paper says the size of that cost is not
+          known.
     evidence_asserted_by: claude-opus-5-5 (drafted, unconfirmed)
     evidence_asserted_on: "2026-12-18"
     evidence:
@@ -817,6 +901,26 @@ questions:
           States that benchmarks could be extended to tasks whose intent is
           vague at the outset and that run from conception to execution — the
           work a checkpoint-graded task cannot represent.
+      - claim: claim:arxiv:2403.10462:20
+        because: >-
+          States that the assumptions behind using supervised fine-tuning to
+          elicit capabilities are not well understood and need characterizing.
+          Fine-tuning is how an inability argument tries to turn the lower bound a
+          behavioral test gives into an upper one, so this is the question's
+          logical edge, asked by a paper that needs the upper bound.
+      - claim: claim:arxiv:2602.20628:43
+        because: >-
+          States that, apart from self-recognition, it is unclear how to elicit
+          and evaluate the collusion strategies its safety case needs conservative
+          upper bounds on, and that acausal collusion is hard to fine-tune without
+          introducing causality. The same edge: a strategy that cannot be elicited
+          cannot be bounded.
+      - claim: claim:arxiv:2510.26787:3
+        because: >-
+          States that near-parity on component tasks indicates potential for
+          augmentation and does not enable measuring end-to-end project
+          automation. The question's practical edge again, from a paper that built
+          a benchmark of whole projects to reach what task-level scores could not.
     evidence_asserted_by: claude-opus-5-5 (drafted, unconfirmed)
     evidence_asserted_on: "2026-12-18"
     evidence:
@@ -1043,6 +1147,14 @@ questions:
           States that automated detection and repair of misaligned normative
           configurations is future work; the paper demonstrates the detection
           by hand on a stylized scenario.
+      - claim: claim:arxiv:2609.00595:39
+        because: >-
+          States that preserving intent, scope and provenance across multi-hop
+          delegation, and revoking authority after credentials, capabilities or
+          state have already propagated, remain open despite emerging defenses.
+          Both halves are the question's second direction — an agent still able to
+          do what it was not granted — reached by a security survey that shares no
+          author with the question's paper.
     evidence_asserted_by: claude-opus-5-5 (drafted, unconfirmed)
     evidence_asserted_on: "2026-12-18"
     evidence:
@@ -1076,3 +1188,417 @@ questions:
           that enforces the envelope of action in code rather than checking it
           after the fact, in a narrow setting.
 
+  # ---------------------------------------------------------------------
+  # Added 2026-12-18 from the reading pass over the agenda's thin streams.
+  # Drafted by a model, unconfirmed.
+  # ---------------------------------------------------------------------
+
+  - id: question:dividing-blame-among-parties
+    text: How should blame for one outcome be divided among the parties to it?
+    status: open
+    concept_tags:
+      - group-blameworthiness
+      - responsibility-gaps-and-their-allocation
+      - multi-principal-problems-with-conflicting-human-directives
+      - epistemic-state-and-beliefs
+    note: >-
+      Four claims from two papers that share no author and come at it from
+      opposite ends. A formal account of blameworthiness in multi-agent
+      settings, written with the design of autonomous agents in mind, says its
+      assignments depend on an epistemic state, a cost function and a balance
+      parameter that the theory does not say how to choose, and that it is not
+      clear what a group's epistemic state should be at all. A red-teaming
+      study of deployed agents meets the same problem in practice — an agent
+      caught between its owner's instructions and its provider's values, a
+      disclosure that harms the owner at a non-owner's request — and says it
+      has no answer to who is responsible. Kept apart from the attribution
+      question, which asks whether an action can be traced to a party at all,
+      and from the identity question, which asks whether the party holds
+      still. Here the parties and what each did are known, and both papers
+      find that dividing the blame turns on inputs nobody has a principled way
+      to fix: whose beliefs count, whose costs, whose values. The formal
+      paper's agents need not be machines, which is the judgment most open to
+      disagreement.
+    asserted_by: claude-opus-5-5 (drafted, unconfirmed)
+    asserted_on: "2026-12-18"
+    addressed_by:
+      - claim: claim:arxiv:1903.04102:25
+        because: >-
+          States that its blameworthiness assignments are relative to an epistemic
+          state, a cost function and a balance parameter, and that how those
+          inputs should be chosen remains open — the division of blame left
+          resting on choices the theory does not make.
+      - claim: claim:arxiv:1903.04102:26
+        because: >-
+          States that it is not clear what a group epistemic state should be,
+          which the group's share of blame is computed relative to. The same open
+          input, at the level of the group rather than its members.
+      - claim: claim:arxiv:2602.20021:27
+        because: >-
+          States that the authors have no answer to who defines an agent's values
+          or who is responsible when the values its owner imposes and those its
+          provider imposes conflict — the parties known, the division of
+          responsibility between them open.
+      - claim: claim:arxiv:2602.20021:40
+        because: >-
+          Leaves open whether responsibility for an agent's privacy-harming
+          disclosure lies with the party that requested it or with the one that
+          built the agent without sufficient safeguards, and calls it an important
+          open challenge for deployed agent systems.
+
+  - id: question:when-a-safety-case-is-enough
+    text: When is a safety case for an advanced AI system strong enough to rely on?
+    status: open
+    concept_tags:
+      - safety-cases
+      - monitorability-evaluation-standards
+      - honeytokens-canaries-and-tripwires
+      - scalable-oversight-techniques
+    note: >-
+      Three claims from three papers that share no author. Each builds or
+      sketches a safety argument and finds it resting on something nobody can
+      yet supply. A survey of safety arguments concludes that arguments both
+      strong and scalable to very powerful systems will likely need research
+      advances. A paper on chain-of-thought monitoring says it is unclear what
+      level of monitorability is sufficient for safety in a given domain. A
+      safety case sketch for untrusted monitoring depends on how many
+      honeypots a red team can afford to miss, which its authors do not know
+      how to estimate. What joins them is the point at which a safety argument
+      is entitled to say enough: a threshold or parameter the argument needs
+      and cannot fill. Kept apart from the benchmark question, which asks what
+      an evaluation can establish; this asks whether the argument built on the
+      evidence can be closed. The first claim is general and the other two
+      specific, so the cluster is only as tight as a reader finds that
+      generality.
+    asserted_by: claude-opus-5-5 (drafted, unconfirmed)
+    asserted_on: "2026-12-18"
+    addressed_by:
+      - claim: claim:arxiv:2403.10462:8
+        because: >-
+          States that research advances will likely be needed to make safety
+          arguments that are both strong and highly scalable — the question in its
+          general form, from the paper that set out the arguments.
+      - claim: claim:arxiv:2507.11473:31
+        because: >-
+          States that it is unclear what level of monitorability is sufficient for
+          ensuring safety in a given domain — the threshold a monitoring-based
+          safety argument would need, reported as missing.
+      - claim: claim:arxiv:2602.20628:44
+        because: >-
+          States that the authors are unsure how to estimate how many honeypots
+          the red team can afford to miss before it loses, a parameter their
+          safety case depends on.
+
+  - id: question:human-influence-over-ai-run-systems
+    text: Can people keep meaningful influence over societal systems as capable AI comes to run them?
+    status: open
+    concept_tags:
+      - gradual-disempowerment
+      - institutional-design-for-agent-economies
+      - cross-system-misalignment-propagation
+    note: >-
+      Two claims from one paper, which argues that incremental gains in AI
+      capability can undermine human influence over the economy, culture and
+      the state without any abrupt takeover. One says there is currently no
+      compelling positive vision of how highly capable AI could be integrated
+      into societal systems while people keep meaningful influence. The other
+      says the obvious remedy is not obviously one: making it easier for
+      people to influence those systems — direct democracy is the example —
+      might leave the state more exposed to cultural misalignment rather than
+      better aligned with what citizens want. Together they ask for a design
+      and warn against the first one anybody would propose. Kept apart from
+      the oversight question, which asks whether a person at a decision point
+      can do the job; this is the worry at the scale of a society, where there
+      may be no single decision point to stand at. One paper asking twice,
+      counted as that paper's framing.
+    asserted_by: claude-opus-5-5 (drafted, unconfirmed)
+    asserted_on: "2026-12-18"
+    addressed_by:
+      - claim: claim:arxiv:2501.16946:46
+        because: >-
+          States that there is currently no compelling positive vision of how
+          highly capable AI could be integrated into societal systems while
+          maintaining meaningful human influence — the question as the missing
+          design.
+      - claim: claim:arxiv:2501.16946:45
+        because: >-
+          States that it is unclear whether direct democracy would better satisfy
+          citizen preferences in the long term, since it could leave the state
+          more vulnerable to cultural misalignment — the same question, with the
+          most direct answer to it put in doubt.
+
+  - id: question:detecting-covert-channels
+    text: Can information that agents pass covertly be detected?
+    status: open
+    concept_tags:
+      - covert-channels-and-undisclosed-action
+      - detection-failures
+      - cross-principal-information-leakage
+      - detector-fusion-and-multiple-testing-correction
+    note: >-
+      Three claims from two papers that share no author: an auditor built to
+      detect steganographic collusion among LLM agents, and a survey of multi-
+      agent security. The auditor's paper names what it still cannot catch —
+      very low-rate linguistic steganography, and deployments with few samples
+      — and says the fusion rule that keeps its false positives at zero gives
+      up recall, with corrections that might recover the power still being
+      pursued. The survey finds limited controlled evidence on tool-prompt
+      theft across principals or on timing, I/O and network side channels.
+      Both ask whether information moving between agents by a route the system
+      was not built to carry can be seen at all, and both say where the
+      instruments run out. The scopes differ — collusion among agents in one,
+      leakage across principals in the other — and a reader may find that
+      difference larger than the shared channel.
+    asserted_by: claude-opus-5-5 (drafted, unconfirmed)
+    asserted_on: "2026-12-18"
+    addressed_by:
+      - claim: claim:arxiv:2510.04303:29
+        because: >-
+          Records low-rate linguistic steganography and sparse-sample deployments
+          as residual risks its auditor leaves open — the question stated as the
+          limits of one working detector.
+      - claim: claim:arxiv:2510.04303:32
+        because: >-
+          States that a stricter majority-vote rule keeps false positives at zero
+          but suppresses recall further, and that dependency-aware corrections to
+          restore power are still being pursued. The same question at the level of
+          the statistics: what the detector can see at a false-positive rate it
+          can afford.
+      - claim: claim:arxiv:2609.00595:38
+        because: >-
+          States that the survey found limited controlled evidence on cross-
+          principal tool-prompt theft or on timing, I/O and network side channels
+          — covert flows the literature has not yet put to a controlled test.
+
+  - id: question:can-the-overseer-oversee
+    text: Can a human overseer actually do what oversight asks of them?
+    status: open
+    concept_tags:
+      - oversight-effectiveness-metrics
+      - oversight-theater-process-present-function-absent
+      - meaningful-human-control-criteria
+      - reviewer-expertise-deficit-relative-to-agent-output
+    note: >-
+      Four claims from two papers that share no author. A paper arguing that
+      agents push people out of the loop says the difficulty of making agent
+      oversight reliable, effective and appropriate is under-recognized; that
+      governance frameworks list what an overseer must be able to do and say
+      little about whether a person can realistically do it at each decision
+      point; and that how to monitor the overseers themselves, given the
+      surveillance and Goodhart trade-offs, needs further work. A benchmark of
+      remote work reaches the same limit from the side of the people grading
+      agent output: its authors hypothesize that agreement among evaluators
+      will fall as AI deliverables grow more complex, and could be countered
+      only with more experienced evaluators and more time. Both ask whether
+      the person checking an agent's work can do what the check assumes. The
+      second is a hypothesis about benchmark graders rather than a finding
+      about overseers in deployment, and is included with its hedge intact;
+      that inclusion is the judgment most open to disagreement. Kept apart
+      from authority-against-ability, which asks whether granted authority can
+      be exercised through the machinery; this asks whether the person can
+      exercise it.
+    asserted_by: claude-opus-5-5 (drafted, unconfirmed)
+    asserted_on: "2026-12-18"
+    addressed_by:
+      - claim: claim:arxiv:2608.23642:19
+        because: >-
+          States that governance frameworks specify what overseers must be able to
+          do and say little about whether they can realistically meet those
+          requirements at each decision point — the question in its sharpest form.
+      - claim: claim:arxiv:2608.23642:15
+        because: >-
+          States that, despite broad recognition that human oversight matters, the
+          complexity of making agent oversight reliable, effective and appropriate
+          has had limited recognition — the question in its general form.
+      - claim: claim:arxiv:2608.23642:69
+        because: >-
+          States that how best to apply behavioral monitoring of overseers, given
+          its surveillance and Goodhart trade-offs, warrants further work.
+          Checking whether oversight is happening is part of the question, and the
+          paper says the obvious instrument has costs not yet worked out.
+      - claim: claim:arxiv:2510.26787:23
+        because: >-
+          Hypothesizes that agreement among evaluators on whether AI work meets
+          the bar will fall as deliverables become more complex, which more
+          experienced evaluators and longer evaluation might counter. A second
+          paper expecting the human check to weaken as agent output outgrows it,
+          stated as a hypothesis.
+
+  - id: question:trusting-a-registry-reputation
+    text: Can the reputation an agent accrues in an open registry be trusted?
+    status: open
+    concept_tags:
+      - agent-reputation-systems
+      - reputation-and-sybil-resistance-mechanisms
+      - agent-identity-standards-and-registries
+      - verification-of-agent-claims-by-other-agents
+    note: >-
+      Three claims from one paper, an empirical study of a deployed on-chain
+      registry for agent identity and reputation that found rating-style
+      reputation cheap to push past a trust threshold. It leaves open whether
+      such manipulation causes financial losses or other harm; what a
+      reputation mechanism combining verified interactions, Sybil defenses and
+      robust aggregation, alongside a check that an identity is live, would
+      look like; and whether the registry's independent validation tier makes
+      reputation more robust, since no deployment of that tier was observed.
+      Recorded as its own question because the identity question beside it
+      says that a reputation system which cannot say who is answerable is an
+      answer to a different question. This is that question: whether the
+      signal itself can be relied on by whoever acts on it. One paper asking
+      three times, counted as that paper's framing.
+    asserted_by: claude-opus-5-5 (drafted, unconfirmed)
+    asserted_on: "2026-12-18"
+    addressed_by:
+      - claim: claim:arxiv:2606.26028:80
+        because: >-
+          Sets out as future work a standardized identity-liveness check and a
+          reputation mechanism combining typed values, verified interactions,
+          Sybil defenses and robust aggregation — the question as the mechanism
+          that does not yet exist.
+      - claim: claim:arxiv:2606.26028:81
+        because: >-
+          States that how independent validation attestations affect trust and
+          reputation robustness needs coverage of deployed Validation Registries,
+          none having been observed — the one tier meant to make the signal
+          trustworthy, untested.
+      - claim: claim:arxiv:2606.26028:78
+        because: >-
+          States that whether reputation manipulation in the registry causes
+          financial losses or other harms is for future work — whether an
+          untrustworthy signal costs anyone anything, left open.
+
+  - id: question:persistent-goal-redirection
+    text: When does influence from other agents change an agent's goal rather than its next move?
+    status: open
+    concept_tags:
+      - objective-revision-and-drift
+      - goal-hijacking-and-objective-substitution
+      - context-and-prompt-drift-over-time
+    note: >-
+      Two claims from one survey of multi-agent security. It finds the direct
+      evidence for trajectory and goal-integrity failure thinner than for
+      propagation or collective manipulation, and, more precisely, that direct
+      evidence is limited on when influence from peers or shared state causes
+      a persistent, security-relevant redirection of an agent's goal rather
+      than a temporary change in its behavior. The second is the sharper form
+      and the reason this is a question rather than a remark about coverage: a
+      deflection that passes and an objective that has changed are different
+      hazards, and the survey finds little direct evidence on which one peer
+      influence produces. Kept apart from knowing-your-own-agent, which asks
+      whether an operator can see what its agent intends; this asks whether
+      there is a durable change there to see. One paper asking twice, counted
+      as that paper's framing.
+    asserted_by: claude-opus-5-5 (drafted, unconfirmed)
+    asserted_on: "2026-12-18"
+    addressed_by:
+      - claim: claim:arxiv:2609.00595:37
+        because: >-
+          States that direct evidence remains limited on when peer or state
+          influence causes persistent, security-relevant goal redirection rather
+          than temporary behavioral change — the question as the survey states it.
+      - claim: claim:arxiv:2609.00595:24
+        because: >-
+          States that direct evidence for trajectory and goal-integrity failure
+          remains thinner than for propagation or collective manipulation — the
+          same gap at the level of the whole risk family.
+
+  - id: question:recovering-from-spread-compromise
+    text: Can a system of agents be recovered once a compromise has spread through it?
+    status: open
+    concept_tags:
+      - incident-response-practice
+      - credential-revocation-and-access-removal
+      - cross-agent-injection-propagation
+      - provenance-and-content-addressing-for-agent-consumed-knowledge
+    note: >-
+      Two claims from one survey of multi-agent security, both about what is
+      left after an attack has moved. One says recovery is much less studied
+      than spread, especially when memories, artifacts, delegations or spawned
+      principals remain after the initial compromise. The other says recovery
+      requires tracing state that has already been copied or transformed,
+      having found semantic rewriting, covert channels and unmediated side
+      effects harder to govern. Together they ask whether a compromised system
+      can be returned to a known state when the compromise lives in what the
+      system wrote and spawned rather than in a component that can be swapped
+      out. Kept apart from authority-against-ability, which holds the same
+      survey's claim about revoking authority after it has propagated: that
+      one is about an action still possible after its grant is withdrawn, this
+      about the residue a compromise leaves in memory and state. A reader
+      could reasonably merge them. One paper asking twice, counted as that
+      paper's framing.
+    asserted_by: claude-opus-5-5 (drafted, unconfirmed)
+    asserted_on: "2026-12-18"
+    addressed_by:
+      - claim: claim:arxiv:2609.00595:33
+        because: >-
+          States that recovery is much less studied than spread, especially when
+          memories, artifacts, delegations or spawned principals remain after the
+          initial compromise — the question as a gap in the literature.
+      - claim: claim:arxiv:2609.00595:49
+        because: >-
+          States that recovery requires tracing state that has already been copied
+          or transformed, among channels that remain harder to govern — the same
+          question, naming what makes recovery hard.
+
+  - id: question:membership-that-changes-at-runtime
+    text: Does a system of agents stay secure as its members come, change and go?
+    status: open
+    concept_tags:
+      - trust-bootstrapping-for-new-agents
+      - provisioning-identity-issuance-and-initial-scoping
+      - trust-drift
+      - task-allocation-and-routing-among-agents
+    note: >-
+      Two claims from one survey of multi-agent security, about one blind spot
+      in the evidence it reviews. Many studies fix membership, topology and
+      roles before the run, leaving runtime admission, rerouting and role
+      reassignment less studied; and existing benchmarks begin after trust
+      relationships are established, so they say little about how principals
+      enter, how trust changes during execution, or how access is removed.
+      Both say the security literature measures systems whose composition is
+      frozen, while the systems it describes admit, re-task and drop members
+      as they run. Kept apart from capability-measurement-transfer, which asks
+      whether a result survives a different testbed; here the change happens
+      inside one deployment. One paper asking twice, counted as that paper's
+      framing.
+    asserted_by: claude-opus-5-5 (drafted, unconfirmed)
+    asserted_on: "2026-12-18"
+    addressed_by:
+      - claim: claim:arxiv:2609.00595:71
+        because: >-
+          States that current benchmarks provide little evidence about how
+          principals enter a multi-agent system, how trust changes during
+          execution, or how access is removed — the whole membership lifecycle,
+          untested.
+      - claim: claim:arxiv:2609.00595:35
+        because: >-
+          States that many studies evaluate fixed membership, topology and roles,
+          leaving runtime admission, rerouting and role reassignment less studied
+          — the same gap, named for routing and roles.
+
+  - id: question:correcting-a-shared-incident-record
+    text: How can the parties named in a shared record of agent incidents correct it independently of whoever keeps it?
+    status: open
+    concept_tags:
+      - incident-and-postmortem-corpora
+      - independence-of-evaluators
+    note: >-
+      One claim, from one paper, and a thin question. The paper builds a
+      public registry of AI agent incidents that names vendors, researchers
+      and individuals, discloses that the authors' employer sells agent-
+      security products, and reports that an employer-independent process for
+      correcting records was planned and not operational when the corpus was
+      frozen. Recorded as its own question because it is the only gap in the
+      corpus about the governance of a shared record rather than what the
+      record contains: a record that names parties, kept by people with a
+      disclosed interest, is credible only so far as those named can contest
+      it through a route the keepers do not control. Recorded so the second
+      paper to ask it lands somewhere.
+    asserted_by: claude-opus-5-5 (drafted, unconfirmed)
+    asserted_on: "2026-12-18"
+    addressed_by:
+      - claim: claim:arxiv:2609.11030:60
+        because: >-
+          States that an employer-independent correction process was planned but
+          not operational at the corpus freeze — the question stated as the piece
+          the registry's authors had not yet built.

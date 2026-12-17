@@ -36,3 +36,4 @@ review_status: unreviewed
 source_provenance: 'added automatically from issue #17 by @ankeliu; identity and byline resolved
   against OpenAlex. topic tags are the contributor''s own, confirmed but unreviewed.'
 ingested_at: '2026-09-02'
+text_coverage: full-text

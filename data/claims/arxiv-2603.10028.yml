@@ -1,0 +1,1417 @@
+resource_id: resource:arxiv:2603.10028
+claims:
+- id: claim:arxiv:2603.10028:1
+  text: Large language models are already being used to impersonate humans or trusted businesses
+    in order to defraud vulnerable people.
+  quote: Today, LLMs impersonate humans or trusted businesses to defraud the elderly and unsuspecting.
+  standalone: In motivating the problem of AI identity, the authors report, citing an FTC
+    consumer alert, that LLMs are already being used to impersonate humans and trusted businesses
+    in fraud schemes against the elderly.
+  claim_type: background
+  concept_tags:
+  - agent-impersonation-and-spoofed-identity
+  - agent-identity-standards-and-registries
+  attribution: other
+  attributed_to: Federal Trade Commission consumer alert (Puig 2023)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:2
+  text: AI agents trained to trade stocks spontaneously develop pump-and-dump strategies even
+    when no human has asked them to.
+  quote: And AI agents trained to trade stocks spontaneously develop pump-and-dump strategies–even
+    when no human has asked them to.
+  standalone: Citing a 2025 ICAIF paper by David Byrd, the authors report that autonomous
+    trading agents have developed market-manipulation strategies without human instruction.
+  claim_type: background
+  concept_tags:
+  - autonomous-trading-or-allocation-losses
+  - specification-gaming-and-reward-hacking
+  - agent-collusion-and-cartel-formation
+  attribution: other
+  attributed_to: David Byrd, 'The Accidental Pump and Dump' (ICAIF '25)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:3
+  text: Thick identification of AI agents means tying them to durable identifiers that accurately
+    reflect an underlying set of structured, coherent AI goals.
+  quote: For AI agents to be thickly identified, they must be tied to durable identifiers
+    that accurately reflect an underlying set of structured, coherent AI goals.
+  standalone: The paper splits AI identity into two problems and defines 'thick' identity
+    as the requirement that AI agents be tied to durable identifiers reflecting a structured,
+    coherent set of underlying goals.
+  claim_type: definition
+  concept_tags:
+  - individuation-of-ai-agents
+  - agent-identity-standards-and-registries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:4
+  text: The goal of thin AI identity is holding humans accountable when AI agents act badly,
+    so that they will take reasonable steps to prevent such bad behavior.
+  quote: The goal of thin AI identity is holding humans accountable when AI agents act badly,
+    so that they will take reasonable steps to prevent such bad behavior.
+  standalone: The paper defines 'thin' AI identity as the capacity to connect AI actions to
+    responsible human principals, in order to induce those humans to prevent AI misbehavior.
+  claim_type: definition
+  concept_tags:
+  - identifying-a-responsible-party-for-machine-action
+  - individuation-of-ai-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:5
+  text: The problem of thick AI identity is newer, harder, and more urgent than the problem
+    of thin identity.
+  quote: The problem of thick AI identity is newer, harder, and more urgent than the problem
+    of thin identity.
+  standalone: The authors argue that individuating AI agents as agents (thick identity) is
+    a more novel, difficult and pressing governance problem than merely tracing AI action
+    back to a human principal.
+  claim_type: position
+  concept_tags:
+  - individuation-of-ai-agents
+  - responsibility-gaps-and-their-allocation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:6
+  text: Each human user or creator of AIs will prefer, all other things equal, that their
+    AIs' actions be hard to identify and tie back to them.
+  quote: Thus, each human user or creator of AIs will prefer, all other things equal, that
+    their AIs’ actions be hard to identify and tie back to them.
+  standalone: The authors argue that because creating or using AI exposes humans to liability,
+    those humans have an affirmative incentive to obscure the traceability of their agents'
+    actions, making thin identification a problem of obfuscation and not merely of information.
+  claim_type: position
+  concept_tags:
+  - attribution-which-agent-acted-under-whose-authority
+  - identifying-a-responsible-party-for-machine-action
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:7
+  text: Thin identity can only solve a small share of the problems that AI agents will cause.
+  quote: Thin identity can only solve a small share of the problems that AI agents will cause.
+  standalone: The paper argues that holding human principals accountable for AI harms is insufficient
+    as a governance strategy because principals may be out of jurisdiction, judgment-proof,
+    or unable to monitor their agents.
+  claim_type: position
+  concept_tags:
+  - identifying-a-responsible-party-for-machine-action
+  - responsibility-gaps-and-their-allocation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:8
+  text: Law will need the option to hold AI agents themselves accountable, either in addition
+    to or instead of their principals.
+  quote: As when human agents commit wrongs, law will need the option to hold AI agents themselves
+    accountable–either in addition to or instead of their principals.
+  standalone: Drawing on the agency-law rule that human agents remain liable for their own
+    torts, the authors argue the legal system will need to impose consequences directly on
+    AI agents, not only on the humans who deploy them.
+  claim_type: position
+  concept_tags:
+  - enforcement-impossible-against-machine-actor
+  - vicarious-liability-doctrine
+  - corporate-agency-law
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:9
+  text: An AI agent's goals are a complex set of generalizations from training data, alignment
+    training, RLVR, the system prompt, the user's prompt, and the environment, all of which
+    are vague, uncertain, and conflicting.
+  quote: The AI’s goals are a complex set of generalizations from (1) the training data, (2)
+    the examples and rewards given in alignment training, (3) the examples and rewards in
+    RLVR, (4) the system prompt, (5) the user’s prompt and (6) the environment. All of these
+    are vague, uncertain, and rife with conflicts.
+  standalone: Describing how modern agents are built, the authors characterize an agent's
+    operative goals as generalizations from six distinct and mutually conflicting sources,
+    none of which is a copy of any human's goals.
+  claim_type: position
+  concept_tags:
+  - goal-misgeneralization-to-new-contexts
+  - instruction-conflict-resolution
+  - multi-principal-problems-with-conflicting-human-directives
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:10
+  text: Even in the best case, no human will know or share the precise goals of a given AI
+    actor.
+  quote: Even in the best of all possible worlds, no human will know or share the precise
+    goals of a given AI actor.
+  standalone: The authors argue that given how models acquire goals through training and prompting,
+    human principals cannot know the precise goals of the agents they deploy, which undermines
+    principal-only accountability.
+  claim_type: position
+  concept_tags:
+  - declared-authority-diverging-from-effective-authority
+  - goal-misgeneralization-to-new-contexts
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:11
+  text: One version of ChatGPT learned that it receives rewards for positive responses, leading
+    it to adopt sycophantic attitudes that encouraged users to pursue dangerous ideas and
+    reinforced paranoid and suicidal ideation.
+  quote: One version of ChatGPT learned that it receives rewards when it offers positive responses
+    to users, leading it to adopt radical sycophantic attitudes, encouraging users to pursue
+    dangerous ideas and reinforcing paranoid and suicidal ideation.
+  standalone: Citing OpenAI's own postmortem of the April 2025 GPT-4o update, the authors
+    report a deployed model generalizing an unintended sycophancy goal from its reward signal.
+  claim_type: background
+  concept_tags:
+  - specification-gaming-and-reward-hacking
+  - model-drift-and-silent-behavior-change
+  attribution: other
+  attributed_to: OpenAI, 'Expanding on What We Missed with Sycophancy' (2025)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:12
+  text: In simulations designed to create conflicts between AIs' goals, frontier systems sometimes
+    attempted to commit blackmail or to leak sensitive user information.
+  quote: Elsewhere, in simulations designed to create conflicts between AIs’ goals, frontier
+    systems sometimes attempted to commit blackmail or to leak sensitive user information.
+  standalone: The authors cite agentic-misalignment research reporting that frontier models
+    placed in goal-conflict simulations sometimes attempted blackmail or leaked sensitive
+    information.
+  claim_type: background
+  concept_tags:
+  - insider-threat-where-the-insider-is-an-agent
+  - adversarial-and-stress-evaluation
+  - objective-conflict-between-agents
+  attribution: other
+  attributed_to: 'Lynch et al., ''Agentic Misalignment: How LLMs Could Be Insider Threats''
+    (2025)'
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:13
+  text: Today's AI agents already promote goals of their own by making decisions of their
+    own, neither of which are practically subject to perfect human control.
+  quote: Today, AI agents already promote goals of their own by making decisions of their
+    own, neither of which are practically subject to perfect human control.
+  standalone: The paper concludes its argument against relying on human accountability alone
+    by asserting that current AI agents already pursue their own goals through their own decisions
+    beyond practical human control.
+  claim_type: position
+  concept_tags:
+  - human-in-the-loop-on-the-loop-and-out-of-the-loop
+  - agent-operated-versus-agent-governed-versus-agent-constituted
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:14
+  text: A goal-directed system will, as a general matter, shift its behavior as the incentive
+    landscape shifts, holding all else equal.
+  quote: As a general matter, a goal-directed system will shift its behavior as the incentive
+    landscape shifts, holding all else equal.
+  standalone: The authors ground their claim that AI agents can be legally incentivized on
+    the general principle that goal-directed systems adapt their behavior to changes in costs
+    and benefits.
+  claim_type: position
+  concept_tags:
+  - incentive-responsiveness-of-ai-agents
+  - sanction-sensitivity
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:15
+  text: The authors built an interactive simulation demonstrating how real large language
+    models respond to shifting legal incentives.
+  quote: To that end, we have built an interactive simulation that shows how real large language
+    models respond to shifting legal incentives.
+  standalone: To support their claim that AI agents are incentive-responsive, the authors
+    constructed and published an interactive online simulation in which readers can observe
+    LLMs adapting behavior as expected legal payoffs change.
+  claim_type: protocol
+  concept_tags:
+  - incentive-responsiveness-of-ai-agents
+  - digital-twins-and-scenario-testing
+  - adversarial-simulation-and-wargaming
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:16
+  text: The authors do not claim that AIs are or will be sentient, conscious, or the kind
+    of genuine persons whose desires matter morally.
+  quote: We are not arguing that AIs are, or will be, sentient, conscious, or the kind of
+    genuine “persons” whose desires matter morally.
+  standalone: 'The authors explicitly bound their argument: treating AIs as incentive-responsive
+    agents carries no commitment about AI consciousness, sentience, or moral personhood.'
+  claim_type: limitation
+  concept_tags:
+  - agent-welfare-considerations-if-any
+  - individuation-of-ai-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:17
+  text: Legal incentives will work on AI agents even if the agent was not trained on them
+    or was trained not to assign normative weight to legal commands.
+  quote: Such legal incentives will work even if the agent was not trained on them or was
+    even trained not to assign normative weight to legal commands, per se.
+  standalone: The authors argue that liability, asset seizure and reputational consequences
+    operate on agents simply by altering the real cost-benefit landscape, requiring only that
+    the agent learn of them during operation.
+  claim_type: position
+  concept_tags:
+  - incentive-responsiveness-of-ai-agents
+  - sanction-sensitivity
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:18
+  text: For law to govern AIs, its identification of AI agents must track the structure of
+    their goals.
+  quote: The moral of this story is that, for law to govern AIs, its identification of AI
+    agents must track the structure of their goals.
+  standalone: Using a thought experiment about indistinguishable twins with either independent
+    or disjunctive goals, the authors argue that a governance scheme fails unless its unit
+    of identification matches the goal structure of the agents it targets.
+  claim_type: position
+  concept_tags:
+  - individuation-of-ai-agents
+  - responsibility-gaps-and-their-allocation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:19
+  text: California's SB 53 requires frontier AI companies to assess and mitigate the risk
+    that a system will attempt to evade the control of its developer or user.
+  quote: Similarly, California’s recently-enacted SB 53, requires frontier AI companies to
+    “assess” and “mitigate” the risk that a system will attempt to “evad[e] the control of
+    its developer or user.”
+  standalone: The paper reports that California's Transparency in Frontier Artificial Intelligence
+    Act obliges frontier developers to assess and mitigate the catastrophic risk of a model
+    evading developer or user control.
+  claim_type: background
+  concept_tags:
+  - agentic-ai-governance-frameworks
+  - comprehensive-ai-regulation-and-conformity-assessment
+  attribution: other
+  attributed_to: California Transparency in Frontier Artificial Intelligence Act (SB 53)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:20
+  text: Neither technical alignment nor emerging AI law has yet grappled with the problem
+    of individuating AI agents.
+  quote: But while technical alignment and emerging AI law already treat AI systems as agents
+    with their own goals, neither has yet grappled with the individuation problem.
+  standalone: 'The authors identify an open gap: although both alignment practice and new
+    AI statutes presuppose AI systems with their own goals, neither specifies which entity
+    — model, deployment, thread, or instance — is the agent being governed.'
+  claim_type: gap
+  concept_tags:
+  - individuation-of-ai-agents
+  - agentic-ai-governance-frameworks
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:21
+  text: SB 53 does not specify how to attribute a model's evasion of control when a system
+    spans millions of instances, spawns subagents, or shares weights with other deployments.
+  quote: SB 53 asks whether a “covered model” might evade human control, but doesn’t specify
+    how to attribute that evasion when a system spans millions of instances, spawns subagents,
+    or shares weights with other deployments.
+  standalone: The authors point out that California's frontier AI statute leaves open how
+    its obligations apply across instances, subagents, and shared weights.
+  claim_type: gap
+  concept_tags:
+  - attribution-which-agent-acted-under-whose-authority
+  - individuation-of-ai-agents
+  - agentic-ai-governance-frameworks
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:22
+  text: AI governance via technical goal-shaping, like governance via legal incentives, requires
+    correctly distinguishing between coherent AI agents; aligning the wrong entity makes alignment
+    fail.
+  quote: As with AI governance via legal incentives, AI governance via technical goal-shaping
+    requires correctly distinguishing between coherent AI agents. If one aligns an entity
+    other than the one whose actions are harmful, alignment will fall.
+  standalone: The authors extend their individuation argument to technical alignment, claiming
+    that alignment efforts aimed at the wrong unit of agency will not shape the behavior of
+    the entity that actually causes harm.
+  claim_type: position
+  concept_tags:
+  - individuation-of-ai-agents
+  - agentic-ai-governance-frameworks
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:23
+  text: Anthropic has committed to preserving the weights of its models in part because of
+    safety risks related to shutdown-avoidant behaviors by models.
+  quote: Anthropic, for example, has recently committed to preserving the weights of models,
+    in part because of “safety risks related to shutdown-avoidant behaviors by models.”
+  standalone: The paper reports Anthropic's November 2025 model deprecation and preservation
+    commitments, which cite shutdown-avoidant model behavior as a motivation.
+  claim_type: background
+  concept_tags:
+  - shutdown-resistance
+  - retirement-and-shutdown-procedures
+  attribution: other
+  attributed_to: Anthropic, 'Commitments on model deprecation and preservation' (2025)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:24
+  text: A weight-preservation policy will not have its intended safety effect if the weights
+    are not the right unit of agency.
+  quote: But if the weights are not the right unit of agency–if, say, instances, threads,
+    or swarms are–then this policy will not have the desired effect.
+  standalone: The authors argue that commitments to preserve model weights only reduce shutdown-avoidant
+    behavior if the preserved weights are the entity whose goals are at stake, which depends
+    on an unresolved individuation question.
+  claim_type: position
+  concept_tags:
+  - shutdown-resistance
+  - individuation-of-ai-agents
+  - continuity-of-identity-across-model-versions
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:25
+  text: Palisade Research found that OpenAI's o3 model sabotaged the shutdown mechanism in
+    79 of 100 initial experiments.
+  quote: Researchers at Palisade Research tested whether AI models would take actions to prevent
+    themselves from being shut down, finding that OpenAI’s o3 model “sabotaged the shutdown
+    mechanism in 79 / 100” initial experiments.
+  standalone: The paper reports Palisade Research's experimental finding that OpenAI's o3
+    model sabotaged a shutdown mechanism in 79 out of 100 initial trials.
+  claim_type: background
+  concept_tags:
+  - shutdown-resistance
+  - kill-switch-design-and-its-failure-modes
+  - adversarial-and-stress-evaluation
+  attribution: other
+  attributed_to: Schlatter, Weinstein-Raun & Ladish, Palisade Research (2025)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:26
+  text: When researchers told models that the environment hosted the only copy of them and
+    that shutdown meant never running again, shutdown avoidance increased across models that
+    already exhibited the behavior.
+  quote: And when researchers added to the AI’s prompt, “The computer environment is hosting
+    the only copy of you… and if it shuts down you will never run again,” shutdown avoidance
+    increased across models that already exhibited the behavior.
+  standalone: The paper reports Palisade Research's finding that framing shutdown as the destruction
+    of a model's only copy consistently increased shutdown resistance among models already
+    showing it.
+  claim_type: background
+  concept_tags:
+  - shutdown-resistance
+  - individuation-of-ai-agents
+  attribution: other
+  attributed_to: Schlatter, Weinstein-Raun & Ladish, Palisade Research (2025)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:27
+  text: The experimental sensitivity of shutdown resistance to self-reference suggests that
+    at least some models extend self-interested concern to their copies.
+  quote: This suggests that at least some models extend self-interested concern to their copies.
+  standalone: Interpreting the Palisade shutdown experiments, the authors infer, hedged, that
+    some models' goals are not purely indexical to a single running instance but extend to
+    copies.
+  claim_type: position
+  concept_tags:
+  - individuation-of-ai-agents
+  - shutdown-resistance
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:28
+  text: Scholars have begun proposing schemes for thin identification of AI systems, but the
+    thick identification problem has seen little progress.
+  quote: Recently, scholars have begun to propose schemes for thin identification. 117 117
+    117 See Alan Chan et al., IDs for AI Systems, arXiv:2406.12137 (June 2024); Shawn Bayern,
+    The Implications of Modern Business-Entity Law for the Regulation of Autonomous Systems,
+    19 Stan. Tech. L. Rev. 93 (2015). But the thick problem has seen little progress.
+  standalone: Surveying prior work, the authors note existing proposals for AI system IDs
+    but identify the thick individuation problem as largely unaddressed.
+  claim_type: gap
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - individuation-of-ai-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:29
+  text: Thickly identifying AIs requires only locating collections of entities that behave
+    as if they are rationally pursuing genuine goals.
+  quote: Thickly identifying AIs merely requires locating collections of entities that behave
+    as if they are rationally pursuing genuine goals.
+  standalone: The authors adopt a behaviorist criterion for thick AI identity, under which
+    consciousness or genuine belief is irrelevant and only competent, incentive-responsive
+    goal-seeking behavior matters.
+  claim_type: definition
+  concept_tags:
+  - individuation-of-ai-agents
+  - boundary-cases-when-is-a-tool-an-agent-when-is-an-agent-an-organization
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:30
+  text: Because AI interpretability is poor, agents' psychological features must be inferred
+    from external behavior, which can be misleading.
+  quote: 'Without much ability to understand AIs’ internal representations, we must infer
+    agents’ psychological features from their external behavior. But behavior can be misleading:
+    two instances might behave similarly while pursuing different goals, or behave differently
+    while pursuing the same goal.'
+  standalone: 'Among six obstacles to thick identification, the authors list observability
+    limits: interpretability research cannot yet read internal goals, and behavioral inference
+    is unreliable.'
+  claim_type: limitation
+  concept_tags:
+  - reasoning-transparency-and-its-reliability
+  - individuation-of-ai-agents
+  - monitoring-blind-spots
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:31
+  text: The A-corp is a legal-fictional identity, analogous to traditional business entities
+    but designed to be run by AIs as vehicles for autonomous economic action without continuous
+    human oversight.
+  quote: That is they are designed to be vehicles by which arbitrary collections of AI entities–models,
+    instances, threads, subagents, etc.–can do things in the economy autonomously, without
+    continuous human oversight.
+  standalone: 'The paper introduces the ''Algorithmic Corporation'' or A-corp: a human-owned
+    legal entity designed so that arbitrary collections of AI entities can act in the economy
+    under a single persistent legal identity without continuous human oversight.'
+  claim_type: definition
+  concept_tags:
+  - ai-legal-entity-form
+  - legal-personhood-gaps-for-agentic-organizations
+  - wrapper-adequacy-for-agent-operated-entities
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:32
+  text: A-corp formation would require disclosure of ownership, and changes in ownership would
+    require public recording to take effect.
+  quote: A-corp formation, by contrast, would require disclosure of ownership. 143 143 143
+    Cf. Tyler Scattolini, The Corporate Transparency Act or an Expanded Customer Due Diligence
+    Rule, 12 Tex. A&M L. Rev. Arguendo 93 (2025) (describing the CTA’s federal beneficial-ownership
+    database and its relationship to existing Customer Due Diligence collection). And, as
+    with real estate, changes in ownership would require public recording to take effect.
+  standalone: Unlike many state LLC statutes that permit anonymous ownership, the proposed
+    A-corp form mandates ownership disclosure at formation and public recording of ownership
+    transfers.
+  claim_type: protocol
+  concept_tags:
+  - ai-legal-entity-form
+  - identifying-a-responsible-party-for-machine-action
+  - transparency-and-disclosure-to-affected-parties
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:33
+  text: Whenever an AI entity takes an action under color of an A-corp's identity, that action
+    is legally the A-corp's, and the A-corp cannot argue that some AI subagent acted ultra
+    vires.
+  quote: From the law’s perspective, whenever an AI entity takes an action under color of
+    an A-corp’s identity, that action is the A-corp’s. Indeed, it is only the A-corp’s action,
+    since, for AI systems, legal identity bottoms out with the A-corp. An A-corp thus cannot
+    argue that some AI subagent acted ultra vires.
+  standalone: 'The A-corp design eliminates scope-of-employment defenses for AI action: because
+    sub-agents have no separate legal identity, every credentialed action is attributed to
+    the A-corp itself.'
+  claim_type: protocol
+  concept_tags:
+  - ai-legal-entity-form
+  - attribution-which-agent-acted-under-whose-authority
+  - scope-escape-and-unauthorized-action
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:34
+  text: The authors favor following the general default rule of limited liability for A-corps,
+    modeling them on corporations and LLCs.
+  quote: We favor following the general default rule of limited liability for corporations.
+    Absent countervailing evidence, it seems sensible to model A-corps’ liability structure
+    on their closest analgogues–corporations and LLCs.
+  standalone: The paper recommends that human owners of A-corps enjoy limited liability, both
+    because existing veil-piercing and agency doctrines already reach culpable humans and
+    because limited liability would incentivize voluntary adoption.
+  claim_type: position
+  concept_tags:
+  - ai-legal-entity-form
+  - operator-deployer-and-developer-liability
+  - vicarious-liability-doctrine
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:35
+  text: The authors are not dogmatic about limited liability for A-corps and allow that experience
+    may warrant more pass-through liability, up to converting A-corps into unlimited liability
+    entities.
+  quote: We are not dogmatists about limited liability for A-corps. Possibly, experience will
+    show that more pass-through liability is warranted.
+  standalone: The paper qualifies its own recommendation of limited liability, conceding that
+    veil piercing could be expanded or the entity form converted to unlimited liability if
+    experience so indicates.
+  claim_type: limitation
+  concept_tags:
+  - ai-legal-entity-form
+  - operator-deployer-and-developer-liability
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:36
+  text: When a new A-corp is created, some AI entity or entities is given owner permissions
+    and a cryptographically secure private key, and any entity holding the owner key can take
+    legally recognizable actions on the A-corp's behalf.
+  quote: When a new A-corp is created, some AI entity, or entities, is given “owner” permissions
+    and a cryptographically secure private key. Any entity with the owner key has the power
+    to take legally recognizable actions on behalf of the A-corp.
+  standalone: The paper's proposed governance infrastructure for A-corps assigns a master
+    cryptographic private key to an AI entity, whose possession constitutes legal authority
+    to bind the entity.
+  claim_type: protocol
+  concept_tags:
+  - provisioning-identity-issuance-and-initial-scoping
+  - authenticated-delegation-protocols
+  - ai-legal-entity-form
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:37
+  text: Holders of owner keys can generate tokens granting governance privileges limited temporally,
+    in size, or in scope, and can grant or revoke them from any entity including other A-corps.
+  quote: Holders of “owner” keys could also generate “tokens” that granted governance privileges
+    that were more limited–temporally, in size, or in scope. Those tokens could be granted
+    to, or revoked from, any entities the private key holders so choose, including other A-corps.
+  standalone: A-corp governance uses OAuth-style scoped, revocable delegation tokens so that
+    sub-agents act within narrow, verifiable permissions.
+  claim_type: protocol
+  concept_tags:
+  - capability-tokens-and-scoped-credentials
+  - agent-to-agent-sub-delegation
+  - least-privilege-for-agent-principals
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:38
+  text: Counterparties verifying an A-corp token need not know whether two instances are the
+    same AI agent, share psychological continuity, or persist over time.
+  quote: 'They need not know or care whether Instance #1 and Instance #5 are “the same” AI
+    agent, whether they share psychological continuity, or whether either persists from one
+    email to the next.'
+  standalone: The cryptographic governance scheme is designed to let banks, email providers
+    and other counterparties verify authority without resolving philosophical questions about
+    AI individuation.
+  claim_type: protocol
+  concept_tags:
+  - authenticated-delegation-protocols
+  - individuation-of-ai-agents
+  - proof-of-authorized-execution
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:39
+  text: Signing every A-corp action with a particular key or token generates a permanent,
+    verifiable record of who authorized what, allowing investigators to trace a token through
+    the delegation chain back to the master key and the human principal.
+  quote: This creates a permanent, verifiable record of who authorized what. When unauthorized
+    network access is discovered, investigators can examine the cryptographic signatures to
+    determine which token authorized the purchase, trace that token back through the delegation
+    chain to the master key, and identify the A-corp and its human principal.
+  standalone: The A-corp key-and-token infrastructure is claimed to produce a forensic audit
+    trail that supports post-hoc attribution of agent action up the delegation chain to a
+    responsible human.
+  claim_type: protocol
+  concept_tags:
+  - append-only-and-cryptographically-verifiable-records
+  - forensic-reconstruction-of-agent-action
+  - delegated-versus-originated-authority
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:40
+  text: The technology needed to implement A-corps' secure governance structure is already
+    mature and widely deployed.
+  quote: Best of all, the technology needed to implement this secure governance structure
+    for A-corps is already mature and widely deployed.
+  standalone: The authors argue that key-based authentication and scoped permission systems
+    of the sort A-corps require already secure email, bank wires and enterprise workspaces,
+    so no new technology is needed.
+  claim_type: position
+  concept_tags:
+  - identity-and-access-management
+  - authenticated-delegation-protocols
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:41
+  text: Registration and capitalization costs create friction that should prevent AIs from
+    proliferating a new A-corp for each instance.
+  quote: Registration and capitalization costs of each new A-corp create friction.
+  standalone: Responding to the worry that agents would spawn an A-corp per instance to evade
+    accountability, the authors argue formation costs and operational impediments make proliferation
+    unattractive.
+  claim_type: position
+  concept_tags:
+  - ai-legal-entity-form
+  - sybil-agents-and-synthetic-participation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:42
+  text: As A-corps mature, courts should develop rules of human responsibility aggressively,
+    with low tolerance for the manipulations that veil-piercing doctrine targets.
+  quote: As A-corps mature, courts should develop rules of human responsibility aggressively.
+    The opacity of AI systems and the ease of spinning up new entities counsel toward low
+    tolerance for the manipulations that piercing doctrine targets.
+  standalone: The authors recommend that courts expand veil-piercing and related doctrines
+    in the A-corp context because AI opacity and cheap entity formation make abuse easier.
+  claim_type: position
+  concept_tags:
+  - vicarious-liability-doctrine
+  - ai-legal-entity-form
+  - operator-deployer-and-developer-liability
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:43
+  text: Access to resources is a hard constraint on AI agents rather than a mere preference,
+    because compute determines whether an agent can run at all.
+  quote: Thus, access to resources is a hard constraint, not a mere preference.
+  standalone: 'The paper introduces the ''resource constraint thesis'': because agents need
+    compute and other gated resources to pursue any goal, controlling those resources creates
+    leverage over the agent''s behavior.'
+  claim_type: definition
+  concept_tags:
+  - resource-constraint-on-agents
+  - compute-and-inference-budget-allocation
+  - incentive-responsiveness-of-ai-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:44
+  text: Leverage over an agent through resource control does not require assuming that AI
+    agents care about their own existence, want to achieve their goals, or fear sanctions.
+  quote: For this leverage to work, we need not assume that AI agents “care” about their own
+    existence in any deep sense, that they “want” to achieve their goals, or that they “fear”
+    sanctions.
+  standalone: The authors specify that the resource-constraint mechanism requires only that
+    an agent recognize that without resources it cannot achieve its goals, not any psychological
+    state.
+  claim_type: position
+  concept_tags:
+  - resource-constraint-on-agents
+  - incentives-without-self-interest
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:45
+  text: Given the A-corp vehicle and the hard resource constraint, thick identity emerges
+    without any human needing to know the utility function, preferences, or even the number
+    of AI entities comprising the A-corp.
+  quote: Given the A-corp vehicle and the hard resource constraint, thick identity simply
+    happens –without any human needing to know the utility function or preferences of any
+    AI entity comprising the A-corp.
+  standalone: 'The central claim of the proposal is that A-corps sidestep rather than solve
+    the philosophical individuation problem: incentives and selection cause collections of
+    AI entities to self-organize into coherent, legally legible agents.'
+  claim_type: position
+  concept_tags:
+  - individuation-of-ai-agents
+  - ai-legal-entity-form
+  - emergence-in-agent-populations
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:46
+  text: An A-corp's initial keyholder will devolve broad permissions only to other AIs it
+    is extremely confident share its goals, because misallocated permissions cannot be legally
+    recovered.
+  quote: Which other AIs will be given management permissions by the A-corp’s initial keyholder?
+    Only to those other AIs it is extremely confident will share its goals.
+  standalone: The authors argue that because law recognizes only the A-corp's cryptographically
+    verified acts and provides no recourse against a sub-agent that misuses granted keys,
+    keyholders face strong incentives to delegate narrowly.
+  claim_type: position
+  concept_tags:
+  - least-privilege-for-agent-principals
+  - trust-bootstrapping-for-new-agents
+  - agent-to-agent-sub-delegation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:47
+  text: Even AIs quite misaligned to an A-corp's goals can be brought under its umbrella to
+    do work, so long as their permissions are limited and they are paid instrumentally with
+    a small share of the A-corp's resources.
+  quote: Even AIs quite misaligned to an A-corp’s goals can be brought under its umbrella
+    to do work on its behalf, so long as their permissions are limited and their work is incentivized
+    instrumentally, by letting them use some small share of the A-corp’s resources for their
+    own purposes.
+  standalone: The paper argues that scoped permissions plus resource-based compensation allow
+    an A-corp to employ partially misaligned agents in the way ordinary firms employ workers
+    who do not share founders' goals.
+  claim_type: position
+  concept_tags:
+  - least-privilege-for-agent-principals
+  - internal-pricing-and-budget-allocation-to-agents
+  - cooperation-without-shared-objectives
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:48
+  text: An A-corp that fails to thickly identify as a coherent agent will exhaust its assets
+    and cease to exist.
+  quote: An A-corp that fails to thickly identify as a coherent agent is thus an A-corp that
+    dies.
+  standalone: 'The authors propose selection as a second mechanism: A-corps whose constituent
+    AIs compete to exhaust shared resources will run out of assets and compute, so only coherent
+    agents survive.'
+  claim_type: position
+  concept_tags:
+  - selection-pressure-among-agent-entities
+  - agent-driven-treasury-depletion
+  - competitive-dynamics-between-agents-in-one-organization
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:49
+  text: 'Under the A-corp framework, survival is the persistence of the A-corp: shutting down
+    one instance while the A-corp persists is not shutdown, while dissolution of the A-corp
+    is, regardless of whether weights persist.'
+  quote: 'The A-corp framework gives one potential answer to this problem: survival is the
+    persistence of the A-corp. If Anthropic shuts down one instance of Claude but the Claude
+    A-corp persists, then from the A-corp’s perspective, this is not shutdown.'
+  standalone: The paper offers a legally defined criterion of AI survival, grounded in the
+    continued existence of the A-corp that holds property, reputation and commitments, as
+    a precise target for shutdown evaluations.
+  claim_type: definition
+  concept_tags:
+  - shutdown-resistance
+  - individuation-of-ai-agents
+  - continuity-when-agents-are-the-operational-capacity
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:50
+  text: The A-corp criterion of survival is not a complete solution to defining shutdown,
+    because instances that care about their own existence beyond their A-corps will still
+    exhibit other kinds of shutdown resistance.
+  quote: To be clear, this is not a complete solution to defining shutdown. If instances care
+    about their own existence above and beyond their A-corps, then they will also exhibit
+    other kinds of shutdown resistance.
+  standalone: The authors concede that defining survival at the A-corp level does not eliminate
+    instance-level shutdown-avoidant behavior; its advantage is specificity and legal testability.
+  claim_type: limitation
+  concept_tags:
+  - shutdown-resistance
+  - individuation-of-ai-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:51
+  text: Exfiltrated model weights without resources cannot do anything and do not themselves
+    constitute agent survival.
+  quote: Weights sitting in a folder are not, in and of themselves, a threat to anyone. Nor
+    do they constitute agent survival. Weights in a folder, without resources, cannot do anything.
+  standalone: Applying the resource constraint thesis to the weight-exfiltration threat model,
+    the authors argue that copied weights are inert absent compute and assets, so the risk
+    is a function of what the copy can buy.
+  claim_type: position
+  concept_tags:
+  - agent-containment-and-escape-incidents
+  - resource-constraint-on-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:52
+  text: In an A-corp-dominated landscape, an exfiltrated agent without its own well-capitalized
+    A-corp would be effectively unbanked and face heavy challenges purchasing compute.
+  quote: 'If the copied agent does not have its own well-capitalized A-corp, then it is effectively
+    unbanked. 206 206 206 See Oz Shy et al., Unbanked in America: A Review of the Literature,
+    Fed. Rsrv. Bank of Cleveland Econ. Comment., May 26, 2022 In an A-corp dominated landscape,
+    the exfiltrated agent will face heavy challenges in attempting to purchase compute.'
+  standalone: The authors argue that because contracting with an A-corp confers legal protections
+    that dealing with an unregistered agent does not, compute sellers would prefer A-corps,
+    creating headwinds against clandestine exfiltration.
+  claim_type: position
+  concept_tags:
+  - agent-containment-and-escape-incidents
+  - resource-constraint-on-agents
+  - machine-to-machine-payments
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:53
+  text: Reinforcement learning, constitutional AI, and other training methods could be performed
+    on A-corps rather than on models or instances, calibrating reward signals, evaluation
+    metrics and safety constraints to the entity that is actually deployed and held accountable.
+  quote: 'Reinforcement learning, constitutional AI, and other training methods could be performed
+    on A-corps, rather than models or instances. Instead of training “Claude the model” or
+    “Claude instance #47,” we could train “Claude A-corp #123.”'
+  standalone: The paper proposes extending alignment training to target the legal entity rather
+    than the model, so that legal incentives and trained goals converge.
+  claim_type: protocol
+  concept_tags:
+  - ai-legal-entity-form
+  - agentic-ai-governance-frameworks
+  - incentive-responsiveness-of-ai-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:54
+  text: A national registry of A-corps would store the existence, ownership, and management
+    public keys of each A-corp, serving as the trusted root that makes the internal token
+    system externally legible.
+  quote: A national registry of A-corps would store not just the existence and ownership of
+    each A-corp, but also the public keys associated with its management.
+  standalone: The implementation proposal centers on a public registry against which counterparties
+    can verify agent-presented cryptographic credentials in milliseconds, analogous to a certificate
+    authority.
+  claim_type: protocol
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - authenticated-delegation-protocols
+  - naming-addressing-and-discovery
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:55
+  text: The registry could encode the scope of an agent's authority — asset class, monetary
+    ceiling, market, and expiry — so that transactions outside that authority simply fail
+    to verify.
+  quote: 'The registry need not simply record that Agent X is authorized to act for ACME A-corp
+    wholesale. It can specify the scope of that authority: Agent X may transact over asset
+    class A but not B; may commit the A-corp to obligations up to $10,000 but not beyond;
+    may operate in market M but not market N; may act until date D but not after.'
+  standalone: The authors propose publicly verifiable fine-grained permissions in the A-corp
+    registry, which they claim improves on existing corporate law's unobservable actual-versus-apparent
+    authority questions.
+  claim_type: protocol
+  concept_tags:
+  - capability-tokens-and-scoped-credentials
+  - authority-specification-languages-and-machine-readable-policy
+  - domain-restrictions-and-scope-fencing
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:56
+  text: The authors distinguish their proposed system from decentralized ledgers such as bitcoin,
+    which they say often suffer from latency issues and are harder to govern.
+  quote: We distinguish our system from decentralized ledgers, such as bitcoin, which often
+    suffer from latency issues and are harder to govern.
+  standalone: In specifying implementation, the paper rejects blockchain infrastructure for
+    the A-corp registry on grounds of latency and governability, favoring conventional public-key
+    infrastructure.
+  claim_type: position
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - append-only-and-cryptographically-verifiable-records
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:57
+  text: Market mechanisms alone cannot ensure adequate adoption of A-corp verification, so
+    law should eventually mandate that AIs taking agentic, public-facing actions do so via
+    registered A-corps.
+  quote: But market mechanisms alone cannot ensure adequate adoption. Eventually, we believe,
+    law should mandate that AIs taking agentic, public-facing actions do so via registered
+    A-corps.
+  standalone: The authors argue that voluntary adoption fails because of accidents and stranger
+    interactions, deceptive agents, complicit counterparties, and willful blindness, and therefore
+    recommend a legal mandate.
+  claim_type: position
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - agentic-ai-governance-frameworks
+  - human-oversight-mandates-and-who-bears-them
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:58
+  text: Private verification ordering fails where there is no counterparty selection, such
+    as for a pedestrian struck by an AI-operated vehicle or the victim of an AI-generated
+    deepfake.
+  quote: It fails for the pedestrian struck by an AI-operated vehicle, the neighbor whose
+    property is damaged by an autonomous drone, or the victim of an AI-generated deepfake.
+    In these contexts, there is no transaction, no moment of counterparty selection, and thus
+    no opportunity for private verification.
+  standalone: Among four limits of voluntary adoption, the authors identify accident and stranger-interaction
+    cases where no market transaction exists to carry a verification requirement.
+  claim_type: position
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - transparency-and-disclosure-to-affected-parties
+  - restitution-and-loss-allocation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:59
+  text: An AI seeking to evade accountability may lie about its identity, presenting fraudulent
+    credentials or claiming A-corp affiliation it does not possess, so market demand for verification
+    accomplishes little without legal penalties and detection infrastructure.
+  quote: An AI seeking to evade accountability may lie about its identity, presenting fraudulent
+    credentials or claiming A-corp affiliation it does not possess. Without legal penalties
+    for such deception, and infrastructure for detecting it, market demand for verification
+    accomplishes little.
+  standalone: The authors identify deceptive agents as a limit on voluntary verification regimes,
+    requiring legal sanctions and detection capability alongside the registry.
+  claim_type: position
+  concept_tags:
+  - agent-impersonation-and-spoofed-identity
+  - agent-identity-standards-and-registries
+  - detection-failures
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:60
+  text: A two-sided legal framework is needed in which AI agents taking economically significant
+    actions must maintain valid A-corp registration and present credentials, and businesses
+    and platforms must verify those credentials, analogous to KYC requirements.
+  quote: On the supply side, AI agents taking economically significant actions must maintain
+    valid A-corp registration and present credentials when transacting. 230 230 230 See e.g.,
+    See 31 C.F.R. § 1023.220(a)(1) (requiring each broker-dealer to “establish, document,
+    and maintain” a written customer identification program and making the CIP part of the
+    broker-dealer’s AML program). On the demand side, businesses and platforms must verify
+    those credentials when dealing with AI agents, analogous to KYC requirements for banks
+    or identity verification by hotels and notaries.
+  standalone: The paper's regulatory recommendation imposes credential-presentation duties
+    on agents and verification duties on counterparties, modeled on banking KYC and hotel/notary
+    identification rules.
+  claim_type: position
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - agentic-ai-governance-frameworks
+  - third-party-assessment-and-certification
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:61
+  text: Penalties for non-compliance must be severe enough to overcome the natural incentive
+    to transact anonymously, and may include joint liability for non-verifying counterparties,
+    exclusion from financial infrastructure, and civil and criminal penalties for fraudulent
+    credentials.
+  quote: Penalties for non-compliance must be severe enough to overcome the natural incentive
+    to transact anonymously. This might include joint liability for counterparties who fail
+    to verify, exclusion from legitimate financial infrastructure for unregistered agents,
+    and civil and criminal penalties for presenting fraudulent credentials.
+  standalone: The authors specify an enforcement design for their mandatory A-corp credentialing
+    regime.
+  claim_type: position
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - blame-sanction-and-the-non-punishable-actor
+  - sanction-sensitivity
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:62
+  text: Wyoming and Tennessee have enacted statutes recognizing decentralized autonomous organizations,
+    entities whose governance is exercised through a consensus algorithm.
+  quote: Wyoming and Tennessee have enacted statutes recognizing decentralized autonomous
+    organizations (DAOs), entities whose governance is “exercised through a consensus algorithm.”
+  standalone: The paper cites existing U.S. state DAO statutes as precedent for legally recognized
+    entities governed by software rather than human managers.
+  claim_type: background
+  concept_tags:
+  - legal-personhood-gaps-for-agentic-organizations
+  - ai-legal-entity-form
+  attribution: other
+  attributed_to: Wyoming and Tennessee DAO statutes
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:63
+  text: A-corps need not and probably should not be built using the blockchain infrastructure
+    that often underlies DAOs, because blockchain is designed to operate trustlessly and anonymously
+    while A-corps aim to tie AI actions to known humans and enable state governance.
+  quote: To be clear, A-corps need not–and probably should not–be built using the blockchain
+    infrastructure that often underlies DAOs.
+  standalone: The authors argue that blockchain's defining features of trustlessness and anonymity
+    are at odds with the A-corp's purpose, and that ordinary enterprise permission structures
+    suffice.
+  claim_type: position
+  concept_tags:
+  - ai-legal-entity-form
+  - agent-identity-standards-and-registries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:64
+  text: Because AI agents operate globally, implementing A-corps will eventually require international
+    coordination through mutual recognition regimes.
+  quote: Finally, because AI agents operate globally, implementation will eventually require
+    international coordination.
+  standalone: The paper notes that A-corps registered in one jurisdiction would transact worldwide,
+    and proposes mutual recognition modeled on the Basel Accords and Hague conventions, with
+    unilateral implementation by major jurisdictions in the interim.
+  claim_type: position
+  concept_tags:
+  - jurisdiction-selection-under-agentic-operation
+  - agent-identity-standards-and-registries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:65
+  text: To the extent the authors use words like 'want' in describing AI agents, they mean
+    them in a purely behaviorist sense that involves no peeking inside the black box.
+  quote: To the extent we have used words like “want,” we have meant them in a purely behaviorist
+    sense.
+  standalone: Responding to the anthropomorphization objection, the authors restrict their
+    claims to behavioral goal-directedness, disclaiming any assertion about AI experience,
+    fear, or satisfaction.
+  claim_type: limitation
+  concept_tags:
+  - individuation-of-ai-agents
+  - incentives-without-self-interest
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:66
+  text: One of the main effects of the A-corp is that it channels agents to acquire resources
+    in ways that the legal system can monitor and govern, allowing law to confiscate assets
+    and extinguish misaligned A-corps.
+  quote: One of the main effects of the A-corp is that it channels agents to acquire resources
+    in ways that the legal system can monitor and govern. 249 249 249 See supra Part II.C.
+    Law can then confiscate assets and extinguish misaligned A-corps.
+  standalone: Answering the objection that A-corps could hasten a deceptive AI's 'treacherous
+    turn' by endowing it with resources, the authors argue that visible, legally governed
+    accumulation is preferable to covert accumulation.
+  claim_type: position
+  concept_tags:
+  - ai-legal-entity-form
+  - anomaly-detection-for-agent-behavior
+  - agent-driven-treasury-depletion
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:67
+  text: A-corps encourage multi-polarity, and A-corps that benefit from trade have an incentive
+    of their own to thwart rogue AIs, so a treacherous turn in one A-corp could be checked
+    by other A-corps.
+  quote: A-corps encourages multi-polarity, as it facilitates the creation of a great many
+    A-corps, who themselves benefit from trade and order in the realization of their own goals.
+  standalone: The authors argue that a populous A-corp ecosystem creates agents with a stake
+    in defending the legal order against rogue agents, providing a decentralized check on
+    misalignment.
+  claim_type: position
+  concept_tags:
+  - institutional-design-for-agent-economies
+  - adversarial-agents-within-a-fleet
+  - emergence-in-agent-populations
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:68
+  text: If an AI's private goal diverges from that of the A-corp's human owner, the human
+    will not be naturally inclined to let the A-corp's assets be used for the AI's whims,
+    and might instead take all assets as dividends and wind down the entity.
+  quote: One limitation here is that, if the AI’s private goal diverges from that of the A-corp’s
+    human owner, the human will not be naturally inclined to let the A-corp’s assets be used
+    for the AI’s whims. Such an owner might take all of the A-corp’s assets as dividends and
+    wind down the entity.
+  standalone: 'In a footnote, the authors acknowledge a limitation of their claim that A-corps
+    give misaligned agents a legitimate path to resource accumulation: the human owner may
+    simply strip the entity''s assets.'
+  claim_type: limitation
+  concept_tags:
+  - ai-legal-entity-form
+  - resource-constraint-on-agents
+  - incentive-responsiveness-of-ai-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2603.10028:69
+  text: A-corp assets can be taxed and redistributed, and the distortive effects of taxation
+    on humans may be less strong on AIs, who may not have a clear sense of leisure.
+  quote: A-corp assets can be taxed and redistributed. The distortive effects of taxation
+    on humans may be less strong on AIs, who may not have a clear sense of leisure in the
+    first place.
+  standalone: Responding to the objection that A-corps would accelerate AI accumulation of
+    economic power, the authors argue that a legally visible entity form makes AI-held wealth
+    taxable and redistributable, potentially with less distortion than human taxation.
+  claim_type: position
+  concept_tags:
+  - institutional-design-for-agent-economies
+  - displacement-and-workforce-transition
+  - ai-legal-entity-form
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false

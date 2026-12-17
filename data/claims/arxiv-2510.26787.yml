@@ -1,0 +1,832 @@
+resource_id: resource:arxiv:2510.26787
+claims:
+- id: claim:arxiv:2510.26787:1
+  text: Knowledge benchmarks at the limits of human skill are becoming saturated, and current
+    agent benchmarks often rely on simplified environments that represent only a small fraction
+    of the remote work economy.
+  quote: Knowledge benchmarks at the limits of human skill are becoming saturated, and current
+    agent benchmarks often rely on simplified environments, representing only a small fraction
+    of the remote work economy.
+  standalone: 'In motivating the Remote Labor Index, the authors characterize the state of
+    AI evaluation: static knowledge benchmarks are saturating while agentic benchmarks use
+    simplified environments covering only a sliver of real remote work.'
+  claim_type: background
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - benchmarks-relevant-to-organizational-roles
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:2
+  text: Patwardhan et al. show AI models are near human parity on specific kinds of tasks
+    shared across a wide range of professions, such as writing, web search, and administrative
+    tasks.
+  quote: Most similar to our work, Patwardhan et al. show AI models are near human parity
+    on specific kinds of tasks shared across a wide range of professions, such as writing,
+    web search, and administrative tasks.
+  standalone: The authors report prior work by Patwardhan et al. finding AI models approach
+    human parity on cross-professional task types such as writing, web search, and administrative
+    work.
+  claim_type: background
+  concept_tags:
+  - task-specific-and-domain-evaluation
+  - agent-performance-in-organizational-context
+  attribution: other
+  attributed_to: Patwardhan et al.
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:3
+  text: Prior findings of near-parity on component tasks indicate AI's potential for augmentation
+    but do not enable measuring the capacity for end-to-end project automation.
+  quote: This indicates that current AIs have significant potential for augmentation but does
+    not enable measuring the capacity for end-to-end project automation.
+  standalone: Discussing prior task-level benchmarks, the authors argue such results show
+    augmentation potential but leave end-to-end project automation capacity unmeasured.
+  claim_type: gap
+  concept_tags:
+  - complementarity-versus-substitution
+  - long-horizon-and-multi-step-task-evaluation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:4
+  text: Hendrycks et al. measure general human-level cognitive ability representing well-educated
+    individuals, whereas RLI targets automation capacity relative to the remote work economy,
+    an aggregate of diverse human specializations and skills.
+  quote: Hendrycks et al. measure general human-level cognitive ability representing well-educated
+    individuals, whereas RLI targets automation capacity relative to the remote work economy,
+    which is an aggregate of diverse human specializations and skills.
+  standalone: The authors contrast their benchmark's target with prior work by Hendrycks et
+    al. on general human-level cognitive ability, positioning RLI as measuring automation
+    capacity against the aggregate skills of the remote work economy.
+  claim_type: background
+  concept_tags:
+  - capability-profiling
+  - benchmarks-relevant-to-organizational-roles
+  attribution: other
+  attributed_to: Hendrycks et al.
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:5
+  text: RLI measures the automation ability of AI agents on end-to-end projects sourced from
+    real-world work in remote labor markets, grounding the evaluation in actual economic transactions.
+  quote: In contrast to prior benchmarks, RLI measures the automation ability of AI agents
+    on end-to-end projects sourced from real-world work in remote labor markets, thereby grounding
+    the evaluation in actual economic transactions.
+  standalone: The paper introduces the Remote Labor Index (RLI), a benchmark built from end-to-end
+    projects drawn from real remote freelance labor markets so that evaluation is grounded
+    in work that was actually paid for.
+  claim_type: protocol
+  concept_tags:
+  - benchmarks-relevant-to-organizational-roles
+  - long-horizon-and-multi-step-task-evaluation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:6
+  text: For each RLI project, the brief and input files are supplied by the professional who
+    produced the gold-standard human deliverable, ensuring they contain sufficient information
+    to complete the project.
+  quote: For each project, the brief and input files are provided by the professional who
+    produced the human deliverable. This ensures the brief and input files contain sufficient
+    information to complete the project.
+  standalone: Each RLI benchmark instance pairs a brief and input files with a gold-standard
+    human deliverable, all sourced from the same professional, so that task specifications
+    are known to be sufficient.
+  claim_type: protocol
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - agent-action-and-decision-datasets
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:7
+  text: The collection methodology is bottom-up, engaging directly with human professionals
+    authorized to provide their past work samples.
+  quote: Our collection methodology is bottom-up, engaging directly with human professionals
+    who were willing and authorized to provide their past work samples for our research.
+  standalone: RLI projects were gathered bottom-up by contracting with human freelancers and
+    professionals who supplied authorized samples of their prior paid work.
+  claim_type: protocol
+  concept_tags:
+  - agent-action-and-decision-datasets
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:8
+  text: In preliminary analysis the O*NET taxonomy, while valuable for long-term occupations,
+    was found less tailored to the remote labor markets represented in RLI than the Upwork
+    taxonomy.
+  quote: In preliminary analysis, we found that the O*NET taxonomy, while valuable for long-term
+    occupations, was less tailored to the remote labor markets represented in RLI (see Appendix
+    C.1).
+  standalone: When choosing a job taxonomy to structure the benchmark's coverage, the authors
+    found that O*NET, designed for long-term occupations, fit remote freelance labor markets
+    less well than the Upwork taxonomy they adopted.
+  claim_type: evidence
+  concept_tags:
+  - function-to-agent-mapping-and-role-decomposition
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:9
+  text: Prior agent benchmarks tend to emphasize software, research and writing tasks, where
+    today's models already perform relatively well, but real freelance remote labor is far
+    less concentrated in these activities.
+  quote: Prior agent benchmarks tend to emphasize the former, where today’s models already
+    perform relatively well. As Figure 6 shows, however, real freelance remote labor is far
+    less concentrated in these activities.
+  standalone: The authors show that existing agent benchmarks over-represent software, research
+    and writing work — areas of relative model strength — while actual freelance remote labor
+    spans far more categories.
+  claim_type: evidence
+  concept_tags:
+  - benchmarks-relevant-to-organizational-roles
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:10
+  text: The completion time for RLI projects exceeds previous benchmarks by a large factor
+    and matches the completion time of a random sample of Upwork jobs.
+  quote: This matches the completion time of a random sample of jobs on Upwork, demonstrating
+    how RLI comes closer than previous benchmarks to capturing the true complexity of remote
+    labor markets.
+  standalone: Measuring the human effort behind gold-standard deliverables, the authors report
+    that RLI projects take much longer than tasks in prior benchmarks and match the duration
+    distribution of a random sample of real Upwork jobs.
+  claim_type: evidence
+  concept_tags:
+  - long-horizon-and-multi-step-task-evaluation
+  - benchmarks-relevant-to-organizational-roles
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:11
+  text: Multi-step filtering slightly shifted the final project distribution, but the authors
+    hold that the resulting benchmark remains a highly representative and challenging sample
+    of remote knowledge work.
+  quote: Although this rigorous multi-step filtering process slightly shifted the final project
+    distribution, the resulting benchmark remains a highly representative and challenging
+    sample of remote knowledge work (see Figure 6).
+  standalone: The authors acknowledge that their review, cleaning and exclusion process altered
+    the distribution of project types in RLI, while maintaining that the benchmark is still
+    representative of remote knowledge work.
+  claim_type: limitation
+  concept_tags:
+  - data-quality-coverage-and-disclosure-bias
+  - evaluation-environments-and-benchmark-suites
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:12
+  text: To protect PII and prevent benchmark contamination, a private test set is maintained
+    for quantitative evaluation while a public subset is released for qualitative evaluation.
+  quote: To protect PII and prevent benchmark contamination, we maintain a private test set
+    of projects used for quantitative evaluation.
+  standalone: RLI is split into a withheld private test set used for scoring and a released
+    public subset, a design intended to protect personal data and guard against contamination.
+  claim_type: protocol
+  concept_tags:
+  - benchmark-contamination
+  - evaluation-environments-and-benchmark-suites
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:13
+  text: Automation rate is defined as the percentage of projects for which the AI deliverable
+    is judged by human evaluators to complete the project at least as well as the human deliverable.
+  quote: 'Automation rate: The percentage of projects for which the AI deliverable is judged
+    by human evaluators to complete the project at least as well as the human deliverable.'
+  standalone: The paper fixes 'automation rate' as the share of benchmark projects whose AI
+    deliverable human evaluators judge to be at least as good at completing the project as
+    the professional's gold-standard deliverable.
+  claim_type: definition
+  concept_tags:
+  - performance-measurement-for-agents
+  - complementarity-versus-substitution
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:14
+  text: Autoflation is defined as the percentage decrease in the cost of completing the fixed
+    RLI project bundle when using the cheapest-possible method (human or AI deliverable) for
+    each project.
+  quote: 'Autoflation: The percentage decrease in the cost of completing the fixed RLI project
+    bundle when using the cheapest-possible method to complete each project (human deliverable
+    or an AI deliverable).'
+  standalone: The paper introduces 'autoflation', an economic metric expressing how much cheaper
+    a fixed bundle of real freelance projects becomes once the cheapest of the human or AI
+    deliverable is chosen for each project.
+  claim_type: definition
+  concept_tags:
+  - autoflation
+  - cost-curves-and-marginal-agent-economics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:15
+  text: Automation rate equals the probability of a win or tie against the human baseline
+    under the same standards as the Elo evaluation, allowing an Elo score to be computed for
+    the human baseline.
+  quote: The automation rate and Elo metrics are fully compatible, in that automation rate
+    equals the probability of a win or tie against the human baseline under the same standards
+    as the Elo evaluation.
+  standalone: The authors show that their absolute metric (automation rate) and their relative
+    metric (pairwise Elo) are formally compatible, so the human professional baseline can
+    be placed on the same Elo scale as the AI agents.
+  claim_type: protocol
+  concept_tags:
+  - performance-measurement-for-agents
+  - shadow-mode-and-counterfactual-comparison-against-human-decisions
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:16
+  text: Evaluating RLI deliverables is currently beyond the capabilities of automated evaluation
+    systems, so the authors rely on rigorous manual evaluation.
+  quote: As this level of assessment is currently beyond the capabilities of automated evaluation
+    systems, we rely on rigorous manual evaluation.
+  standalone: Because grading complex multi-format freelance deliverables requires on-the-job
+    learning and lengthy multimodal analysis, the authors argue automated graders cannot do
+    it and use human evaluators instead.
+  claim_type: position
+  concept_tags:
+  - agent-generated-evaluation-and-scoring
+  - human-review-layering-over-agent-evaluation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:17
+  text: Agents are given the brief and input files with no mandated execution environment
+    or architecture, but receive an evaluation compatibility prompt listing supported file
+    formats so outputs can be rendered and reviewed.
+  quote: However, to ensure that the resulting artifacts can be properly assessed, agents
+    receive an evaluation compatibility prompt before beginning the project.
+  standalone: In RLI's generation protocol, agents are free to use any scaffold but are first
+    given an 'evaluation compatibility prompt' describing the review platform's supported
+    formats so their deliverables are reviewable.
+  claim_type: protocol
+  concept_tags:
+  - decision-legibility-for-reviewers
+  - evaluation-environments-and-benchmark-suites
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:18
+  text: In preliminary evaluations, granular per-project rubrics were often insufficient for
+    capturing project completion, because a deliverable might technically satisfy rubric elements
+    yet fail professional standards.
+  quote: In preliminary evaluations, we found granular per-project rubrics were often insufficient
+    for capturing project completion. Particularly for projects with hard-to-specify aspects
+    (e.g., design), a deliverable might technically satisfy rubric elements yet fail professional
+    standards.
+  standalone: 'Testing grading approaches, the authors found detailed per-project rubrics
+    inadequate: especially for design-like work, deliverables could tick every rubric box
+    while still falling short of professional acceptance.'
+  claim_type: evidence
+  concept_tags:
+  - literal-compliance-defeating-intent
+  - metric-specification-and-its-gaming-surface
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:19
+  text: The evaluation asks whether an AI deliverable would be accepted by a reasonable client
+    as the commissioned work, using a holistic comparison against the human gold standard
+    rather than rubrics.
+  quote: Our evaluation methodology centers on determining whether an AI deliverable completes
+    the project at least as well as the human gold standard—specifically, whether the deliverable
+    would be accepted by a reasonable client as the commissioned work.
+  standalone: RLI grades AI output holistically against the professional's deliverable, with
+    the acceptance criterion being whether a reasonable client would accept the work as commissioned.
+  claim_type: protocol
+  concept_tags:
+  - process-scoring-versus-outcome-scoring
+  - human-review-layering-over-agent-evaluation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:20
+  text: Evaluators are instructed to adopt the perspective of a reasonable client to minimize
+    subjectivity, and final judgments are set by majority voting across three independent
+    evaluations.
+  quote: We use majority voting across three independent evaluations to determine the final
+    judgment.
+  standalone: To control reviewer subjectivity, RLI evaluators judge from the standpoint of
+    a reasonable client and each project is independently rated three times with the majority
+    determining the outcome.
+  claim_type: protocol
+  concept_tags:
+  - independence-of-evaluators
+  - reliability-and-consistency-measurement
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:21
+  text: The evaluation process demonstrates high reliability, with high inter-annotator agreement
+    for the automation rate metric.
+  quote: The evaluation process demonstrates high reliability, with an inter-annotator agreement
+    of for the automation rate metric.
+  standalone: Measuring their own human grading pipeline, the authors report high inter-annotator
+    agreement on the automation rate judgment.
+  claim_type: evidence
+  concept_tags:
+  - reliability-and-consistency-measurement
+  - independence-of-evaluators
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:22
+  text: For Elo evaluations ternary inter-annotator agreement is far above random chance,
+    and hard disagreements are rare, indicating evaluators are directionally nearly always
+    in agreement.
+  quote: The probability of hard disagreements (one vote for AD- and one vote for AD-) is,
+    indicating that evaluators are directionally nearly always in agreement.
+  standalone: In the pairwise Elo comparisons, the authors report ternary agreement well above
+    chance and a low rate of opposing votes, so evaluators nearly always agree on direction.
+  claim_type: evidence
+  concept_tags:
+  - reliability-and-consistency-measurement
+  - independence-of-evaluators
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:23
+  text: The authors hypothesize that the automation rate inter-annotator agreement rate will
+    fall as AI deliverables become more complex, which could be countered with more experienced
+    evaluators and longer evaluation time.
+  quote: We hypothesize that the automation rate inter-annotator agreement rate will fall
+    as AI deliverables become more complex, which could be countered with more experienced
+    evaluators and longer evaluation time.
+  standalone: Looking forward, the authors expect human grading reliability on their benchmark
+    to degrade as AI output becomes more sophisticated, requiring more expert reviewers and
+    more review time.
+  claim_type: gap
+  concept_tags:
+  - reviewer-expertise-deficit-relative-to-agent-output
+  - reliability-and-consistency-measurement
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:24
+  text: For GPT-5 the command-line scaffold outperformed the computer-use scaffold, and is
+    the configuration reported in the main tables.
+  quote: For GPT-5, we evaluated both the CUA and CLI scaffolds and report the CLI scaffold
+    in the main tables, as this outperformed the CUA scaffold for this model.
+  standalone: Comparing agent scaffolds on RLI, the authors found GPT-5 performed better in
+    an OpenHands command-line environment than in a computer-use environment.
+  claim_type: evidence
+  concept_tags:
+  - agent-performance-in-organizational-context
+  - capability-profiling
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:25
+  text: Across all six frontier agents evaluated, absolute performance on real end-to-end
+    remote work projects is near the floor, with the highest automation rate achieved by Manus.
+  quote: Across all models evaluated, absolute performance is near the floor, with the highest
+    Automation Rate achieved being only (Manus).
+  standalone: Evaluating six frontier agents (including ChatGPT agent, GPT-5, Claude Sonnet
+    4.5, Grok 4, Gemini 2.5 Pro and Manus) on real freelance projects, the authors find automation
+    rates near zero, with Manus highest.
+  claim_type: evidence
+  concept_tags:
+  - agent-performance-in-organizational-context
+  - complementarity-versus-substitution
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:26
+  text: The economic metrics tracking automation impact, Dollars Earned and Autoflation, are
+    also close to the floor.
+  quote: Correspondingly, the metrics tracking the economic impact of automation (Dollars
+    Earned and Autoflation) are also close to the floor.
+  standalone: Because agents complete so few real projects, the paper's economic measures
+    — the dollar value of successfully completed projects and the cost reduction of the project
+    bundle — are also near zero.
+  claim_type: evidence
+  concept_tags:
+  - autoflation
+  - cost-curves-and-marginal-agent-economics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:27
+  text: Contemporary AI systems fail to complete the vast majority of projects at a level
+    that would be accepted as commissioned work in a realistic freelancing environment.
+  quote: These results indicate that contemporary AI systems fail to complete the vast majority
+    of projects at a level that would be accepted as commissioned work in a realistic freelancing
+    environment.
+  standalone: From the near-floor automation rates on RLI, the authors conclude that today's
+    agents cannot deliver most real freelance projects at client-acceptable quality.
+  claim_type: evidence
+  concept_tags:
+  - agent-performance-in-organizational-context
+  - complementarity-versus-substitution
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:28
+  text: Despite rapid progress on other AI benchmarks, current systems remain far from capable
+    of autonomously handling the diverse and complex demands of the remote labor market.
+  quote: Despite rapid progress on other AI benchmarks, current systems remain far from capable
+    of autonomously handling the diverse and complex demands of the remote labor market.
+  standalone: The authors contrast fast gains on existing benchmarks with their finding that
+    agents cannot yet autonomously handle the breadth of real remote work.
+  claim_type: evidence
+  concept_tags:
+  - agent-performance-in-organizational-context
+  - benchmarks-relevant-to-organizational-roles
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:29
+  text: Elo rankings indicate that models are steadily improving relative to each other, with
+    newer frontier models generally outranking older ones, showing the benchmark is sensitive
+    enough to detect ongoing progress.
+  quote: The Elo rankings (Figure 8) indicate that models are steadily improving relative
+    to each other, and the rankings generally reflect that newer frontier models achieve higher
+    performance than older ones.
+  standalone: Even though absolute automation rates are near zero, pairwise Elo comparisons
+    on RLI reveal steady relative improvement across model generations.
+  claim_type: evidence
+  concept_tags:
+  - performance-measurement-for-agents
+  - capability-profiling
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:30
+  text: Many agent failures were due to basic technical problems, such as producing corrupt
+    or empty files, or delivering work in incorrect or unusable formats.
+  quote: Many failures were due to basic technical problems, such as producing corrupt or
+    empty files, or delivering work in incorrect or unusable formats.
+  standalone: 'In qualitative analysis of rejected AI deliverables on RLI, the most basic
+    failure cluster was technical and file-integrity problems: corrupt or empty files and
+    unusable formats.'
+  claim_type: evidence
+  concept_tags:
+  - agent-performance-in-organizational-context
+  - silent-failure-detection
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:31
+  text: Agents frequently submitted incomplete work, characterized by missing components,
+    truncated videos, or absent source assets.
+  quote: Agents frequently submitted incomplete work, characterized by missing components,
+    truncated videos, or absent source assets.
+  standalone: A second common failure category in RLI evaluations was incomplete or malformed
+    deliverables, such as missing components, truncated video, and absent source assets.
+  claim_type: evidence
+  concept_tags:
+  - partial-execution-and-inconsistent-state
+  - agent-performance-in-organizational-context
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:32
+  text: Even when agents produce a complete deliverable, the quality of the work is frequently
+    poor and does not meet professional standards.
+  quote: Even when agents produce a complete deliverable, the quality of the work is frequently
+    poor and does not meet professional standards.
+  standalone: 'Across RLI evaluations, completeness alone did not imply acceptability: finished
+    AI deliverables often fell below professional quality standards.'
+  claim_type: evidence
+  concept_tags:
+  - agent-performance-in-organizational-context
+  - normalization-of-deviance-in-agent-output-quality
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:33
+  text: Especially when using AI generation tools, agent work often shows inconsistencies
+    between deliverable files.
+  quote: Especially when using AI generation tools, the AI work often shows inconsistencies
+    between deliverable files.
+  standalone: A recurring failure mode in RLI was internal inconsistency across the files
+    of a single deliverable, particularly when agents relied on generative tools (e.g., a
+    house changing appearance across 3D views).
+  claim_type: evidence
+  concept_tags:
+  - state-divergence-between-systems
+  - agent-performance-in-organizational-context
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:34
+  text: Across a small subset of projects AI deliverables were judged comparable or better
+    than human output, predominantly creative projects, especially audio and image related
+    work, along with writing and data retrieval/web scraping.
+  quote: These were predominantly creative projects, especially audio and image related work,
+    along with writing and data retrieval/web scraping.
+  standalone: The minority of RLI projects where agents matched or beat professionals clustered
+    in audio editing and production, image generation, report writing, and data retrieval
+    or web scraping.
+  claim_type: evidence
+  concept_tags:
+  - capability-profiling
+  - task-specific-and-domain-evaluation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:35
+  text: Many failures stem from AI agents being unable to verify the correctness of their
+    work and fix mistakes, especially in projects requiring complex and interactive audiovisual
+    verification such as architecture, game development, and web development.
+  quote: For example, many failures stem from AI agents being unable to verify the correctness
+    of their work and fix mistakes, especially in projects requiring complex and interactive
+    audiovisual verification, such as architecture, game development, and web development.
+  standalone: Analyzing failures through a cognitive-skills lens, the authors attribute many
+    rejections to agents' inability to check and correct their own output, particularly where
+    verification requires interactive audiovisual inspection.
+  claim_type: evidence
+  concept_tags:
+  - agent-self-verification-failure
+  - silent-failure-detection
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:36
+  text: Hendrycks et al. show that the skills and weaknesses of LLMs can be decomposed into
+    several distinct categories, such as broad world knowledge, memory, and audiovisual abilities.
+  quote: Hendrycks et al. show that the skills and weaknesses of LLMs can be decomposed into
+    several distinct categories, such as broad world knowledge, memory, and audiovisual abilities.
+  standalone: The authors draw on prior work by Hendrycks et al. decomposing LLM capability
+    into distinct cognitive skill categories, and map observed RLI failures onto deficits
+    in those skills.
+  claim_type: background
+  concept_tags:
+  - capability-profiling
+  - task-specific-and-domain-evaluation
+  attribution: other
+  attributed_to: Hendrycks et al.
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:37
+  text: AI differs qualitatively from other automation technologies in that it is not designed
+    merely to automate specific tasks but is being explicitly developed to automate human
+    intelligence itself.
+  quote: AI differs qualitatively from other automation technologies; it is not designed merely
+    to automate specific tasks, but is being explicitly developed to automate human intelligence
+    itself.
+  standalone: The authors argue that, unlike task-specific technologies such as the electronic
+    calculator, AI targets human intelligence in general and is therefore qualitatively different
+    as an automation technology.
+  claim_type: position
+  concept_tags:
+  - displacement-and-workforce-transition
+  - complementarity-versus-substitution
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:38
+  text: An AI that automates all current remote work without overfitting is likely to have
+    many of the same general cognitive skills as humans, allowing it to automate new jobs
+    as they arise.
+  quote: An AI that automates all current remote work without overfitting is likely to have
+    many of the same general cognitive skills as humans, allowing it to automate new jobs
+    as they arise.
+  standalone: The authors argue that saturating a broad remote-work benchmark without overfitting
+    would imply human-like cognitive generality, so such a system could also automate jobs
+    workers move into.
+  claim_type: position
+  concept_tags:
+  - displacement-and-workforce-transition
+  - generalization-to-unfamiliar-partners-and-novel-social-situations
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:39
+  text: While RLI does not fully represent every part of the remote labor economy, the authors
+    hold it is a substantial step towards measuring the ability of AI to automate the remote
+    economy in general rather than just current tasks.
+  quote: While RLI does not fully represent every part of the remote labor economy, it is
+    a substantial step towards measuring the ability of AI to automate the remote economy
+    in general, rather than just current tasks.
+  standalone: The authors position RLI as an incomplete but substantial advance toward measuring
+    general automation of the remote economy rather than narrow task performance.
+  claim_type: position
+  concept_tags:
+  - benchmarks-relevant-to-organizational-roles
+  - displacement-and-workforce-transition
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:40
+  text: RLI excludes some types of work common in the remote labor economy, including projects
+    requiring interaction with the client and jobs that require working on a team.
+  quote: RLI excludes some types of work found commonly in the remote labor economy, including
+    projects requiring interaction with the client (e.g. tutoring), jobs that require working
+    on a team (e.g., project management), and other types of work that did not meet our requirements
+    (see Appendix C.2 for the full list of requirements).
+  standalone: The authors note that their benchmark omits client-interactive work such as
+    tutoring and team-based work such as project management, along with other excluded categories.
+  claim_type: limitation
+  concept_tags:
+  - data-quality-coverage-and-disclosure-bias
+  - benchmarks-relevant-to-organizational-roles
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:41
+  text: An AI achieving a high automation rate on RLI may still underperform humans on types
+    of work the benchmark does not evaluate.
+  quote: Thus, an AI obtaining automation rate on RLI may still underperform humans on types
+    of work that we do not evaluate.
+  standalone: Because of excluded work categories, the authors caution that saturating RLI
+    would not establish that an AI matches humans across all remote work.
+  claim_type: limitation
+  concept_tags:
+  - train-test-deploy-gap
+  - benchmarks-relevant-to-organizational-roles
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2510.26787:42
+  text: Project costs reported by human professionals are not adjusted for inflation and likely
+    underestimate the current economic value of the work.
+  quote: The cost of the projects reported by human professionals reflects the cost at the
+    time of project completion and is not adjusted for inflation.
+  standalone: The dollar values attached to RLI projects are the prices paid at the time the
+    work was done, mostly within the past five years, and so likely understate current economic
+    value.
+  claim_type: limitation
+  concept_tags:
+  - cost-curves-and-marginal-agent-economics
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false

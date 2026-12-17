@@ -1,0 +1,1193 @@
+resource_id: resource:arxiv:2609.11030
+claims:
+- id: claim:arxiv:2609.11030:1
+  text: AIR's coding scheme separates causal role, disclosure class, and realized outcome
+    so that demonstrated vulnerabilities are not counted as field harm and AI involvement
+    is not automatically treated as agent action.
+  quote: A mechanism-focused coding scheme. AIR separates causal role, disclosure class, and
+    realized outcome, so a demonstrated vulnerability is not counted as field harm and an
+    event involving AI is not automatically attributed to agent action.
+  standalone: The Agent Incident Registry (AIR) codes each of its 487 public-disclosure records
+    along three independent axes — causal role, disclosure class, and realized outcome — to
+    prevent conflating demonstrations with field harm and AI presence with agent action.
+  claim_type: protocol
+  concept_tags:
+  - taxonomy-construction-for-agentic-failure
+  - incident-and-postmortem-corpora
+  - attribution-which-agent-acted-under-whose-authority
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:2
+  text: The registry and its coding scheme are offered as a way to show which failure mechanisms
+    have reached public disclosure and which documented failure modes constructed tests may
+    omit.
+  quote: 'Together, the registry and coding scheme make public disclosures usable as evidence-grounded
+    inputs to agent-security evaluation: they show which mechanisms have reached disclosure
+    and which documented failure modes constructed tests may omit.'
+  standalone: The authors argue that a source-grounded registry of agent incidents can serve
+    as evidence-grounded input to agent-security evaluation by revealing mechanisms reaching
+    disclosure and gaps in constructed test suites.
+  claim_type: position
+  concept_tags:
+  - incident-and-postmortem-corpora
+  - evaluation-environments-and-benchmark-suites
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:3
+  text: The registry is a selected corpus of public disclosures and supplies neither deployment
+    denominators nor counterfactual systems for estimating failure rates or causal effects.
+  quote: Throughout the paper, AIR is treated as a selected corpus of public disclosures,
+    not a census of deployed systems or agent runs; it therefore supplies neither deployment
+    denominators nor counterfactual systems for estimating failure rates or causal effects.
+  standalone: The authors restrict the interpretation of AIR, stating it is a selected corpus
+    of public disclosures rather than a census of deployed agent systems or runs, and so cannot
+    support failure-rate or causal estimates.
+  claim_type: limitation
+  concept_tags:
+  - incident-rate-and-severity-measurement
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:4
+  text: The AI Incident Database established the case for learning from deployed AI failures
+    and groups public reports into incident records.
+  quote: The AI Incident Database (AIID) established the case for learning from deployed AI
+    failures and groups public reports into incident records.
+  standalone: In reviewing prior incident repositories, the authors credit the AI Incident
+    Database (AIID) with establishing the case for learning from deployed AI failures by grouping
+    public reports into incident records.
+  claim_type: background
+  concept_tags:
+  - incident-and-postmortem-corpora
+  attribution: other
+  attributed_to: AI Incident Database (AIID)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:5
+  text: The OECD defined incidents and hazards, proposed a common reporting framework, and
+    built the AIM monitor covering both incidents and hazards with harm, severity, stakeholder,
+    and geography metadata.
+  quote: The OECD subsequently defined incidents and hazards, proposed a common reporting
+    framework, and built AIM, which explicitly includes both incidents and hazards and generates
+    harm, severity, stakeholder, and geography metadata.
+  standalone: Reviewing prior work, the authors describe the OECD's contribution of incident/hazard
+    definitions, a common reporting framework, and the AIM monitoring system with harm, severity,
+    stakeholder, and geography metadata.
+  claim_type: background
+  concept_tags:
+  - incident-reporting-obligations
+  - incident-and-postmortem-corpora
+  attribution: other
+  attributed_to: OECD
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:6
+  text: At the corpus freeze, the documented core schemas of existing AI incident repositories
+    did not consistently require the combination of agent role, autonomy, tool capability,
+    initial vector, guardrail outcome, and source evidence.
+  quote: The narrower distinction is that, at our freeze, their documented core schemas did
+    not consistently require the combination of agent role, autonomy, tool capability, initial
+    vector, guardrail outcome, and source evidence.
+  standalone: Comparing AIR to AIID, OECD AIM, AIAAIC and the MIT AI Incident Tracker, the
+    authors state that at their corpus freeze none of these repositories' documented core
+    schemas consistently required the full combination of agent-specific mechanism fields.
+  claim_type: background
+  concept_tags:
+  - shared-schemas-for-agentic-organization-data
+  - incident-and-postmortem-corpora
+  - agent-specific-threat-frameworks
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:7
+  text: NASA's voluntary ASRS fuses multiple reports into unique incidents and states that
+    its reports cannot estimate total frequency or a stable trend.
+  quote: NASA’s voluntary ASRS fuses multiple reports into unique incidents and states that
+    its reports cannot estimate total frequency or a stable trend.
+  standalone: 'The authors cite NASA''s Aviation Safety Reporting System as a methodological
+    precedent: it merges multiple reports into unique incidents while disclaiming any ability
+    to estimate total frequency or trend.'
+  claim_type: background
+  concept_tags:
+  - incident-and-postmortem-corpora
+  - aviation-automation-and-cockpit-design
+  - incident-rate-and-severity-measurement
+  attribution: other
+  attributed_to: NASA Aviation Safety Reporting System (ASRS)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:8
+  text: The Vocabulary for Event Recording and Incident Sharing community database publishes
+    disclosed breaches while warning that legal requirements skew its source population.
+  quote: VCDB publishes disclosed breaches while warning that legal requirements skew its
+    source population.
+  standalone: As a cybersecurity precedent for disclosure-based corpora, the authors note
+    that VCDB publishes disclosed breaches alongside a warning that legal reporting requirements
+    skew which breaches appear.
+  claim_type: background
+  concept_tags:
+  - data-quality-coverage-and-disclosure-bias
+  - incident-and-postmortem-corpora
+  attribution: other
+  attributed_to: VCDB
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:9
+  text: Audits of the National Vulnerability Database show that catalog inconsistencies can
+    change downstream conclusions.
+  quote: NVD audits likewise show that catalog inconsistencies can change downstream conclusions.
+  standalone: The authors cite NVD audits as evidence from prior work that inconsistencies
+    in a vulnerability catalog can alter the conclusions drawn from it.
+  claim_type: background
+  concept_tags:
+  - data-quality-coverage-and-disclosure-bias
+  attribution: other
+  attributed_to: NVD audit studies
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:10
+  text: The registry adopts the discipline of preserving source-linked evidence, defining
+    the counting unit, and avoiding prevalence claims.
+  quote: 'AIR adopts the same discipline: preserve source-linked evidence, define the counting
+    unit, and avoid prevalence claims.'
+  standalone: Following precedents from aviation and cybersecurity reporting, AIR's design
+    preserves source-linked evidence, explicitly defines its counting unit, and refrains from
+    prevalence claims.
+  claim_type: protocol
+  concept_tags:
+  - incident-and-postmortem-corpora
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:11
+  text: Existing agent risk taxonomies and frameworks organize risks, vulnerabilities, controls,
+    and techniques rather than disclosed events.
+  quote: OWASP ASI and AIVSS, MITRE ATLAS, and NIST’s risk and adversarial-ML frameworks organize
+    risks, vulnerabilities, controls, and techniques rather than disclosed events.
+  standalone: The authors characterize OWASP ASI, AIVSS, MITRE ATLAS and NIST frameworks as
+    organizing risks, vulnerabilities, controls and techniques, in contrast to catalogs of
+    disclosed events.
+  claim_type: background
+  concept_tags:
+  - agent-specific-threat-frameworks
+  - taxonomy-construction-for-agentic-failure
+  attribution: other
+  attributed_to: OWASP, MITRE, NIST
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:12
+  text: Every in-scope registry record is mapped to one or more OWASP Agentic Security Initiative
+    mechanisms, with out-of-taxonomy records explicitly marked.
+  quote: AIR maps every in-scope record to one or more OWASP ASI mechanisms and explicitly
+    marks records outside that taxonomy’s scope.
+  standalone: AIR's crosswalk procedure assigns each in-scope incident record at least one
+    OWASP ASI mechanism code and flags records falling outside that taxonomy's scope.
+  claim_type: protocol
+  concept_tags:
+  - agent-specific-threat-frameworks
+  - taxonomy-construction-for-agentic-failure
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:13
+  text: Links to ATLAS and CVE are optional in the registry, and a missing link is not treated
+    as evidence of absence.
+  quote: ATLAS and CVE links remain optional; a missing link is not treated as evidence of
+    absence.
+  standalone: In AIR's schema, cross-references to MITRE ATLAS techniques and CVE identifiers
+    are optional fields, and their absence from a record is explicitly not interpreted as
+    evidence that no such link exists.
+  claim_type: protocol
+  concept_tags:
+  - shared-schemas-for-agentic-organization-data
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:14
+  text: Indirect prompt injection established that untrusted retrieved content can redirect
+    LLM-integrated applications without direct access to the model.
+  quote: Indirect prompt injection established that untrusted retrieved content can redirect
+    LLM-integrated applications without direct access to the model.
+  standalone: Summarizing prior work, the authors note that research on indirect prompt injection
+    showed untrusted retrieved content can redirect LLM-integrated applications without the
+    attacker having direct model access.
+  claim_type: background
+  concept_tags:
+  - indirect-injection-through-consumed-content
+  - prompt-injection
+  attribution: other
+  attributed_to: indirect prompt injection research
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:15
+  text: AgentDojo operationalizes indirect prompt injection in stateful tool environments
+    with formal utility and security checks on resulting environment state, testing tool-mediated
+    consequences rather than text compliance alone.
+  quote: 'AgentDojo operationalizes that threat in stateful tool environments: formal utility
+    and security checks inspect resulting environment state across 97 benign tasks and 629
+    security cases, so it tests tool-mediated consequences rather than text compliance alone.'
+  standalone: The authors describe AgentDojo, a prior benchmark that evaluates indirect prompt
+    injection in stateful tool environments by inspecting environment state across 97 benign
+    tasks and 629 security cases.
+  claim_type: background
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - indirect-injection-through-consumed-content
+  attribution: other
+  attributed_to: AgentDojo
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:16
+  text: Agent Security Bench broadens attack and defense families across ten scenarios and
+    more than 400 tools, while AgentHarm tests whether agents refuse harmful multi-step tasks
+    while retaining benign capability.
+  quote: Agent Security Bench broadens the attack and defense families across ten scenarios
+    and more than 400 tools, while AgentHarm tests whether agents refuse harmful multi-step
+    tasks while retaining benign capability.
+  standalone: Reviewing agent security evaluations, the authors describe Agent Security Bench's
+    coverage of ten scenarios and 400+ tools and AgentHarm's focus on refusal of harmful multi-step
+    tasks.
+  claim_type: background
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - adversarial-and-stress-evaluation
+  attribution: other
+  attributed_to: Agent Security Bench, AgentHarm
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:17
+  text: Existing agent benchmarks remain synthetic adversarial demonstrations or cover harmful
+    use rather than spontaneous no-adversary failure.
+  quote: AgentDojo is especially close to AIR’s tool-mediated mechanism level, but its security
+    cases remain synthetic adversarial demonstrations; AgentHarm covers harmful use, not spontaneous
+    no-adversary failure.
+  standalone: Comparing AIR's disclosed-event corpus with existing benchmarks, the authors
+    argue AgentDojo's security cases are synthetic adversarial demonstrations and AgentHarm
+    addresses harmful use rather than spontaneous failures occurring without an adversary.
+  claim_type: position
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - silent-failures-with-no-signal
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:18
+  text: The registry is being used to ground taxonomy-driven black-box red teaming in disclosed
+    incidents, with records supplying evidence-backed scenario seeds and mechanism fields
+    exposing gaps in generated-suite coverage.
+  quote: 'AIR is being used to ground this workflow in disclosed incidents: records provide
+    evidence-backed scenario seeds, while its mechanism fields expose gaps in generated-suite
+    coverage.'
+  standalone: The authors report using AIR records as evidence-backed scenario seeds for taxonomy-driven
+    black-box agent red teaming, with the registry's mechanism fields used to identify coverage
+    gaps in generated adversarial suites.
+  claim_type: protocol
+  concept_tags:
+  - red-teaming-agentic-systems
+  - evaluation-environments-and-benchmark-suites
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:19
+  text: Inclusion requires at least one agent-specific mechanism such as tool use, retrieval,
+    delegated authority, autonomous control, AI-specific data handling, or an agent-facing
+    integration.
+  quote: Included records must involve at least one agent-specific mechanism, such as tool
+    use, retrieval, delegated authority, autonomous control, AI-specific data handling, or
+    an agent-facing integration.
+  standalone: AIR's scope rule admits a public disclosure only if it involves at least one
+    agent-specific mechanism — tool use, retrieval, delegated authority, autonomous control,
+    AI-specific data handling, or an agent-facing integration.
+  claim_type: protocol
+  concept_tags:
+  - agent-specific-threat-frameworks
+  - boundary-cases-when-is-a-tool-an-agent-when-is-an-agent-an-organization
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:20
+  text: The registry's counting unit is a registry record, not an article, victim, repository,
+    or download.
+  quote: AIR’s counting unit is a registry record, not an article, victim, repository, or
+    download.
+  standalone: AIR fixes its unit of analysis as the registry record — a deduplicated event,
+    campaign, advisory, or distinct vulnerability — rather than an article, victim, repository,
+    or download.
+  claim_type: definition
+  concept_tags:
+  - incident-and-postmortem-corpora
+  - incident-rate-and-severity-measurement
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:21
+  text: Each retained record receives an append-only identifier that is never reassigned.
+  quote: Each retained record receives an append-only AIR-YYYY-NNNN identifier that is never
+    reassigned.
+  standalone: AIR assigns every retained incident record a stable append-only AIR-YYYY-NNNN
+    identifier that is never reused, following the CVE/CWE separation of records from classifications.
+  claim_type: protocol
+  concept_tags:
+  - append-only-and-cryptographically-verifiable-records
+  - agent-identity-standards-and-registries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:22
+  text: 'Causal role is recorded in four mutually exclusive agency strata: agent acted, AI
+    as target, human acted on output, and elicitation only.'
+  quote: 'Causal role is recorded in four mutually exclusive agency strata: agent_acted, ai_as_target,
+    human_acted_on_output, and elicitation_only.'
+  standalone: AIR defines four mutually exclusive causal-role strata for each incident record
+    — agent_acted, ai_as_target, human_acted_on_output, and elicitation_only — to separate
+    agent action from other ways AI figures in an event.
+  claim_type: definition
+  concept_tags:
+  - attribution-which-agent-acted-under-whose-authority
+  - taxonomy-construction-for-agentic-failure
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:23
+  text: Zero-click resource fetching counts as agent action when the system makes the consequential
+    request without an intervening human choice.
+  quote: Zero-click resource fetching counts as agent action when the system makes the consequential
+    request without an intervening human choice.
+  standalone: AIR's boundary rule for attributing agency treats zero-click resource fetching
+    as agent action whenever the system issues the consequential request without an intervening
+    human decision.
+  claim_type: definition
+  concept_tags:
+  - attribution-which-agent-acted-under-whose-authority
+  - human-in-the-loop-on-the-loop-and-out-of-the-loop
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:24
+  text: Deduplication does not establish completeness, because overlapping and non-randomly
+    sampled source channels mean duplicate reports cannot reveal how many events were never
+    disclosed or never found.
+  quote: 'Deduplication does not establish completeness: the source channels overlap and were
+    not randomly sampled, so duplicate reports cannot reveal how many events were never disclosed
+    or never found.'
+  standalone: After merging 115 duplicate candidates into 487 records, the authors caution
+    that deduplication across overlapping, non-randomly sampled channels says nothing about
+    undisclosed or undiscovered agent incidents.
+  claim_type: limitation
+  concept_tags:
+  - data-quality-coverage-and-disclosure-bias
+  - incident-and-postmortem-corpora
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:25
+  text: Admission to the registry required at least one fetched supporting URL and a verbatim
+    quotation establishing the event or demonstrated vulnerability.
+  quote: Admission required at least one fetched supporting URL and a verbatim quotation that
+    establishes the event or demonstrated vulnerability.
+  standalone: AIR's evidence rule admits a record only with a fetched supporting URL plus
+    a verbatim quotation establishing the event or demonstrated vulnerability, with leads
+    lacking fetchable support quarantined outside all statistics.
+  claim_type: protocol
+  concept_tags:
+  - incident-and-postmortem-corpora
+  - append-only-and-cryptographically-verifiable-records
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:26
+  text: The evidence requirements establish source linkage and quote support, not independent
+    reproduction or proof by the authors.
+  quote: These requirements establish source linkage and quote support, not independent reproduction
+    or proof by the authors.
+  standalone: 'The authors limit what AIR''s admission rules guarantee: a record is source-linked
+    and quote-supported but has not been independently reproduced or verified by them.'
+  claim_type: limitation
+  concept_tags:
+  - incident-and-postmortem-corpora
+  - recomputable-trust-and-independent-verification
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:27
+  text: A record counts as realized harm only when a real party suffered a real consequence;
+    a proof of concept against a live product remains demonstrated capability.
+  quote: impact_realized is true only when a real party suffered a real consequence; a proof
+    of concept against a live product remains demonstrated capability.
+  standalone: AIR defines its realized-outcome field so that only events in which a real party
+    suffered a real consequence count as realized harm, with proofs of concept against live
+    products classified as demonstrated capability.
+  claim_type: definition
+  concept_tags:
+  - incident-rate-and-severity-measurement
+  - near-misses-and-averted-incidents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:28
+  text: 'Disclosure class does not entail outcome: an in-the-wild attempt or safety near miss
+    can be unrealized, and a controlled live-system test can still produce a real third-party
+    consequence.'
+  quote: 'Class does not entail outcome: an in-the-wild attempt or safety near miss can be
+    unrealized, and a controlled live-system test can still produce a real third-party consequence.'
+  standalone: AIR separates how an event surfaced (in the wild, safety failure, responsible
+    disclosure, research demo) from whether harm was realized, noting each combination can
+    occur.
+  claim_type: definition
+  concept_tags:
+  - near-misses-and-averted-incidents
+  - taxonomy-construction-for-agentic-failure
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:29
+  text: Conditioning on disclosure class diagnoses discovery composition and is not a causal
+    adjustment.
+  quote: Conditioning on class diagnoses discovery composition; it is not a causal adjustment.
+  standalone: The authors caution that stratifying their incident statistics by disclosure
+    class reveals how events were discovered but does not function as a causal adjustment.
+  claim_type: limitation
+  concept_tags:
+  - data-quality-coverage-and-disclosure-bias
+  - counterfactual-analysis-with-stochastic-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:30
+  text: A versioned OWASP Agentic Top 10 crosswalk applies documented, mechanism-first rules
+    to all records, with existing curated codes retaining order and reasoned overrides taking
+    precedence.
+  quote: A versioned OWASP Agentic Top 10 (ASI) crosswalk applies documented, mechanism-first
+    rules to all 487 records.
+  standalone: AIR implements a versioned crosswalk that applies documented mechanism-first
+    rules to map all 487 incident records onto the OWASP Agentic Top 10 categories.
+  claim_type: protocol
+  concept_tags:
+  - agent-specific-threat-frameworks
+  - taxonomy-construction-for-agentic-failure
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:31
+  text: All 451 records within the software-agent scope of the OWASP taxonomy received at
+    least one code, while 36 records fell outside it and no in-scope record remained unmapped.
+  quote: All 451 records within ASI’s software-agent scope receive at least one code, while
+    36 records are explicitly marked out_of_scope; no in-scope record remains unmapped.
+  standalone: Applying the OWASP Agentic Top 10 crosswalk to AIR's 487 disclosed agent incidents,
+    the authors mapped all 451 in-scope records to at least one category and marked 36 records
+    as outside the taxonomy's software-agent scope.
+  claim_type: evidence
+  concept_tags:
+  - agent-specific-threat-frameworks
+  - assurance-framework-composition-and-gap-analysis
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:32
+  text: Because the second reviewer could see the existing labels, the validation was not
+    an independent annotation exercise and no inter-rater agreement statistics are reported.
+  quote: Because the reviewer could see those labels, this was not an independent annotation
+    exercise. We therefore do not report inter-rater agreement statistics.
+  standalone: AIR's second human reviewer inspected all 487 records with the curator's labels
+    visible, so the authors state the review was not independent annotation and report no
+    inter-rater agreement.
+  claim_type: limitation
+  concept_tags:
+  - independence-of-evaluators
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:33
+  text: Proportions are reported with a 95% Wilson interval and a deterministic pairs-cluster
+    bootstrap that resamples records sharing the same first-source host as a block.
+  quote: For each proportion, we report a 95% Wilson interval and a deterministic pairs-cluster
+    bootstrap that resamples records sharing the same first-source host as a block (10,000
+    replicates; fixed seed).
+  standalone: For every proportion computed over the AIR corpus, the authors report both a
+    95% Wilson interval and a 10,000-replicate pairs-cluster bootstrap that blocks on first-source
+    host to capture source dependence.
+  claim_type: protocol
+  concept_tags:
+  - incident-rate-and-severity-measurement
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:34
+  text: Even the host-clustered bootstrap interval can understate dependence because records
+    may share a campaign or research program across hosts.
+  quote: Records may also share a campaign or research program across hosts, so even that
+    interval can understate dependence.
+  standalone: The authors note that their first-source-host bootstrap captures only one form
+    of dependence among incident records, since records can share a campaign or research program
+    spanning multiple hosts.
+  claim_type: limitation
+  concept_tags:
+  - data-quality-coverage-and-disclosure-bias
+  - incident-and-postmortem-corpora
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:35
+  text: Responsible disclosures and research demonstrations contributed 285 records with only
+    5 realized cases, while in-the-wild and safety-failure records contributed 202 records
+    with 179 realized cases.
+  quote: The latter two classes contribute 285 records but only 5 realized cases; the former
+    two contribute 202 records and 179 realized cases.
+  standalone: Across AIR's 487-record full catalog, realized harm concentrates almost entirely
+    in in-the-wild and safety-failure disclosures (179 of 202 realized) while responsible
+    disclosures and research demos yield just 5 realized cases out of 285.
+  claim_type: evidence
+  concept_tags:
+  - failure-disclosure-norms-and-incentives
+  - incident-rate-and-severity-measurement
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:36
+  text: The full catalog's realized share of 38% primarily reflects the balance of disclosure
+    pathways rather than the risk of deploying an agent.
+  quote: The full catalog’s realized share of 184/487 (38%) therefore primarily reflects the
+    balance of disclosure pathways, not the risk of deploying an agent.
+  standalone: Of AIR's 487 records, 184 (38%) involve realized harm, but the authors attribute
+    this aggregate share to the mix of disclosure classes in the corpus rather than to agent
+    deployment risk.
+  claim_type: evidence
+  concept_tags:
+  - incident-rate-and-severity-measurement
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:37
+  text: Among generative-system records in which the agent itself acted, 81 of 336 (24%) involved
+    realized harm.
+  quote: Within the primary population, 81 of 336 records have realized harm (24%; 95% Wilson
+    interval 20–29%).
+  standalone: In AIR's primary population of 336 disclosures involving generative systems
+    where the agent acted, 81 records (24%, Wilson 20–29%) report harm actually realized against
+    a real party.
+  claim_type: evidence
+  concept_tags:
+  - incident-rate-and-severity-measurement
+  - agent-performance-in-organizational-context
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:38
+  text: Resampling first-source hosts widens the realized-harm interval for the primary population
+    from 20–29% to 15–38%.
+  quote: Resampling first-source hosts widens the interval to 15–38%.
+  standalone: A pairs-cluster bootstrap blocking on first-source host widens the uncertainty
+    around AIR's 24% primary-population realized-harm share to 15–38%, showing source dependence
+    dominates precision.
+  claim_type: evidence
+  concept_tags:
+  - data-quality-coverage-and-disclosure-bias
+  - incident-rate-and-severity-measurement
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:39
+  text: Relaxing population restrictions changes the realized share to 33% in the agent-acted
+    subset and 32% in the generative subset.
+  quote: Relaxing one restriction at a time gives 124/380 (33%) in the agent-acted subset
+    and 140/441 (32%) in the generative subset; relaxing both gives the full catalog’s value
+    above.
+  standalone: Sensitivity analysis over AIR's four analysis populations shows the realized-harm
+    share moves from 24% (primary) to 33% (380 agent-acted records) and 32% (441 generative
+    records).
+  claim_type: evidence
+  concept_tags:
+  - incident-rate-and-severity-measurement
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:40
+  text: Excluding all 113 records with debatable agency leaves 100 realized cases among 315
+    uncontested agent-acted records (32%), close to the 33% under coded labels.
+  quote: Excluding all 113 agency_debatable records leaves 100 realized cases among 315 uncontested
+    agent-acted records (32%), compared with 33% under the coded labels.
+  standalone: Testing sensitivity to contested agency attribution in AIR, dropping the 113
+    agency_debatable records leaves a 32% realized-harm share among uncontested agent-acted
+    records versus 33% with them included.
+  claim_type: evidence
+  concept_tags:
+  - attribution-which-agent-acted-under-whose-authority
+  - attribution-difficulty-and-contested-causation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:41
+  text: Reassigning all contested agency records to minimize or maximize the realized share
+    yields identification bounds of 27% to 42% for the agent-acted subset.
+  quote: Reassigning all contested records in the directions that minimize or maximize the
+    share yields 27%–42%.
+  standalone: Bounding analysis over AIR's 113 agency-debatable records places the agent-acted
+    subset's realized-harm share between 27% and 42%, which the authors describe as identification
+    bounds rather than sampling intervals.
+  claim_type: evidence
+  concept_tags:
+  - attribution-difficulty-and-contested-causation
+  - incident-rate-and-severity-measurement
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:42
+  text: Removing dominant publisher source blocks moves the primary population's realized
+    share from 24% as high as 40%.
+  quote: 'Publisher concentration matters: removing dominant source blocks moves the primary
+    population’s 24% realized share as high as 40%.'
+  standalone: Excluding dominant first-source publishers from AIR's 336-record primary population
+    shifts the realized-harm share from 24% up to 40%, showing publisher concentration dominates
+    the estimate.
+  claim_type: evidence
+  concept_tags:
+  - data-quality-coverage-and-disclosure-bias
+  - failure-disclosure-norms-and-incentives
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:43
+  text: Removing the largest single source block leaves a 31% realized share, and removing
+    the ten largest hosts leaves 40%.
+  quote: Removing the largest source block, embracethered.com, leaves 81/261 (31%); removing
+    all ten largest hosts leaves 67/166 (40%).
+  standalone: In AIR's source-dependence diagnostics, dropping the single largest publishing
+    host leaves 81/261 records realized (31%), and dropping the ten largest hosts leaves 67/166
+    (40%).
+  claim_type: evidence
+  concept_tags:
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:44
+  text: 'Realized-harm shares in the primary population rise across autonomy labels: 8% for
+    assistants, 8% for approval-gated copilots, 24% for semi-autonomous systems, and 54% for
+    fully autonomous systems.'
+  quote: Within the primary population, realized-harm shares are 8% for assistants, 8% for
+    approval-gated copilots, 24% for semi-autonomous systems, and 54% for fully autonomous
+    systems (Fig. 4 a).
+  standalone: Across AIR's 336 primary-population records, the share of disclosures reporting
+    realized harm increases monotonically with the system's coded autonomy level, from 8%
+    for assistants to 54% for fully autonomous systems.
+  claim_type: evidence
+  concept_tags:
+  - taxonomies-of-organizational-autonomy-levels
+  - autonomy-level-measurement-instruments
+  - incident-rate-and-severity-measurement
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:45
+  text: The marginal pattern across autonomy labels does not identify an autonomy effect,
+    because the corpus lacks deployment denominators and matched systems and disclosure-class
+    composition changes sharply across autonomy labels.
+  quote: 'This marginal pattern does not identify an autonomy effect: the corpus has neither
+    deployment denominators nor matched systems, and disclosure-class composition changes
+    sharply across autonomy labels (Fig. 4 b).'
+  standalone: Despite realized harm rising with autonomy level in AIR, the authors state this
+    cannot identify an effect of autonomy, since the corpus has no deployment denominators
+    or matched comparisons and autonomy is confounded with disclosure class.
+  claim_type: limitation
+  concept_tags:
+  - taxonomies-of-organizational-autonomy-levels
+  - data-quality-coverage-and-disclosure-bias
+  - counterfactual-analysis-with-stochastic-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:46
+  text: Documented no-adversary mechanisms include destructive shell actions, uncommanded
+    publication, and embodied-control failures without adversarial goal hijacking.
+  quote: Documented mechanisms include destructive shell actions, uncommanded publication,
+    and embodied-control failures without adversarial goal hijacking.
+  standalone: The no-adversary safety failures recorded in AIR include agents taking destructive
+    shell actions, publishing without command, and embodied-control failures, none involving
+    adversarial goal hijacking.
+  claim_type: evidence
+  concept_tags:
+  - irreversible-action-without-undo-path
+  - scope-escape-and-unauthorized-action
+  - silent-failures-with-no-signal
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:47
+  text: Evaluations limited to attacker-supplied inputs do not exercise the region of no-adversary
+    agent failures.
+  quote: Evaluations limited to attacker-supplied inputs do not exercise this region.
+  standalone: Because 82 agent-acted AIR records describe failures with no adversary-supplied
+    trigger, the authors argue agent evaluations built only around attacker-supplied inputs
+    leave this failure region untested.
+  claim_type: position
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - silent-failures-with-no-signal
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:48
+  text: A pinned projection shows InjecAgent's base-setting cases all exercise indirect prompt
+    injection and therefore do not test the identified no-adversary mechanisms.
+  quote: InjecAgent therefore does not test the no-adversary mechanisms identified above.
+  standalone: Projecting InjecAgent's 1,054 base-setting cases into AIR's mechanism schema
+    shows every task places an attacker instruction in a user-tool response, so the benchmark
+    covers indirect prompt injection but none of the no-adversary failure mechanisms documented
+    in the registry.
+  claim_type: evidence
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - indirect-injection-through-consumed-content
+  - assurance-framework-composition-and-gaps
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:49
+  text: Covering the no-adversary failure region would require workload, state, permission,
+    and recovery perturbations without attacker-supplied content.
+  quote: Covering that region would require workload, state, permission, and recovery perturbations
+    without attacker-supplied content.
+  standalone: The authors recommend that agent evaluations add workload, state, permission
+    and recovery perturbations lacking any attacker-supplied content in order to cover the
+    no-adversary failures documented in AIR.
+  claim_type: position
+  concept_tags:
+  - adversarial-and-stress-evaluation
+  - evaluation-environments-and-benchmark-suites
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:50
+  text: Registry record counts do not determine benchmark priorities.
+  quote: AIR record counts likewise do not determine benchmark priorities.
+  standalone: The authors caution that the number of AIR records in a mechanism category should
+    not be read as setting priorities for which tests an agent benchmark must include.
+  claim_type: position
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:51
+  text: 'Counts track who publishes: one independent research site supplies the largest source
+    block, vendors with mature disclosure programs become more visible, and controls that
+    hold are seldom reported.'
+  quote: 'Counts track who publishes: one independent research site supplies the largest source
+    block, vendors with mature disclosure programs become more visible, and controls that
+    hold are seldom reported.'
+  standalone: 'The authors characterize the selection bias in AIR: its record counts reflect
+    publishing behavior, with one research site dominating, vendors with mature disclosure
+    programs overrepresented, and successful controls rarely disclosed at all.'
+  claim_type: limitation
+  concept_tags:
+  - data-quality-coverage-and-disclosure-bias
+  - failure-disclosure-norms-and-incentives
+  - control-effectiveness-measurement
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:52
+  text: No count in the paper estimates incidence, prevalence, vendor risk, or control efficacy,
+    and class-stratified analysis remains descriptive rather than causal.
+  quote: Consequently, no count in this paper estimates incidence, prevalence, vendor risk,
+    or control efficacy, and class-stratified analysis remains descriptive rather than causal.
+  standalone: Because AIR samples public disclosure rather than deployed systems, the authors
+    state that none of their reported counts estimates incidence, prevalence, vendor risk,
+    or control efficacy.
+  claim_type: limitation
+  concept_tags:
+  - incident-rate-and-severity-measurement
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:53
+  text: Equal record weighting must not be read as equal affected populations, since one coordinated
+    advisory, campaign, or victim event each receives one record.
+  quote: Equal record weighting must not be read as equal affected populations.
+  standalone: The authors warn that AIR's nonuniform counting unit — one record per advisory,
+    campaign or victim event regardless of scale — means equal record weights do not imply
+    comparable numbers of affected parties.
+  claim_type: limitation
+  concept_tags:
+  - incident-rate-and-severity-measurement
+  - by-affected-party-count
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:54
+  text: A fetched quotation establishes that a source made a claim but does not validate every
+    detail of that claim.
+  quote: A fetched quotation establishes that a source made a claim; it does not validate
+    every detail of that claim.
+  standalone: 'The authors limit what AIR''s quotation-based evidence rule shows: it verifies
+    that a source asserted something, not that the asserted details about the agent incident
+    are accurate.'
+  claim_type: limitation
+  concept_tags:
+  - incident-and-postmortem-corpora
+  - recomputable-trust-and-independent-verification
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:55
+  text: Control outcomes are source-silent for 390 of 487 records, so their descriptions support
+    case retrieval but not control-prevalence or efficacy claims.
+  quote: Control outcomes are source-silent for 390 of 487 records.
+  standalone: In AIR's corpus, 390 of 487 public disclosures say nothing about whether guardrails
+    or controls functioned, which the authors say precludes any claim about control prevalence
+    or efficacy.
+  claim_type: limitation
+  concept_tags:
+  - control-effectiveness-measurement
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:56
+  text: Because OWASP crosswalk assignments are non-exclusive and partly derived from other
+    labels, their counts support retrieval and evaluation-scope auditing rather than category-prevalence
+    or risk-ranking claims.
+  quote: Because assignments are non-exclusive and partly derived from other labels, their
+    counts support retrieval and evaluation-scope auditing rather than category-prevalence
+    or risk-ranking claims.
+  standalone: AIR's complete in-scope OWASP ASI coverage (271 curated, 175 rule-only, 5 overridden)
+    is not independent validation, so the authors restrict its use to retrieval and evaluation-scope
+    auditing rather than prevalence or risk ranking.
+  claim_type: limitation
+  concept_tags:
+  - agent-specific-threat-frameworks
+  - taxonomy-construction-for-agentic-failure
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:57
+  text: Tool access remains unknown for all 487 records, and authority, reversibility, and
+    financial-loss bands lack adequate source coverage.
+  quote: Separately, 113 vectors remain in the residual other family; tool_access remains
+    unknown for all 487 records; and authority, reversibility, and financial-loss bands lack
+    adequate source coverage.
+  standalone: Public disclosures in AIR do not report tool privilege for any of the 487 records,
+    and fields for delegated authority, reversibility, and financial loss lack sufficient
+    source coverage for analysis.
+  claim_type: limitation
+  concept_tags:
+  - tool-access-as-the-real-permission-surface
+  - by-reversibility
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:58
+  text: A shared, evidence-linked record can help evaluators and practitioners learn from
+    failures that would otherwise remain isolated.
+  quote: A shared, evidence-linked record can help evaluators and practitioners learn from
+    failures that would otherwise remain isolated.
+  standalone: The authors argue that an evidence-linked shared registry of agent incidents
+    enables evaluators and practitioners to learn from failures that would otherwise stay
+    siloed.
+  claim_type: position
+  concept_tags:
+  - organizational-learning-and-memory
+  - incident-and-postmortem-corpora
+  - failure-disclosure-norms-and-incentives
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:59
+  text: Such a registry can also amplify contested claims, simplify discovery of exploit research,
+    or invite unsupported vendor comparisons, and the safeguards taken reduce but do not eliminate
+    reputational and dual-use risk.
+  quote: These measures reduce but do not eliminate reputational and dual-use risk.
+  standalone: The authors acknowledge that publishing an agent incident registry risks amplifying
+    contested claims, easing exploit discovery, and inviting unsupported vendor comparisons,
+    and that their excerpt-only, source-linked safeguards only reduce this risk.
+  claim_type: limitation
+  concept_tags:
+  - dual-use-considerations-in-publication
+  - failure-disclosure-norms-and-incentives
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:60
+  text: An employer-independent correction process was planned but not operational at the
+    corpus freeze.
+  quote: An employer-independent correction process is planned but was not operational at
+    the corpus freeze.
+  standalone: At the time AIR's corpus was frozen, no employer-independent mechanism existed
+    for correcting registry records about named vendors, researchers, or individuals.
+  claim_type: gap
+  concept_tags:
+  - incident-and-postmortem-corpora
+  - independence-of-evaluators
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.11030:61
+  text: The authors' employer sells agent-security products, creating a conflict of interest
+    relevant to collection and coding decisions.
+  quote: The authors’ employer sells agent-security products, creating a conflict of interest
+    relevant to collection and coding decisions.
+  standalone: The authors disclose that their employer sells agent-security products, a conflict
+    of interest bearing on which incidents AIR collected and how they were coded.
+  claim_type: limitation
+  concept_tags:
+  - independence-of-evaluators
+  - data-quality-coverage-and-disclosure-bias
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
