@@ -41,5 +41,9 @@ facets:
   artifact_type: preprint
 review_status: unreviewed
 source_provenance: 'added automatically from issue #161 by @ankeliu; identity and byline resolved
-  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+  against OpenAlex. no topic tags yet — it enters the review queue untagged. Marked borrowed
+  background by hand on 2026-12-18, under the scoping precedent from issue #92: held as the
+  one foundational pointer into social bot detection, not as work about organizations where
+  agents hold authority. The intake bot admitted it without the flag.'
 ingested_at: '2026-12-17'
+is_borrowed_background: true
