@@ -1,0 +1,120 @@
+id: resource:arxiv:2408.07892
+resource_type: preprint
+title: 'Personhood credentials: Artificial intelligence and the value of privacy-preserving
+  tools to distinguish who is real online'
+abstract: 'Anonymity is an important principle online. However, malicious actors have long
+  used misleading identities to conduct fraud, spread disinformation, and carry out other
+  deceptive schemes. With the advent of increasingly capable AI, bad actors can amplify the
+  potential scale and effectiveness of their operations, intensifying the challenge of balancing
+  anonymity and trustworthiness online. In this paper, we analyze the value of a new tool
+  to address this challenge: "personhood credentials" (PHCs), digital credentials that empower
+  users to demonstrate that they are real people -- not AIs -- to online services, without
+  disclosing any personal information. Such credentials can be issued by a range of trusted
+  institutions -- governments or otherwise. A PHC system, according to our definition, could
+  be local or global, and does not need to be biometrics-based. Two trends in AI contribute
+  to the urgency of the challenge: AI''s increasing indistinguishability from people online
+  (i.e., lifelike content and avatars, agentic activity), and AI''s increasing scalability
+  (i.e., cost-effectiveness, accessibility). Drawing on a long history of research into anonymous
+  credentials and "proof-of-personhood" systems, personhood credentials give people a way
+  to signal their trustworthiness on online platforms, and offer service providers new tools
+  for reducing misuse by bad actors. In contrast, existing countermeasures to automated deception
+  -- such as CAPTCHAs -- are inadequate against sophisticated AI, while stringent identity
+  verification solutions are insufficiently private for many use-cases. After surveying the
+  benefits of personhood credentials, we also examine deployment risks and design challenges.
+  We conclude with actionable next steps for policymakers, technologists, and standards bodies
+  to consider in consultation with the public.'
+authors:
+- Steven Adler
+- Zoë Hitzig
+- Shrey Jain
+- Catherine Brewer
+- Wayne Chang
+- Renée DiResta
+- Eddy Lazzarin
+- Sean McGregor
+- Wendy Seltzer
+- Divya Siddarth
+- Nouran Soliman
+- Tobin South
+- Connor Spelliscy
+- Manu Sporny
+- Varya Srivastava
+- John Bailey
+- Brian Christian
+- Andrew Critch
+- Ronnie Falcon
+- Heather Flanagan
+- Kim Hamilton Duffy
+- Eric Ho
+- Claire R. Leibowicz
+- Srikanth Nadhamuni
+- Alan Z. Rozenshtein
+- David Schnurr
+- Evan Shapiro
+- Lacey Strahm
+- Andrew Trask
+- Zoe Weinberg
+- Cedric Whitney
+- Tom Zick
+organizations:
+- American Enterprise Institute
+- Cafe Bazaar (Iran)
+- Harvard University
+- Massachusetts Institute of Technology
+- Microsoft
+- OpenAI
+- The Collective Intelligence Project
+- UL Research Institutes
+- University of California, Berkeley
+- University of Minnesota
+- University of Oxford
+affiliations:
+  Steven Adler:
+  - OpenAI
+  Zoë Hitzig:
+  - OpenAI
+  Shrey Jain:
+  - Microsoft
+  Catherine Brewer:
+  - University of Oxford
+  Sean McGregor:
+  - UL Research Institutes
+  Divya Siddarth:
+  - The Collective Intelligence Project
+  Nouran Soliman:
+  - Massachusetts Institute of Technology
+  Tobin South:
+  - Massachusetts Institute of Technology
+  Connor Spelliscy:
+  - Cafe Bazaar (Iran)
+  Varya Srivastava:
+  - University of Oxford
+  John Bailey:
+  - American Enterprise Institute
+  Brian Christian:
+  - University of Oxford
+  Andrew Critch:
+  - University of California, Berkeley
+  Alan Z. Rozenshtein:
+  - University of Minnesota
+  David Schnurr:
+  - OpenAI
+  Andrew Trask:
+  - University of Oxford
+  Cedric Deslandes Whitney:
+  - University of California, Berkeley
+  Tom Zick:
+  - Harvard University
+published_at: '2024-08-15'
+url: https://arxiv.org/abs/2408.07892
+doi: 10.48550/arXiv.2408.07892
+arxiv_id: '2408.07892'
+openalex_id: W4402703524
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #160 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-17'
