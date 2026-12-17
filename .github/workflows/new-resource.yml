@@ -101,10 +101,10 @@ jobs:
             // the record, and closed, because there is nothing left to do.
             if (verdict.held) {
               await github.rest.issues.createComment({ owner, repo, issue_number, body: para([
-                `**Already in the library.** This is **${verdict.title}** — record \`${verdict.id}\`.`, ``,
-                `Nothing was added, because it is already there. You can find it on the`,
-                `[site](https://ao-commons.github.io/knowledge-graph/). If you meant something`,
-                `else, reply here and say what.`]) });
+                `**Already in the library** as **${verdict.title}** (\`${verdict.id}\`).`, ``,
+                `Nothing was added. You can find it on the`,
+                `[site](https://ao-commons.github.io/knowledge-graph/). If you meant a`,
+                `different work, reply here and say which.`]) });
               await github.rest.issues.addLabels({ owner, repo, issue_number, labels: ['duplicate'] });
               await github.rest.issues.update({ owner, repo, issue_number, state: 'closed',
                 title: `[Already held] ${verdict.title}`.slice(0, 256) });
@@ -116,19 +116,17 @@ jobs:
               owner: context.repo.owner, repo: context.repo.repo,
               issue_number: context.issue.number,
               body: judged
-                ? para([`**Not added.** This did not pass the scope test, so nothing was written.`,
+                ? para([`**Not added.** This didn't pass the scope test.`,
                    ``, `> ${verdict.reasoning}`, ``,
-                   `The library holds work about organizations where machine agents hold`,
-                   `operational or decision authority. The question that decides it is what`,
-                   `changes *because* machine agents hold authority.`, ``,
-                   `If you think that is wrong, say so here — the boundary is meant to be`,
-                   `contestable, and a maintainer can add it by hand. The exclusion register`,
-                   `in the taxonomy names three exclusions we already think are arguable.`,
+                   `The library covers organizations where machine agents hold operational`,
+                   `or decision authority. The test is what changes because agents hold`,
+                   `that authority.`, ``,
+                   `If you disagree, reply here. A maintainer can add it by hand. The`,
+                   `taxonomy's exclusion register lists three exclusions that are open to debate.`,
                   ])
-                : para([`**Not added**, and this one is our fault rather than yours.`, ``,
+                : para([`**Not added yet.** The scope scan couldn't run, so nothing was decided.`, ``,
                    `> ${verdict.reasoning}`, ``,
-                   `The scope scan could not run, and a scan that cannot answer refuses`,
-                   `rather than approves. A maintainer will re-run it.`,
+                   `A maintainer will re-run it.`,
                   ]),
             });
             await github.rest.issues.addLabels({
@@ -259,13 +257,12 @@ jobs:
             const added = process.env.CHANGED === 'true';
 
             const tail = added
-              ? para([`It is in the corpus as of ${process.env.SHA.slice(0, 7)}`
-                 + ` — https://github.com/${owner}/${repo}/commit/${process.env.SHA}`,
+              ? para([`Added in commit ${process.env.SHA.slice(0, 7)}:`
+                 + ` https://github.com/${owner}/${repo}/commit/${process.env.SHA}`,
                  "",
-                 "The site rebuilds from this within a couple of minutes, and the record",
-                 "then appears in **Review** for anyone to file. If it should not have been",
-                 "added, reverting that commit removes it and nothing else."])
-              : "Nothing was written, so there is nothing to undo.";
+                 "The site updates within a few minutes. If this shouldn't have been",
+                 "added, reverting that commit removes it."])
+              : "Nothing was written.";
 
             await github.rest.issues.createComment({
               ...context.repo, issue_number: context.issue.number,

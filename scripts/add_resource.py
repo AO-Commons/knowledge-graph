@@ -777,11 +777,11 @@ def summarize(payload: dict, gaps: list[str], fields: dict, author: str,
               new_orgs: list[str] | None = None) -> str:
     """What the bot did, in terms the contributor can check."""
     lines = [
-        f"Added **{payload['title']}** — thank you, @{author}.",
+        f"Added **{payload['title']}**. Thank you, @{author}.",
         "",
         f"- `{payload['id']}`",
         f"- filed as {payload['resource_type']}",
-        f"- topics: {', '.join(payload['taxonomy_topics']) or 'none yet — it joins the review queue untagged'}",
+        f"- topics: {', '.join(payload['taxonomy_topics']) or 'none yet'}",
     ]
     if payload.get("authors"):
         shown = ", ".join(payload["authors"][:4])
@@ -796,16 +796,15 @@ def summarize(payload: dict, gaps: list[str], fields: dict, author: str,
                        f"with `python3 scripts/seed_organizations.py --write --only \"{name}\"`"]
 
     if gaps:
-        lines += ["", "Worth knowing:", ""] + [f"- {gap}" for gap in gaps]
+        lines += ["", "Notes:", ""] + [f"- {gap}" for gap in gaps]
 
     if why := fields.get("why"):
-        lines += ["", "### Why the contributor says it belongs", "", why]
+        lines += ["", "### Why it belongs, from the issue", "", why]
 
     lines += [
         "",
-        "It is `unreviewed`, like everything else that has not been through the "
-        "review queue, and it appears on the site at the next build. Nothing about "
-        "it is settled — the tags above are a starting point for whoever files it.",
+        "The record is `unreviewed` and appears on the site at the next build. "
+        "The tags are a first pass for a reviewer to correct.",
     ]
     return "\n".join(lines)
 
@@ -847,14 +846,13 @@ def main(argv: list[str] | None = None) -> int:
         # `gaps` belongs to paper_record and is long gone by here.
         if twins := likely_same_work(payload, resources):
             lines = "\n".join(
-                f"- **{twin.id}** — {why}\n  _{(twin.title or '')[:70]}_"
+                f"- **{twin.id}**: {why}\n  _{(twin.title or '')[:70]}_"
                 for twin, why in twins)
             summary += (
                 "\n\n**This may already be in the library.**\n\n" + lines +
                 "\n\nA preprint and its published version have different DOIs, so "
-                "the duplicate check cannot see it. The record was still added — "
-                "if it is the same work, revert this commit and keep the one "
-                "already held.")
+                "the duplicate check can miss them. The record was added anyway. "
+                "If it is the same work, revert this commit.")
         stored = write_references(payload)
         print(f"wrote {write_record(payload).relative_to(REPO)}")
         if args.title_file and payload.get("title"):
