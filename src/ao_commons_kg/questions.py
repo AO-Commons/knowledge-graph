@@ -16,6 +16,14 @@ instance of yours" — somebody read several and decided. So each carries its
 reasoning, and a question carries the note saying why its claims are one
 question, which is the judgment a reader most needs to be able to disagree
 with.
+
+A question can also list `evidence`: claims that bear on answering it rather
+than asking it — a result that would move the answer, an argument for one, a
+boundary on where one holds. Those become BEARS_ON edges, never ADDRESSES,
+because "this paper asks it" and "this paper is what you would read to answer
+it" are different judgments and a reader must be able to tell them apart. They
+are not counted in `reach()`: a question asked by two papers is a claim about
+a field; a question two papers bear on is not.
 """
 
 from __future__ import annotations
@@ -57,7 +65,10 @@ def load_questions(
 
     payload = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
     entries = payload.get("questions") or []
+    claims = list(claims) if claims is not None else None
     held = {c.id for c in claims} if claims is not None else None
+    kinds = {c.id: getattr(c.claim_type, "value", c.claim_type)
+             for c in claims} if claims is not None else {}
 
     questions: list[Question] = []
     edges: list[Relationship] = []
@@ -122,9 +133,86 @@ def load_questions(
                     f" on {entry.get('asserted_on', 'an unrecorded date')}"),
             ))
 
+        asking = {occurrence.get("claim") for occurrence in addressed}
+        for index, occurrence in enumerate(entry.get("evidence") or [], start=1):
+            at = f"{where}, evidence {index}"
+            edges.append(_bearing(occurrence, qid, entry, at, held, kinds, asking))
+
         questions.append(question)
 
     return questions, edges
+
+
+def _bearing(occurrence: dict, qid: str, entry: dict, at: str,
+             held: set[str] | None, kinds: dict[str, str], asking: set) -> Relationship:
+    """One BEARS_ON edge, refused on the same grounds as an ADDRESSES one and
+    two more of its own."""
+    claim_id = occurrence.get("claim")
+    because = occurrence.get("because")
+    if not claim_id:
+        raise QuestionError(f"{at}: missing `claim`")
+    if not because:
+        raise QuestionError(
+            f"{at}: missing `because` — saying a claim bears on an answer is a "
+            "judgment, and an unexplained one cannot be told from a guess")
+    if held is not None and claim_id not in held:
+        raise QuestionError(
+            f"{at}: {claim_id!r} is not a claim we hold — it was cut, renamed, "
+            "or never extracted")
+    # A gap is a paper saying something is unresolved. Filed as evidence it
+    # would read as a step towards an answer, which is the opposite of what
+    # it says; it belongs in `addressed_by`.
+    if kinds.get(claim_id) == "gap":
+        raise QuestionError(
+            f"{at}: {claim_id!r} is a gap — a claim that something is open asks "
+            "the question rather than bearing on its answer; list it under "
+            "`addressed_by`")
+    if claim_id in asking:
+        raise QuestionError(
+            f"{at}: {claim_id!r} already asks this question; one claim cannot "
+            "both ask it and be evidence towards answering it")
+    return Relationship(
+        source_id=claim_id,
+        target_id=qid,
+        relation=RelationType.BEARS_ON,
+        confidence_class=ConfidenceClass(occurrence.get("confidence_class", "INFERRED")),
+        source_location=because,
+        extraction_method=(
+            f"asserted by {entry.get('evidence_asserted_by') or entry.get('asserted_by', 'unattributed')}"
+            f" on {entry.get('evidence_asserted_on') or entry.get('asserted_on', 'an unrecorded date')}"),
+    )
+
+
+def bearing(questions: Iterable[Question], edges: Iterable[Relationship],
+            claims: Iterable) -> dict[str, dict]:
+    """What the corpus holds towards answering each question, in the same two
+    units `reach()` counts asking in, and kept apart from it.
+
+      `papers`  distinct papers holding a claim that bears on it
+      `claims`  claims that bear on it
+      `shown`   of those, how many are `evidence` — something a paper
+                observed or measured, as against argued
+
+    `shown` is reported because a question with five positions bearing on it
+    and no evidence has been argued about, not studied, and a count that
+    folded the two together would hide the difference.
+    """
+    by_claim = {c.id: c for c in claims}
+    out = {q.id: {"papers": set(), "claims": 0, "shown": 0} for q in questions}
+    for edge in edges:
+        if edge.relation is not RelationType.BEARS_ON:
+            continue
+        bucket = out.get(edge.target_id)
+        claim = by_claim.get(edge.source_id)
+        if bucket is None or claim is None:
+            continue
+        bucket["claims"] += 1
+        bucket["papers"].add(claim.resource_id)
+        kind = claim.claim_type.value if hasattr(claim.claim_type, "value") else claim.claim_type
+        if kind == "evidence":
+            bucket["shown"] += 1
+    return {qid: {"papers": len(v["papers"]), "claims": v["claims"], "shown": v["shown"]}
+            for qid, v in out.items()}
 
 
 def reach(questions: Iterable[Question], edges: Iterable[Relationship],

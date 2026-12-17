@@ -74,8 +74,8 @@ repository, which writes `.mcp.json` into the repo instead of your own config.
 
 ## What to ask it
 
-The eight tools are `coverage`, `search_topics`, `get_topic`, `search_records`,
-`get_record`, `get_claims`, `get_author`, `related_records`.
+Among the tools are `coverage`, `search_topics`, `get_topic`, `search_records`,
+`get_record`, `get_claims`, `get_author`, `related_records` and `agenda`.
 
 Questions they answer well today:
 
@@ -84,6 +84,7 @@ Questions they answer well today:
 - *What does the Melting Pot paper claim, and what sentence backs each claim?*
 - *Which papers share references with this one?*
 - *How much of this library has anyone actually checked?*
+- *Which problems on the AO Commons research agenda does no paper here ask yet?*
 
 ## What it will not tell you
 

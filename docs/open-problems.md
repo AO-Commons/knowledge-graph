@@ -8,7 +8,8 @@ was built, under its MIRA names, which is why the vocabulary below was not
 invented here.
 
 For the extraction pass that produces the raw material, see
-[pipeline.md](pipeline.md), stage 4.
+[pipeline.md](pipeline.md), stage 4. For how the questions meet the AO Commons
+research agenda, see [agenda.md](agenda.md).
 
 ## The distinction the layer exists for
 
@@ -78,6 +79,45 @@ As of 2026-10-09 that somebody is a machine for all four, drafted and
 unconfirmed — the same state the claim relations were in, and for the same
 reason: a question attributed to a person reads as settled, and none of these
 has been read by one yet.
+
+## Evidence: the claims bearing on an answer
+
+Added 2026-12-18. A question can list `evidence` beside `addressed_by`: claims
+that bear on answering it rather than asking it — a result that would move the
+answer, an argument for one, a boundary on where one holds. The test for a
+link is whether a researcher working on the question would need to read the
+claim. Topical overlap is not enough.
+
+```yaml
+    evidence_asserted_by: claude-opus-5-5 (drafted, unconfirmed)
+    evidence_asserted_on: "2026-12-18"
+    evidence:
+      - claim: claim:arxiv:2604.23459:3
+        because: >-
+          Reports that the riskiest communication topology in one environment
+          was the safest in another. A measured security property whose
+          ranking did not hold across testbeds.
+```
+
+Each becomes a **`BEARS_ON`** edge, never `ADDRESSES`. Asking a question and
+bearing on its answer are two different judgments about a claim, and the rule
+that every edge says how it was made means they must not look alike. MIRA has
+one word for both, so the MIRA export projects both onto `addresses` and the
+two are told apart there only by the class of the source node.
+
+The loader refuses, on top of what it refuses for `addressed_by`:
+
+- a `gap` filed as evidence — a paper saying something is open would read as
+  a step towards closing it
+- a claim that already asks the same question
+
+`questions.bearing()` counts them in their own units — papers, claims, and of
+those how many are `evidence` claims (`shown`) rather than arguments — and
+never adds them to `reach()`. A question two papers ask is a claim about a
+field; a question two papers bear on is not.
+
+Nothing here marks a question answered. `status` is still set by hand, after
+reading the evidence, by a person.
 
 ## What a question does not assert
 
@@ -282,8 +322,8 @@ application.
 
 ## What is not built
 
-- **Answering.** Nothing marks a question answered, and nothing proposes that
-  a finding closes one. `status` is hand-set.
+- **Answering.** Nothing marks a question answered. Evidence links say what
+  to read towards an answer, not that one exists; `status` is hand-set.
 - **Review.** No question has been confirmed by a person, so every one of them
   says so in `asserted_by`.
 - **Proposals as files.** `--propose` prints; the scout writes a candidate

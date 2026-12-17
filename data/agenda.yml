@@ -1,0 +1,479 @@
+# The research agenda, and where the corpus meets it.
+#
+# Ten research streams, each with the open problems AO Commons has published
+# for it at aocommons.org/research, as that page read on the date below. The
+# problems are the agenda's, not the corpus's: they are what AO Commons thinks
+# needs answering, written top-down. The questions in questions.yml are the
+# other direction — what papers in the corpus say is unresolved, clustered
+# bottom-up from their gap claims. This file is where the two meet.
+#
+# Kept out of the taxonomy on purpose. The taxonomy says where a record is
+# filed and is the source of truth for that; an agenda says what is worth
+# working on, and changes when the people setting it change their minds.
+# Putting streams into the taxonomy would make a research plan look like a
+# classification, and renumbering it every time the plan moved would break
+# the stable codes everything else is filed under.
+#
+# A stream names the stream in curated.yml that holds its reading list, where
+# there is one. That is how a stream reaches records and claims: through the
+# reading list a person put together, not through a model's guess.
+#
+# Every link from a problem to a question is INFERRED and carries `because`,
+# for the reason questions.yml gives: no paper says "my open question is an
+# instance of your agenda item". A problem with no link is not a mistake. It
+# says the corpus holds no paper asking that problem yet, which is the most
+# useful thing this file can show — it is the reading list's gap, stated.
+#
+# `scripts/build_agenda.py` turns this into site/agenda.json, with the counts
+# filled in from the corpus, and the Pages workflow publishes it. Nothing here
+# is a count; nothing here goes stale when a paper is read.
+
+source: https://aocommons.org/research
+as_of: "2026-12-18"
+asserted_by: AO Commons research team
+links_asserted_by: claude-opus-5-5 (drafted, unconfirmed)
+links_asserted_on: "2026-12-18"
+
+themes:
+  - How AOs work
+  - How we study them
+  - Where they meet society
+
+streams:
+
+  - id: stream:definitions-and-boundaries
+    name: Definitions & boundaries
+    about: What counts as an AO
+    theme: How AOs work
+    curated: null
+    problems:
+      - id: problem:where-an-ao-ends
+        text: >-
+          Where does an AO end when its agents can spawn sub-agents and
+          contract other AOs at almost no cost?
+        questions:
+          - question: question:the-firm-at-zero-coordination-cost
+            because: >-
+              The boundary of an AO is the boundary of the firm asked again.
+              The question's paper argues that the frictions economics uses
+              to explain that boundary are properties of people, which is the
+              premise this problem starts from.
+      - id: problem:ao-or-automating-platform
+        text: >-
+          What separates an AO from a platform that automates decisions within
+          goals its managers set?
+      - id: problem:same-organization-over-time
+        text: >-
+          When does an AO that replaces its agents, models and memory remain
+          the same organization, and when is it a successor?
+        questions:
+          - question: question:accountability-under-unstable-identity
+            because: >-
+              Both ask what persists when the parts are replaced. The question
+              asks it of an agent and for accountability; this asks it of the
+              organization, which is where the accountability is meant to
+              attach.
+      - id: problem:what-override-rates-reveal
+        text: >-
+          What do the rates at which agents override decisions reveal about
+          who decides, given that they mean little until we know how often an
+          informed principal would have disagreed?
+
+  - id: stream:authority-and-accountability
+    name: Authority & accountability
+    about: The authority gap
+    theme: How AOs work
+    curated: Authority and accountability
+    problems:
+      - id: problem:formal-right-and-real-authority
+        text: >-
+          When does a person with the formal right to intervene still hold
+          real authority given that review capacity stays fixed while
+          decisions multiply?
+        questions:
+          - question: question:authority-against-ability
+            because: >-
+              The question states the same gap as something a system can be
+              checked for: authority granted without the ability to exercise
+              it is nullified without any rule being broken, which is formal
+              authority without real authority.
+          - question: question:knowing-your-own-agent
+            because: >-
+              A person cannot hold real authority over an agent whose aims
+              they cannot establish. The question's paper finds a deploying
+              firm acting in good faith with no instrument for doing so.
+      - id: problem:slowing-the-transfer
+        text: >-
+          Which designs slow the transfer of authority to agents that
+          overload, urgency and competing principals produce?
+      - id: problem:deference-to-asserted-authority
+        text: >-
+          Do agents defer to anyone who asserts authority, whatever its source
+          or the capability behind it?
+      - id: problem:accountability-back-to-real-authority
+        text: >-
+          Which mechanisms bring accountability back to whoever holds real
+          authority, and at what cost in productivity?
+        questions:
+          - question: question:attribution-in-a-diffuse-network
+            because: >-
+              Accountability can only be brought back to whoever acted if the
+              action can be attributed. The question's paper gives two reasons
+              that may fail in a network of agents, which bound what any such
+              mechanism can do.
+
+  - id: stream:composition-and-emergence
+    name: Composition & emergence
+    about: The composition gap
+    theme: How AOs work
+    curated: Composition and emergence
+    problems:
+      - id: problem:guarantees-that-carry-over
+        text: >-
+          Under which organizational structures do guarantees about individual
+          agents carry over to the organization?
+        questions:
+          - question: question:organization-level-mitigation
+            because: >-
+              The question's paper measured organizations of individually
+              aligned agents producing misaligned output, and asks whether a
+              mitigation acting on the organization works — the case where the
+              guarantee did not carry over.
+          - question: question:evaluating-a-system-not-its-parts
+            because: >-
+              A guarantee that carries over has to be checked at the level of
+              the system. Three papers in the question say no current
+              framework or benchmark does that.
+      - id: problem:detecting-composed-harm
+        text: >-
+          How can a harm assembled from individually benign steps be detected,
+          given that no single agent or transaction reveals it?
+        questions:
+          - question: question:evaluating-a-system-not-its-parts
+            because: >-
+              Detecting a harm no single part reveals is evaluating the system
+              rather than its parts, which is what the question's papers say
+              is not yet done.
+          - question: question:attribution-in-a-diffuse-network
+            because: >-
+              Once such a harm is found, the question's paper says it may have
+              no single agent cause, so detecting it and attributing it are
+              separate problems.
+      - id: problem:failure-as-equilibrium
+        text: >-
+          When are miscoordination, conflict and collusion equilibrium
+          outcomes of an organization’s internal game, and can its structure
+          select against them?
+        questions:
+          - question: question:machine-and-human-organizational-failure
+            because: >-
+              The question's paper finds failure mechanisms in machine
+              organizations that read like human ones and declines to claim
+              the comparison. Whether they are the same game decides how much
+              of organization theory's answer to this transfers.
+
+  - id: stream:organizational-design-for-agents
+    name: Organizational design for agents
+    about: Structures, constitutions, delegation
+    theme: How AOs work
+    curated: Organizational design for agents
+    problems:
+      - id: problem:choice-of-coordination-mechanism
+        text: >-
+          Which coordination mechanism, hierarchy, internal markets or
+          self-organization, preserves the properties we care about at minimal
+          tradeoff with performance?
+        questions:
+          - question: question:the-firm-at-zero-coordination-cost
+            because: >-
+              The question asks how to arrange team production when the cost
+              of coordinating differs between human and agent pairs, which is
+              the choice of mechanism with its cost model made explicit.
+      - id: problem:dividing-decisions
+        text: >-
+          How should decisions be divided between agents and people when
+          review capacity, error costs and urgency differ across them?
+      - id: problem:admitting-and-replacing-agents
+        text: >-
+          How does the way an AO admits, briefs, evaluates and replaces agents
+          shape what it does given that any agent can be copied or reset?
+      - id: problem:faithful-delegation
+        text: >-
+          How far does a chain of delegation drift from the mandate that
+          started it and which designs keep it faithful when the parties it
+          serves conflict?
+        questions:
+          - question: question:knowing-your-own-agent
+            because: >-
+              Drift from a mandate can only be measured by a principal who can
+              establish what its agent is trying to do, which the question's
+              paper finds a deploying firm unable to do.
+      - id: problem:binding-constitution
+        text: >-
+          What must an AO’s constitution specify to remain binding through
+          agent turnover, model upgrades and reorganization?
+        questions:
+          - question: question:ex-ante-constraint-interaction
+            because: >-
+              A constitution is a set of ex ante constraints. The question
+              asks how such constraints interact once in place, which is part
+              of what keeps the set binding, though narrower than this
+              problem.
+
+  - id: stream:markets-scaling-and-systemic-risk
+    name: Markets, scaling, and systemic risk
+    about: From firm to economy
+    theme: How AOs work
+    curated: Markets, scaling, and systemic risk
+    problems:
+      - id: problem:where-boundaries-fall
+        text: >-
+          Where do the boundaries of AOs fall when agents cut both the cost of
+          coordinating inside a firm and the cost of transacting between
+          firms?
+        questions:
+          - question: question:the-firm-at-zero-coordination-cost
+            because: >-
+              The same question: the question's paper argues the frictions
+              that set the boundary of the firm are human ones, and asks what
+              structure means once they fall.
+      - id: problem:beyond-agency-theory
+        text: >-
+          What replaces agency theory when members have learned objectives,
+          hold no assets and have nothing to lose?
+      - id: problem:paying-for-oversight
+        text: >-
+          Can an AO pay for its own inference and oversight given that cutting
+          oversight to improve margins hands real authority to its agents?
+      - id: problem:limits-to-size
+        text: >-
+          What limits the size of an AO if agents supply direction without
+          diminishing returns and what does market power mean for
+          organizations that can reorganize overnight?
+        questions:
+          - question: question:the-firm-at-zero-coordination-cost
+            because: >-
+              The limit on the size of a firm is set by the coordination costs
+              the question's paper says agents remove.
+      - id: problem:many-aos-at-once
+        text: >-
+          What breaks when many AOs operate at once, from cartels formed
+          without instruction to failures correlated through shared models?
+        questions:
+          - question: question:evaluating-a-system-not-its-parts
+            because: >-
+              One of the question's papers says no framework addresses
+              correlated failure across a population or concentration risk
+              from shared infrastructure, which is this problem's second half.
+
+  - id: stream:evaluation-science-for-organizations
+    name: Evaluation science for organizations
+    about: Dynamic evaluation
+    theme: How we study them
+    curated: Evaluation science for organizations
+    problems:
+      - id: problem:evaluation-against-adaptation
+        text: >-
+          How should an AO be evaluated when customers, competitors,
+          regulators and attackers adapt to it, so that the test distribution
+          depends on the AO itself?
+        questions:
+          - question: question:valid-dynamic-evaluation
+            because: >-
+              The same question from the other side: whether an evaluation
+              stays valid while what it measures keeps changing.
+      - id: problem:what-a-benchmark-should-score
+        text: >-
+          What should an organizational benchmark score, given that
+          productivity, coordination and survival can each be gamed and
+          survival rewards organizations that push costs onto others?
+        questions:
+          - question: question:what-a-benchmark-cannot-reach
+            because: >-
+              What a benchmark should score is bounded by what it can
+              establish at all, which is the question.
+          - question: question:evaluating-a-system-not-its-parts
+            because: >-
+              An organizational benchmark scores a system rather than its
+              agents; the question's papers say existing benchmarks do not.
+      - id: problem:what-a-testbed-must-reproduce
+        text: >-
+          Which features of real stakes must a testbed reproduce, from budgets
+          that run out to counterparties who can leave and authority that can
+          be revoked?
+        questions:
+          - question: question:capability-measurement-transfer
+            because: >-
+              Which features a testbed must reproduce is decided by which
+              measurements survive a change of testbed, the question's
+              subject.
+      - id: problem:sandbox-and-real-stakes
+        text: >-
+          When does behavior in a sandbox predict behavior under real stakes,
+          given that agents can often tell they are being tested?
+        questions:
+          - question: question:capability-measurement-transfer
+            because: >-
+              Sandbox to deployment is the change of conditions the question
+              asks about, with the added confound that the agent may notice
+              the change.
+          - question: question:what-a-benchmark-cannot-reach
+            because: >-
+              A sandbox result that does not predict deployment is one of the
+              things a benchmark cannot establish.
+
+  - id: stream:field-infrastructure
+    name: Field infrastructure
+    about: Traces, telemetry, and access
+    theme: How we study them
+    curated: Field infrastructure
+    problems:
+      - id: problem:shared-record-of-activity
+        text: >-
+          What must a shared record of AO activity contain for organizations
+          to be compared across operators and audited by third parties?
+      - id: problem:opening-traces-safely
+        text: >-
+          How can traces be opened to research and audit without exposing the
+          private and strategic information they contain?
+      - id: problem:pooling-base-rates
+        text: >-
+          How can base rates of failure be pooled when every operator holds
+          the data and none gains from publishing its own?
+      - id: problem:faithful-traces
+        text: >-
+          When does a trace explain the decision it records and when is it a
+          post hoc rationalization?
+        questions:
+          - question: question:knowing-your-own-agent
+            because: >-
+              The question's paper finds that asking a model what it intends
+              returns a reassurance the authors read as sycophancy, which is
+              the self-report version of a trace that rationalizes.
+
+  - id: stream:safety-and-security
+    name: Safety & security of and by AOs
+    about: Safe agents, unsafe AOs?
+    theme: Where they meet society
+    curated: Safety and security of and by AOs
+    problems:
+      - id: problem:failure-rates-in-deployment
+        text: >-
+          How often does each multi-agent failure occur in deployed AOs and
+          how does its rate depend on configuration and on what is at stake?
+      - id: problem:configurations-open-to-attack
+        text: >-
+          Which choices of roles, topology and memory leave organizations of
+          individually safe agents open to attack?
+        questions:
+          - question: question:evaluating-a-system-not-its-parts
+            because: >-
+              One of the question's papers moved architectural design axes one
+              at a time and says nothing yet describes the combined design a
+              real system has, which is this problem's object.
+      - id: problem:organizational-safety-case
+        text: >-
+          What would a safety case for an organization contain given that
+          every agent in it can pass its own evaluation while the organization
+          fails?
+        questions:
+          - question: question:evaluating-a-system-not-its-parts
+            because: >-
+              A safety case for an organization needs evidence at the level of
+              the system, which the question's papers say current evaluation
+              does not produce.
+          - question: question:organization-level-mitigation
+            because: >-
+              The question's paper is the case this problem describes:
+              individually aligned agents, misaligned organization, and
+              untested mitigations at the organizational level.
+      - id: problem:pausing-and-winding-down
+        text: >-
+          How can an AO be paused or wound down without cascading harm to the
+          customers, suppliers and workers who depend on it?
+
+  - id: stream:law-governance-and-institutions
+    name: Law, governance, and institutions
+    about: Who answers
+    theme: Where they meet society
+    curated: Law, governance, and institutions
+    problems:
+      - id: problem:entity-without-human-controller
+        text: >-
+          Which entity forms and legal doctrines let an organization operate
+          without a human controller and which governance assumptions break
+          when one does?
+      - id: problem:liability-and-real-authority
+        text: >-
+          Should liability follow measured real authority, or should owners
+          answer for their agents regardless of control, and what does each
+          rule do to the incentive to take care?
+        questions:
+          - question: question:attribution-in-a-diffuse-network
+            because: >-
+              Liability that follows real authority needs the action
+              attributed first. The question's paper says that may fail, and
+              that a failure may have no agent cause at all.
+          - question: question:accountability-under-unstable-identity
+            because: >-
+              Either rule needs a party that persists to answer. The question
+              reports that assigning accountability under fragmented identity
+              has resisted long legal effort.
+      - id: problem:judgment-proof-shells
+        text: >-
+          How can AOs be kept from operating as judgment-proof shells without
+          insurance, capital or bonding requirements that shut out new
+          entrants?
+      - id: problem:registry-that-persists
+        text: >-
+          What should a registry record so that reputation and sanctions
+          attach to something that persists while an AO’s parts change?
+        questions:
+          - question: question:accountability-under-unstable-identity
+            because: >-
+              The same problem: the question's papers find identity and
+              reputation open, and one will not propose its provenance
+              mechanism until identities are traceable.
+      - id: problem:law-markets-norms-or-code
+        text: >-
+          Which conduct of AOs should law govern directly, and which is better
+          governed by markets, norms or the code of their charters?
+      - id: problem:power-to-pause
+        text: >-
+          Who may pause, repair or dissolve an AO and how can that power
+          resist both evasion by the AO and capture by whoever holds it?
+        questions:
+          - question: question:authority-against-ability
+            because: >-
+              A power to pause that the agents can route around is authority
+              without ability; the question's paper models exactly that
+              mismatch, in both directions, as something to check for.
+
+  - id: stream:work-rights-legitimacy-and-distribution
+    name: Work, rights, legitimacy & distribution
+    about: The human stake
+    theme: Where they meet society
+    curated: Human involvement and legitimacy
+    problems:
+      - id: problem:when-an-agent-manages
+        text: >-
+          What happens to job quality, bargaining power and the ability to
+          contest decisions when an agent becomes the manager?
+      - id: problem:complement-or-replace
+        text: >-
+          Do AOs complement or replace human labor and does the narrowing of
+          skill gaps seen when AI assists workers survive when agents direct
+          them?
+      - id: problem:rights-under-machine-authority
+        text: >-
+          What rights do people need when they work for, buy from or are
+          harmed by an AO and how can those rights be enforced without its
+          cooperation?
+      - id: problem:who-captures-the-gains
+        text: >-
+          Who captures the gains from AOs when residual claims follow
+          ownership and ownership follows compute?
+      - id: problem:participation-and-legitimacy
+        text: >-
+          How can the people an AO affects take part in shaping it in a way
+          that confers legitimacy?

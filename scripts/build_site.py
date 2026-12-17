@@ -35,6 +35,7 @@ sys.path.insert(0, str(REPO / "src"))
 import yaml  # noqa: E402
 
 from ao_commons_kg.claims import load_claims  # noqa: E402
+from ao_commons_kg.models import RelationType  # noqa: E402
 from ao_commons_kg.people import person_nodes  # noqa: E402
 from ao_commons_kg.questions import load_questions  # noqa: E402
 from ao_commons_kg.resources import load_resources  # noqa: E402
@@ -86,13 +87,20 @@ def payload() -> dict:
     for claim in claims:
         by_resource[claim.resource_id].append(claim)
 
-    # Which questions a record bears on, through the gap claims it carries.
+    # Which questions a record asks, through the gap claims it carries, and
+    # which it bears on the answer to. Two lists, because they are two
+    # different things to say about a paper.
     asks: dict[str, set[str]] = defaultdict(set)
+    bears: dict[str, set[str]] = defaultdict(set)
     claim_home = {c.id: c.resource_id for c in claims}
     for edge in edges:
         home = claim_home.get(edge.source_id)
-        if home:
+        if not home:
+            continue
+        if edge.relation is RelationType.ADDRESSES:
             asks[home].add(edge.target_id)
+        elif edge.relation is RelationType.BEARS_ON:
+            bears[home].add(edge.target_id)
 
     records = []
     for r in resources:
@@ -120,6 +128,7 @@ def payload() -> dict:
                 "reviewed": bool(c.verdict),
             } for c in mine],
             "asks": sorted(asks.get(r.id, ())),
+            "bears": sorted(bears.get(r.id, set()) - asks.get(r.id, set())),
         })
 
     # Which papers ask each question, counted apart from how many claims do:
@@ -127,10 +136,14 @@ def payload() -> dict:
     # twice is that paper's framing.
     asked: dict[str, dict] = {}
     for q in questions:
-        claims_on = [e.source_id for e in edges if e.target_id == q.id]
+        claims_on = [e.source_id for e in edges
+                     if e.target_id == q.id and e.relation is RelationType.ADDRESSES]
+        towards = [e.source_id for e in edges
+                   if e.target_id == q.id and e.relation is RelationType.BEARS_ON]
         papers = sorted({claim_home[c] for c in claims_on if c in claim_home})
         asked[q.id] = {"text": q.text, "note": q.note or "",
-                       "papers": papers, "occurrences": len(claims_on)}
+                       "papers": papers, "occurrences": len(claims_on),
+                       "evidence": towards}
 
     return {
         "built": __import__("datetime").date.today().isoformat(),
@@ -648,6 +661,7 @@ function openRecord(id) {
   const also = r.authors.flatMap(a => (D.people[a] || []).filter(x => x !== id)
     .map(x => ({ a, x }))).slice(0, 6);
   const asks = r.asks.map(qid => (D.asked[qid] || {}).text).filter(Boolean);
+  const bears = (r.bears || []).map(qid => (D.asked[qid] || {}).text).filter(Boolean);
 
   $('#sheetBody').innerHTML = `
     <h2>${esc(r.title)}</h2>
@@ -681,6 +695,11 @@ function openRecord(id) {
 
     ${asks.length ? sect('Open questions it raises',
       asks.map(t => `<p class="blurb">${esc(t)}</p>`).join('')) : ''}
+
+    ${bears.length ? sect('Open questions it bears on',
+      `<p class="blurb">Questions other papers ask, where a claim here is worth reading
+        towards an answer. Linked by a model; not yet checked by a person.</p>` +
+      bears.map(t => `<p class="blurb">${esc(t)}</p>`).join('')) : ''}
 
     ${also.length ? sect('Also by these authors', also.map(({ a, x }) => {
       const o = D.records.find(z => z.id === x);

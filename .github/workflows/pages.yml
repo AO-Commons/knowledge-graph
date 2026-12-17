@@ -55,6 +55,11 @@ jobs:
       # Who made the library, read from the records that say so. Rebuilt for
       # the same reason: a stale list of contributors leaves somebody out.
       - run: python3 scripts/build_contributions.py
+      # The research agenda joined to the corpus, published beside the page
+      # as agenda.json. aocommons.org/research reads it when it builds, so the
+      # counts on that page come from here rather than being typed in. Built,
+      # never committed: every reading moves the numbers.
+      - run: python3 scripts/build_agenda.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

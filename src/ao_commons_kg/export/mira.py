@@ -91,6 +91,12 @@ CLASS_OF: dict[ClaimType, str] = {
 #: Our relations that MIRA names, and what it calls them.
 RELATION_OF: dict[RelationType, str] = {
     RelationType.ADDRESSES: "addresses",
+    # MIRA's `addresses` runs from a Claim or Evidence to the Question it bears
+    # on, which is closer to BEARS_ON than to ours: we use ADDRESSES for the gap
+    # that asks a question and keep the claims bearing on its answer apart. MIRA
+    # has one word for both, so both project onto it, and the two are told
+    # apart there only by the class of the source node.
+    RelationType.BEARS_ON: "addresses",
     RelationType.SUPPORTS: "supports",
     RelationType.DISAGREES_WITH: "opposes",
 }

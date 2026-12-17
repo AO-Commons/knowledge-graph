@@ -132,7 +132,14 @@ class RelationType(str, Enum):
     # shared schema for research graphs had already named this edge, and
     # adopting their word for a layer we had not built cost nothing.
     ADDRESSES = "ADDRESSES"
-    """mira:addresses — this claim bears on that open question."""
+    """mira:addresses — this claim asks that open question: a `gap` that is
+    one instance of it."""
+    BEARS_ON = "BEARS_ON"
+    """This claim is something a researcher answering that question needs to
+    read: a result that would move the answer, an argument for one, or a
+    boundary on where one holds. Kept apart from ADDRESSES because asking a
+    question and bearing on its answer are different claims about a claim,
+    and the two must never look alike."""
     # Record to organization. Read off the record's own affiliation data
     # rather than inferred, which is why it is not in CLAIM_RELATIONS and
     # carries EXTRACTED.
@@ -156,7 +163,7 @@ confidence class and its reasoning, exactly like a drafted claim. An edge here
 that looked deterministic would be asserting a judgment nobody made."""
 
 
-QUESTION_RELATIONS = frozenset({RelationType.ADDRESSES})
+QUESTION_RELATIONS = frozenset({RelationType.ADDRESSES, RelationType.BEARS_ON})
 """Relations that run from a claim to a question. Inferred, always: a paper
 says a thing is unresolved, it does not say which question that is an instance
 of. Somebody — or some model — read several claims and decided they were

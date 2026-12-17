@@ -452,3 +452,46 @@ def coverage(corpus: Corpus) -> dict:
             "as findings, and prefer the quoted sentence over the paraphrase."
         ),
     }
+
+
+def agenda(corpus: "Corpus", stream: str = "") -> dict:
+    """The research agenda joined to the corpus; see `ao_commons_kg.agenda`.
+
+    Compact unless one stream is asked for: the overview carries problems and
+    question ids, not claims, so a caller can choose where to look before
+    anything heavy comes back.
+    """
+    from .agenda import load_and_build
+
+    data = load_and_build(claims=corpus.claims, resources=corpus.resources)
+    if not stream:
+        return {
+            "source": data["source"], "as_of": data["as_of"],
+            "links_asserted_by": data["links_asserted_by"],
+            "counts": data["counts"],
+            "streams": [{
+                "id": s["id"], "name": s["name"], "theme": s["theme"],
+                "coverage": s["coverage"],
+                "problems": [{"text": p["text"],
+                              "questions": [q["id"] for q in p["questions"]]}
+                             for p in s["problems"]],
+            } for s in data["streams"]],
+            "questions": {qid: q["text"] for qid, q in data["questions"].items()},
+        }
+
+    term = stream.strip().lower()
+    match = [s for s in data["streams"]
+             if s["id"] == term or term in s["name"].lower() or term in s["id"]]
+    if not match:
+        return {"error": f"no stream matches {stream!r}",
+                "streams": [s["id"] for s in data["streams"]]}
+    chosen = match[0]
+    linked = sorted({q["id"] for p in chosen["problems"] for q in p["questions"]})
+    return {
+        "stream": chosen,
+        "questions": {qid: data["questions"][qid] for qid in linked},
+        "records": {rid: rec for rid, rec in data["records"].items()
+                    if any(c["record"] == rid for qid in linked
+                           for c in data["questions"][qid]["asked_by"]
+                           + data["questions"][qid]["evidence"])},
+    }
