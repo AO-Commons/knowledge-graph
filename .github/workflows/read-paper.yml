@@ -121,6 +121,17 @@ jobs:
       # should stop here rather than at deploy. The built page must not travel
       # in the pull request — `Publish the site` rebuilds it on main, and two
       # readings in flight would otherwise conflict over one generated file.
+      # The mechanical half of a new claims file: the record says it was read
+      # in full, every concept tag the reader proposed resolves, and the
+      # generated vocabulary is rebuilt. Without it every reading arrived
+      # failing three tests for reasons nobody had to judge. Placing a gap
+      # claim under a question is the half it leaves for a person.
+      - name: Finish the reading
+        if: steps.draft.outcome == 'success'
+        run: |
+          python3 scripts/finish_reading.py --from /tmp/reading.json >> /tmp/finished.md
+          cat /tmp/finished.md
+
       - name: The corpus still builds
         if: steps.draft.outcome == 'success'
         run: |
@@ -138,6 +149,7 @@ jobs:
           import json
           print(json.load(open("/tmp/reading.json"))["summary"])
           PY
+          printf '\n%s\n' "$(cat /tmp/finished.md 2>/dev/null)" >> /tmp/pr-body.md
 
       # Opening the pull request needs "Allow GitHub Actions to create and
       # approve pull requests", which this organization disables. The branch
@@ -150,9 +162,13 @@ jobs:
         uses: peter-evans/create-pull-request@v6
         with:
           branch: reading/${{ steps.ask.outputs.slug }}
-          # Only the claims. Anything generated is rebuilt on main.
+          # The claims, and what finishing them touched: the record's coverage,
+          # the reader's proposed concepts, and the vocabulary built from both.
           add-paths: |
             data/claims/**
+            data/resources/**
+            data/concepts.json
+            taxonomy/concepts-extra.yml
           title: "Reading: ${{ steps.ask.outputs.slug }}"
           body-path: /tmp/pr-body.md
           commit-message: "Draft claims for ${{ steps.ask.outputs.slug }}"
