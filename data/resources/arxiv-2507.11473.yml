@@ -1,0 +1,121 @@
+id: resource:arxiv:2507.11473
+resource_type: preprint
+title: 'Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety'
+abstract: 'AI systems that "think" in human language offer a unique opportunity for AI safety:
+  we can monitor their chains of thought (CoT) for the intent to misbehave. Like all other
+  known AI oversight methods, CoT monitoring is imperfect and allows some misbehavior to go
+  unnoticed. Nevertheless, it shows promise and we recommend further research into CoT monitorability
+  and investment in CoT monitoring alongside existing safety methods. Because CoT monitorability
+  may be fragile, we recommend that frontier model developers consider the impact of development
+  decisions on CoT monitorability.'
+authors:
+- Tomek Korbak
+- Mikita Balesni
+- Elizabeth Barnes
+- Yoshua Bengio
+- Joe Benton
+- Joseph Bloom
+- Mark Chen
+- Alan Cooney
+- Allan Dafoe
+- Anca Dragan
+- Scott Emmons
+- Owain Evans
+- David Farhi
+- Ryan Greenblatt
+- Dan Hendrycks
+- Marius Hobbhahn
+- Evan Hubinger
+- Geoffrey Irving
+- Erik Jenner
+- Daniel Kokotajlo
+- Victoria Krakovna
+- Shane Legg
+- David Lindner
+- David Luan
+- Aleksander Mądry
+- Julian Michael
+- Neel Nanda
+- Dave Orr
+- Jakub Pachocki
+- Ethan Perez
+- Mary Phuong
+- Fabien Roger
+- Joshua Saxe
+- Buck Shlegeris
+- Martín Soto
+- Eric Steinberger
+- Jasmine Wang
+- Wojciech Zaremba
+- Bowen Baker
+- Rohin Shah
+- Vlad Mikulik
+organizations:
+- Amazon
+- Anthropic
+- Google DeepMind
+- OpenAI
+- University of California, Berkeley
+- Université de Montréal
+affiliations:
+  Yoshua Bengio:
+  - Université de Montréal
+  Joe Benton:
+  - Anthropic
+  Mark I-Cheng Chen:
+  - OpenAI
+  Allan Dafoe:
+  - Google DeepMind
+  Anca D. Dragan:
+  - Google DeepMind
+  Scott Emmons:
+  - Google DeepMind
+  Owain Evans:
+  - University of California, Berkeley
+  David Farhi:
+  - OpenAI
+  Evan Hubinger:
+  - Anthropic
+  Erik Jenner:
+  - Google DeepMind
+  Victoria Krakovna:
+  - Google DeepMind
+  Shane Legg:
+  - Google DeepMind
+  David Lindner:
+  - Google DeepMind
+  David Luan:
+  - Amazon
+  Aleksander Mądry:
+  - OpenAI
+  Neel Nanda:
+  - Google DeepMind
+  Dave Orr:
+  - Google DeepMind
+  Jakub Pachocki:
+  - OpenAI
+  Ethan Perez:
+  - Anthropic
+  Mary Phuong:
+  - Google DeepMind
+  Fabien Roger:
+  - Anthropic
+  Wojciech Zaremba:
+  - OpenAI
+  Bowen Baker:
+  - OpenAI
+  Rohin Shah:
+  - Google DeepMind
+published_at: '2025-07-15'
+url: https://arxiv.org/abs/2507.11473
+doi: 10.48550/arXiv.2507.11473
+arxiv_id: '2507.11473'
+openalex_id: W4414946584
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #152 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-17'
