@@ -114,7 +114,7 @@ class TestWhatIsWritten:
         reconstructed quote reads exactly like a real one."""
         monkeypatch.setattr(read_paper, "sections_for", lambda r: SECTIONS)
         invented = dict(GOOD, quote="Agents are reliable and always will be.")
-        with pytest.raises(read_paper.Refused, match="refused by a gate"):
+        with pytest.raises(read_paper.Refused, match="failed a check"):
             read_paper.read(BODY, resources=[a_paper()], curated={PAPER},
                             claims_dir=tmp_path,
                             make_reader=lambda: (lambda s, p: a_reply(invented)))
@@ -185,7 +185,7 @@ class TestTheExitCodes:
 
         code, payload = self._run(tmp_path, BODY, monkeypatch, read=broken)
         assert code == 3
-        assert "problem with the reader" in payload["summary"]
+        assert "problem is with the reader" in payload["summary"]
 
     def test_a_reading_is_zero(self, tmp_path, monkeypatch):
         def fine(body, **kw):

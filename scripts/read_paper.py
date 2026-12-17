@@ -84,9 +84,8 @@ def record_in(body: str) -> str:
     if found := RECORD.search(body or ""):
         return found.group(1)
     raise Refused(
-        "No record id in the issue. A reading is requested from a record's page "
-        "on the site, which fills this in — the id looks like "
-        "`resource:arxiv:2604.10290`.")
+        "No record id in the issue. Request a reading from the record's page on "
+        "the site, which fills it in. An id looks like `resource:arxiv:2604.10290`.")
 
 
 def sections_for(resource):
@@ -100,9 +99,8 @@ def sections_for(resource):
 
     if not resource.arxiv_id:
         raise Refused(
-            f"**{resource.title}** has no arXiv id, and arXiv is the only source "
-            "this reads full text from today. A paper behind a publisher's page "
-            "has to be read by hand.")
+            f"**{resource.title}** has no arXiv id. Readings use arXiv full text "
+            "only, so this paper has to be read by hand.")
     try:
         return fulltext.sections_for(resource.arxiv_id)
     except Exception as error:   # noqa: BLE001 — any failure is no full text
@@ -129,10 +127,8 @@ def read(body: str, *, resources=None, curated=None, claims_dir=CLAIMS,
     curated = curated_ids() if curated is None else curated
     if resource_id not in curated:
         raise Refused(
-            f"**{resource.title}** is in the graph but not in the curated set, "
-            "and reading is limited to that set. Putting it on the list is the "
-            "step before this one — `data/curated.yml` says what the set is "
-            "and why.")
+            f"**{resource.title}** is not in the curated set, and only curated "
+            "papers are read. Add it to `data/curated.yml` first.")
 
     held_claims = claims_dir / f"{slug_for(resource_id)}.yml"
     if held_claims.exists():
@@ -142,10 +138,9 @@ def read(body: str, *, resources=None, curated=None, claims_dir=CLAIMS,
         doc = yaml.safe_load(held_claims.read_text(encoding="utf-8")) or {}
         existing = len(doc.get("claims") or [])
         raise Refused(
-            f"**{resource.title}** has already been read — {existing} claims. "
-            "Drafting it again would replace claims that carry verdicts and "
-            "machine checks, so it is left alone. To correct one, use "
-            "*Report an error* on the record.")
+            f"**{resource.title}** has already been read ({existing} claims). "
+            "Reading it again would replace claims that carry reviews, so it is "
+            "left as is. To correct a claim, use *Report an error* on the record.")
 
     sections = sections_for(resource)
     vocabulary = load_vocabulary() if vocabulary is None else vocabulary
@@ -154,8 +149,7 @@ def read(body: str, *, resources=None, curated=None, claims_dir=CLAIMS,
 
     if not checked.kept:
         raise Refused(
-            f"Every claim drafted from **{resource.title}** was refused by a "
-            "gate. That is a failed reading rather than an empty paper, so "
+            f"Every claim drafted from **{resource.title}** failed a check, so "
             "nothing was written.\n\n" + _rejections(checked))
 
     claims = []
@@ -198,27 +192,26 @@ def _rejections(checked) -> str:
     for rejection in checked.rejected:
         by_reason[rejection.gate] = by_reason.get(rejection.gate, 0) + 1
     if not by_reason:
-        return "_No gate recorded a reason, which is itself worth looking at._"
-    lines = [f"- **{gate}** — {n}" for gate, n in sorted(by_reason.items())]
-    return "Refused by gate:\n\n" + "\n".join(lines)
+        return "_No check recorded a reason. That needs looking into._"
+    lines = [f"- **{gate}**: {n}" for gate, n in sorted(by_reason.items())]
+    return "Failed checks:\n\n" + "\n".join(lines)
 
 
 def summarize(title: str, checked, path: pathlib.Path) -> str:
     """What the bot says on the issue: what it did, and what to check."""
     lines = [
-        f"**Read {title}.** {len(checked.kept)} claims drafted and kept, "
-        f"{len(checked.rejected)} refused by a gate.",
+        f"**Read {title}.** {len(checked.kept)} claims kept, "
+        f"{len(checked.rejected)} failed a check.",
         "",
-        "Every claim here was drafted by a model and carries the sentence it "
-        "came from, checked verbatim against the paper. None of it has been "
-        "checked by a person — that is the next step, and the pull request is "
-        "where to do it.",
+        "Each claim was drafted by a model and carries the sentence it came "
+        "from, checked word for word against the paper. No person has checked "
+        "them yet. Review them in this pull request.",
     ]
     if checked.rejected:
         lines += ["", _rejections(checked)]
     if warnings := {k: v for k, v in checked.warnings.items() if v}:
-        lines += ["", "Warnings, which are reported rather than refused:", ""]
-        lines += [f"- **{gate}** — {len(items)}" for gate, items in sorted(warnings.items())]
+        lines += ["", "Warnings (reported, not blocking):", ""]
+        lines += [f"- **{gate}**: {len(items)}" for gate, items in sorted(warnings.items())]
     if checked.new_concepts:
         lines += ["", "New concept tags proposed: "
                   + ", ".join(f"`{c}`" for c in checked.new_concepts)]
@@ -247,8 +240,8 @@ def main(argv: list[str] | None = None) -> int:
         return record({"summary": f"**This reading was not done.**\n\n{refusal}"}, 2)
     except reader.ReadingError as error:
         return record({"summary": (
-            "**This reading could not be done**, which is a problem with the "
-            f"reader rather than with the paper.\n\n{error}")}, 3)
+            "**This reading could not be done.** The problem is with the reader, "
+            f"not the paper.\n\n{error}")}, 3)
 
 
 if __name__ == "__main__":

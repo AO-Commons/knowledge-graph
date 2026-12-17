@@ -497,9 +497,9 @@ dialog::backdrop{background:#0b1b2a7a}
           and the code that builds it is
           <a href="https://github.com/AO-Commons/knowledge-graph/blob/main/LICENSE-CODE">MIT</a>:
           use either, and credit the corpus. If you cite it, cite a
-          <a href="https://github.com/AO-Commons/knowledge-graph/releases">release</a> rather than
-          this page — releases are checksummed and keep their mistakes, so a citation to one
-          means the same thing next year.</p>
+          <a href="https://github.com/AO-Commons/knowledge-graph/releases">release</a>, not
+          this page. Releases are checksummed and never change, so a citation always
+          points to the same data.</p>
       </div>
     </div>
     <div class="foot__base">
@@ -591,11 +591,11 @@ const ROLE = {
   benchmark: 'What claims are measured against.',
   method: 'A technique or instrument others use.',
   law: 'Legal and regulatory scholarship bearing on the field.',
-  survey: 'Brings a field together rather than adding a result.',
+  survey: 'Reviews a field. Adds no new result of its own.',
   context: 'Adjacent work the field borrows from.',
 };
 const RELATED = 'Not about autonomous organizations directly, but relevant to them (for example, economics or law).';
-const CURATED_IS = 'On the list behind the AO Commons research agenda, or published on aocommons.org, rather than found by the citation scan.';
+const CURATED_IS = 'Chosen by AO Commons for its research agenda or listed on aocommons.org. Other records were found by the citation scan.';
 const tip = (label, text, cls) => `<span class="tag${cls ? ' ' + cls : ''}"${
   text ? ` title="${esc(text)}"` : ''}>${esc(label)}</span>`;
 
@@ -617,7 +617,7 @@ function empty() {
     ? D.records.filter(r => !r.curated && matches(r)).length : 0;
   if (elsewhere) return `<p class="none">Nothing in the curated set.
     <b>${elsewhere}</b> record${elsewhere === 1 ? '' : 's'} elsewhere in the graph
-    match${elsewhere === 1 ? 'es' : ''} — <a href="#" id="more">show everything</a>.</p>`;
+    match${elsewhere === 1 ? 'es' : ''}. <a href="#" id="more">Show everything</a>.</p>`;
   return `<p class="none">No matches. The collection is incomplete, and it only covers work
     about organizations where AI agents hold real authority. If something you expected
     is missing, <a href="#" id="missing">suggest it</a>.</p>`;
@@ -697,8 +697,8 @@ function openRecord(id) {
       asks.map(t => `<p class="blurb">${esc(t)}</p>`).join('')) : ''}
 
     ${bears.length ? sect('Open questions it bears on',
-      `<p class="blurb">Questions other papers ask, where a claim here is worth reading
-        towards an answer. Linked by a model; not yet checked by a person.</p>` +
+      `<p class="blurb">Questions other papers ask, where a claim here helps answer them.
+        Linked by a model and not yet checked by a person.</p>` +
       bears.map(t => `<p class="blurb">${esc(t)}</p>`).join('')) : ''}
 
     ${also.length ? sect('Also by these authors', also.map(({ a, x }) => {
