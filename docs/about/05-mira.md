@@ -4,15 +4,9 @@ title: Published as MIRA
 order: 5
 ---
 
-Every release carries `graph.mira.jsonld`: the whole corpus written in
+Every release includes `graph.mira.jsonld`: the corpus written in
 [MIRA](https://github.com/MIRA-science/schema), an open schema for research
-graphs — questions, the claims that address them, and the evidence behind
-each.
-
-Two of its names were here first. `Question` and `addresses` are MIRA's,
-adopted while that layer was still a sketch. Taking somebody else's word for
-something not yet built costs nothing, and means an outside reader already
-knows what the edge asserts.
+questions, the claims that address them, and the evidence behind each.
 
 ```
    this corpus                      MIRA
@@ -22,6 +16,7 @@ knows what the edge asserts.
           evidence ───────────────▶ Evidence ──▶ sourceDocument
           protocol ───────────────▶ Protocol
    Question ──────────────────────▶ Question
+   ADDRESSES · BEARS_ON ──────────▶ addresses
    quote ─────────────────────────▶ Item in the paper's Container
 
    Topic · Concept · Organization · Person          no class
@@ -29,73 +24,47 @@ knows what the edge asserts.
    MAKES_CLAIM · AUTHORED · AFFILIATED_WITH         no relation
 ```
 
-**It is checked, not claimed.** MIRA generates SHACL shapes from its own
-source, and every build validates the projection against a copy of them
-pinned by commit. The result is in each release, and a reader can run the
-same check without asking us anything:
+Both question edges become `addresses`. The class of the source node tells
+them apart.
+
+## Checking it
+
+CI validates every build against MIRA's own SHACL shapes, pinned by commit in
+`schema/PINNED`. You can run the same check:
 
 ```sh
 python3 -m pip install '.[mira]'
-python3 scripts/validate_mira.py data/releases/v0.11.0
+python3 scripts/validate_mira.py data/releases/v0.13.0
 ```
+
+Newer pyshacl versions fail v0.13.0 and v0.12.0 on one datatype check:
+`created` holds a date where the schema wants a dateTime.
 
 ## Vocabulary
 
-Where MIRA has a word for something, it is the word used here — in the data,
-in the code and in this documentation. Until 2026-10-26 three of them were
-ours: a claim was a *claim*, an `evidence` claim was a *finding*, a
-`protocol` claim was a *method*. Three names for things a shared schema had
-already named meant every reader arriving from MIRA had to learn a second
-vocabulary to read a corpus published in their first.
+Where MIRA has a word, we use it in the data, the code and these docs.
 
-| Here | In MIRA | |
+| Here | In MIRA | Note |
 | --- | --- | --- |
-| Claim | `Claim`, `Evidence` or `Protocol` | the kind picks one: an `evidence` claim projects to Evidence, a `protocol` claim to Protocol, the rest to Claim |
-| Resource | `SourceDocument` | ours also holds tools and deployments, which are not documents |
-| `DISAGREES_WITH` | `opposes` | ours is CiTO's name for it; both are shared vocabularies and we took the other one |
-| Question, `ADDRESSES` | `Question`, `addresses` | already the same, because these came from MIRA |
+| Claim | `Claim`, `Evidence` or `Protocol` | set by the claim's kind |
+| Resource | `SourceDocument` | ours also covers tools and deployments |
+| `DISAGREES_WITH` | `opposes` | CiTO's name, like our other three claim relations |
+| Question, `ADDRESSES` | `Question`, `addresses` | taken from MIRA |
 
-Two differences are left and both are deliberate. A Resource is wider than a
-SourceDocument, because a benchmark suite is not a document. `DISAGREES_WITH`
-is CiTO's name, kept because the three relations beside it are CiTO's too and
-a set drawn from one vocabulary beats a set drawn from two.
+## What MIRA can't carry yet
 
-`protocol` reads oddly on a claim pulled from a Methods section — it is
-bench-science vocabulary, and the corpus is not bench science. That is the
-price of speaking one language instead of two, and it is worth paying.
+The MIRA file is a second output of the build. The JSONL files and
+`models.py` stay the source. Every release ships `mira-report.json`, which
+counts what did not fit:
 
-## What it carries, and what it cannot
-
-A projection, not a replacement. The JSONL files stay exactly as they are,
-and `models.py` is still where meaning is argued. MIRA is a second output of
-the same build, and deleting it would change nothing else.
-
-It also cannot yet say most of what this corpus knows. Every release ships
-`mira-report.json`, which counts and names what did not fit rather than
-dropping it quietly:
-
-- **The taxonomy and the concepts.** MIRA has no class for either.
-- **Organizations.** No class, and nothing tying one to a document, so an
-  ecosystem map cannot be expressed at all.
+- **The taxonomy and the concepts.** No class for either.
+- **Organizations.** No class, and no link to a document.
 - **Tools and deployments.** `SourceDocument` means a paper, a book or a
-  report. Calling a running deployment one would be false in the data.
-- **The edge from a paper to a claim.** MIRA routes a document to a claim
-  through a Study and its Evidence, which is right when you ran the work and
-  impossible when you read somebody else's. Only an `evidence` claim can state its
-  source outright, because Evidence is the one class with a slot for it.
+  report.
+- **The edge from a paper to a claim.** MIRA links them through a Study and
+  its Evidence, which fits work you ran yourself. Only an `evidence` claim can
+  name its source.
 - **Who checked a claim, and whose result it is.** No slot for either.
 
-That list is the point of publishing at all. It is the evidence for what a
-shared schema would need to carry a corpus built by reading other people's
-papers, and it is written to be read by the people who maintain MIRA. If the
-number stops falling, the integration is nominal and this page should say so
-rather than claim compatibility.
-
-## Why a shared vocabulary at all
-
-Borrowed names cost nothing while a layer is young: MIRA's for questions,
-CiTO's for the relations between claims. A reader arriving from another
-project already knows what the edge asserts.
-
-Where no shared name exists, this corpus keeps its own and says so, which is
-a proposal rather than a fork.
+The report is written for MIRA's maintainers. If the list stops shrinking,
+this page should stop claiming compatibility.

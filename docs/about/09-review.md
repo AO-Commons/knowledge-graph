@@ -4,32 +4,35 @@ title: Review
 order: 9
 ---
 
-One question per claim: **is this what the paper says?** The quote sits
-underneath, and is not editable: it is what the claim is checked against, and
-anybody who could edit both could make anything true.
+Review asks one question per claim: **is this what the paper says?** The
+quote sits under the claim and can't be edited, because it is what the claim
+is checked against.
 
-| Action | Means | What it does |
+| Action | Means | Records |
 | --- | --- | --- |
-| Add as is | the claim says what the quote says, no more | records accurate |
-| Adjust | nearly right — rewrite it in your words | you retype it and press Confirm wording; the tags follow |
-| Remove | the paper does not say this | records not-in-source, and the extractor is the thing at fault |
+| Add as is | the claim says what the quote says, no more | accurate |
+| Adjust | nearly right. Rewrite it in your words and press Confirm wording. The tags follow | your wording |
+| Remove | the paper does not say this | not-in-source, a drafting fault |
 
-Adjusting is faster than describing what is wrong and waiting for somebody to
-fix it. A draft is not a judgment: until you confirm
-the wording, the claim is not counted as done and is not submitted.
+An adjustment counts only once you confirm the wording. Until then it is not
+submitted.
 
-**After Submit.** Your filing opens a prefilled GitHub issue. A bot checks
-every claim id and every tag against the vocabulary, answers on the issue if
-something is wrong, and otherwise opens a pull request. Merging it records the
-verdict against your name and, for an adjustment, replaces the claim with
-your wording. The pull request list is the audit trail — every human judgment
-in the dataset, who made it, and what it changed.
+## After Submit
 
-Two things the screen will tell you. A paper read only from its abstract says
-so above its claims, because those claims cannot say more than the
-abstract does. And a claim that was rewritten after somebody judged it
-comes back to the queue rather than keeping the old verdict — a verdict
-belongs to the wording it was given.
+1. Your filing opens a prefilled GitHub issue.
+2. A bot checks every claim id and tag. If something is wrong, it replies on
+   the issue. Otherwise it opens a pull request.
+3. Merging records the verdict under your name. An adjustment replaces the
+   claim with your wording.
 
-Nothing is uploaded as you work. Your filing lives in your browser until you
+The pull request list is the audit trail: every human judgment, who made it,
+and what it changed.
+
+## What the screen tells you
+
+- A paper read from its abstract only says so above its claims.
+- A claim redrafted after someone judged it comes back to the queue. A
+  verdict applies only to the wording it was given.
+
+Nothing is uploaded as you work. Your filing stays in your browser until you
 send it.

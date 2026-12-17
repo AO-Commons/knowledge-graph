@@ -4,61 +4,70 @@ title: Nodes and edges
 order: 4
 ---
 
-Eight kinds of node and the edges between them, every one a file in git.
+The graph's nodes and the edges between them. Every one is a file in git, or
+derived from one.
 
 ```
-                  ┌── TAGGED_WITH ──▶ Concept ──┐
-                  │                             │
-   Resource ──── MAKES_CLAIM ──▶ Claim      │
-      │  ▲                          │           │
-      │  │                          ADDRESSES   │
-   AUTHORED                         ▼           │
-      │  │                       Question       │
-   Person ── AFFILIATED_WITH ──▶ Organization   │
-                                                ▼
-   Resource ──────────── ABOUT ──────────────▶ Topic
+   Person ── AFFILIATED_WITH ──▶ Organization
+     │
+   AUTHORED
+     ▼
+   Resource ── ABOUT ──▶ Topic
+     │
+   MAKES_CLAIM
+     ▼
+   Claim ── TAGGED_WITH ──▶ Concept
+     │
+   ADDRESSES, BEARS_ON
+     ▼
+   Question
 ```
+
+## Nodes
 
 | Node | Is | Where it lives |
 | --- | --- | --- |
-| Resource | a paper, a tool, or a deployment | `data/resources/` |
+| Resource | a paper, a tool or a deployment | `data/resources/` |
 | Claim | one assertion, with the quote it came from | `data/claims/` |
-| Question | an open question several claims are asking, {{questions}} of them | `data/questions.yml` |
-| Concept | a tag fine enough to propose a pair worth reading together | `taxonomy/concepts-extra.yml` |
+| Question | an open question that several claims ask, {{questions}} of them | `data/questions.yml` |
+| Concept | a fine-grained tag on claims. Shared tags suggest claims to read together | `taxonomy/concepts-extra.yml` |
 | Topic | a category in the taxonomy, {{topics}} of them | `taxonomy/` |
 | Person | an author, one spelling per person | derived from bylines |
 | Organization | a university, lab, company or agency, with a city | `data/organizations/` |
 
+## Edges
+
 | Edge | Runs between | Made by |
 | --- | --- | --- |
-| `MAKES_CLAIM` | a resource and its claims | extraction |
-| `TAGGED_WITH` | a claim and a concept | extraction, checked at review |
+| `MAKES_CLAIM` | a resource and its claims | drafting |
+| `TAGGED_WITH` | a claim and a concept | drafting, checked at review |
 | `ABOUT` | a resource and a topic | computed from its claims' concepts |
-| `ADDRESSES` | a claim and an open question | a person, with reasoning |
+| `PARENT_OF` | a topic and its subtopic | the taxonomy's codes |
+| `ADDRESSES` | a gap claim and the question it asks | inferred, with reasoning |
+| `BEARS_ON` | a claim and a question it helps answer | inferred, with reasoning |
 | `CITES` | two resources we both hold | OpenAlex and Semantic Scholar |
-| `SUPPORTS` | two claims | a person, with reasoning |
-| `DISAGREES_WITH` | two claims | a person, with reasoning |
-| `QUALIFIES` | two claims | a person, with reasoning |
-| `EXTENDS_CLAIM` | two claims | a person, with reasoning |
+| `SUPPORTS` | two claims | inferred, with reasoning |
+| `DISAGREES_WITH` | two claims | inferred, with reasoning |
+| `QUALIFIES` | two claims | inferred, with reasoning |
+| `EXTENDS_CLAIM` | two claims | inferred, with reasoning |
 | `SIMILAR_TO` | two resources | bibliographic coupling |
 | `AUTHORED` | a person and a record they wrote | the byline |
 | `AFFILIATED_WITH` | a person and an organization | the record's affiliation data |
 
-The four claim-to-claim names are CiTO's (Shotton, 2010) and
-`ADDRESSES` is [MIRA](https://github.com/MIRA-science/schema)'s, so they mean
-to an outside reader what they mean here. Each is marked inferred and carries
-a reason. No source states that two claims disagree, and one drafted by a
-model says so, so it can never be read as a person's judgment.
+Claim-to-claim relations are kept in `data/claim-relations.yml`. Their names
+come from CiTO (Shotton, 2010), and `ADDRESSES` from
+[MIRA](https://github.com/MIRA-science/schema), so outside readers know what
+they mean. `BEARS_ON` links a claim you would read to answer a question. The
+gap claims that ask it use `ADDRESSES`.
 
-`AUTHORED` and `AFFILIATED_WITH` are the opposite kind of edge: both are read
-off what a record already says, so neither is an inference and neither carries
-reasoning. An affiliation runs from the person rather than from the paper,
-because that is whose it is — and because the same researcher at two
-institutions on two papers is a fact a paper-level edge cannot hold.
+**Inferred edges are model drafts unless a person asserted them.** Each one
+gives its reasoning and names who made it. A drafted edge stays unconfirmed
+until a person checks it.
 
-People are derived rather than filed. There are over two thousand of them and
-nearly all are a name on one paper, so a file each would hold nothing a reader
-could not get from the byline. What is filed is the overlay in `data/people/`:
-which account belongs to whom, and what stands behind the claim. Organizations
-are the other way round — one file each, because `kind` and `roles` are
-judgments a registry cannot make.
+`AUTHORED` and `AFFILIATED_WITH` are read off the record, so they carry no
+reasoning. An affiliation belongs to the person, who can be at different
+institutions on different papers.
+
+People are derived from bylines. `data/people/` adds what a byline can't:
+which account belongs to whom, and the evidence for that. Organizations have
+one file each, because `kind` and `roles` are judgments.
