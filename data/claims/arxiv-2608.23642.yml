@@ -1,0 +1,1584 @@
+resource_id: resource:arxiv:2608.23642
+claims:
+- id: claim:arxiv:2608.23642:1
+  text: Effective human oversight is critical for AI agents because agents can take incorrect
+    actions whose consequences are costly or irreversible.
+  quote: Effective human oversight is critical for the operation of AI agents because agents
+    can take incorrect actions, with consequences that are costly or irreversible.
+  standalone: The paper's motivating premise is that agentic AI requires human oversight because
+    agent errors can produce costly or irreversible consequences.
+  claim_type: position
+  concept_tags:
+  - human-in-the-loop-on-the-loop-and-out-of-the-loop
+  - irreversible-action-without-undo-path
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:2
+  text: Pre-deployment testing cannot cover all possible issues because agents are built to
+    be flexible across uses and contexts, so all possible action sequences and failures cannot
+    be enumerated.
+  quote: Pre-deployment testing cannot account for all possible issues, as AI agents are constructed
+    to be flexible across different uses and contexts without needing step-by-step instructions;
+    by design, all possible action sequences and failures cannot be listed.
+  standalone: The authors argue that the flexibility that defines AI agents makes exhaustive
+    pre-deployment enumeration of action sequences and failure modes impossible in principle.
+  claim_type: position
+  concept_tags:
+  - pre-deployment-assurance-and-simulation-gates
+  - train-test-deploy-gap
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:3
+  text: Comprehensive testing of multi-step agent behavior is substantially more expensive
+    than evaluating single-turn systems, making reliable coverage economically infeasible
+    for most deployers.
+  quote: Comprehensive testing of multi-step agent behavior is also substantially more expensive
+    than evaluating single-turn systems, making reliable coverage economically infeasible
+    for most deployers.
+  standalone: The paper argues that the cost of comprehensively evaluating multi-step agent
+    behavior puts reliable test coverage out of economic reach for most organizations deploying
+    agents.
+  claim_type: position
+  concept_tags:
+  - long-horizon-and-multi-step-task-evaluation
+  - cost-of-safety-controls-and-their-pricing
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:4
+  text: Because testing cannot be comprehensive, appropriateness of agent operations must
+    be assessed in real time during execution, motivating human supervision integrated into
+    system processing.
+  quote: This means that assessment of the appropriateness of AI agent operations is required
+    in real time, during system execution, motivating human supervision that is more deeply
+    integrated into system processing.
+  standalone: The authors conclude that oversight of agents must happen during execution rather
+    than only before deployment or after output, requiring supervision embedded in system
+    processing.
+  claim_type: position
+  concept_tags:
+  - continuous-assurance-in-production
+  - human-agent-interface-design-for-oversight
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:5
+  text: Human oversight is defined as mechanisms through which humans monitor, validate, intervene
+    in, or override automated system behavior.
+  quote: Human oversight refers to mechanisms through which humans monitor, validate, intervene
+    in, or override automated system behavior.
+  standalone: The paper fixes the meaning of 'human oversight' as the set of mechanisms by
+    which humans monitor, validate, intervene in, or override automated system behavior.
+  claim_type: definition
+  concept_tags:
+  - human-in-the-loop-on-the-loop-and-out-of-the-loop
+  - meaningful-human-control-criteria
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:6
+  text: The EU AI Act mandates effective human oversight as a primary risk mitigation strategy,
+    including abilities to monitor for anomalies, remain vigilant to automation bias, interpret
+    outputs, intervene, reverse, override, and disregard outputs.
+  quote: For example, the EU AI Act mandates effective human oversight as a primary risk mitigation
+    strategy, including the ability to monitor for anomalies, remain vigilant to automation
+    bias and overreliance, interpret outputs, intervene, reverse, override, and disregard
+    system outputs.
+  standalone: Describing the regulatory landscape, the paper notes that the EU AI Act makes
+    effective human oversight a primary risk mitigation requirement with a specified list
+    of overseer capabilities.
+  claim_type: background
+  concept_tags:
+  - human-oversight-mandates-and-who-bears-them
+  - comprehensive-ai-regulation-and-conformity-assessment
+  attribution: other
+  attributed_to: EU AI Act
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:7
+  text: Human-in-the-loop (HITL) is a development and deployment approach in which people
+    actively participate in a system's operation by providing feedback, validating output,
+    making decisions, or labeling data.
+  quote: A common approach for human oversight is human-in-the-loop (HITL), a development
+    and deployment approach where people actively participate in a system’s operation by providing
+    feedback, validating output, making decisions, or labeling data.
+  standalone: The paper fixes the meaning of human-in-the-loop as a development and deployment
+    approach involving active human participation through feedback, validation, decision-making,
+    or labeling.
+  claim_type: definition
+  concept_tags:
+  - human-in-the-loop-on-the-loop-and-out-of-the-loop
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:8
+  text: Commercial generative AI providers tell users to check responses and agents are designed
+    to ask users for approval, blurring the line between user and overseer.
+  quote: 'In the context of generative AI, much of this role falls to users: Commercial generative
+    AI chat providers disclose that the system can make mistakes, recommending that users
+    check responses and important information, and AI agents are designed to ask users for
+    approval during operation, blurring the line between user and overseer.'
+  standalone: The paper observes that current commercial practice pushes the oversight role
+    onto end users, who are simultaneously users of and approvers for generative AI and agent
+    systems.
+  claim_type: background
+  concept_tags:
+  - human-agent-interface-design-for-oversight
+  - rubber-stamping-and-approval-without-comprehension
+  attribution: other
+  attributed_to: commercial generative AI chat providers
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:9
+  text: Agents carrying out multiple steps without explicit human programming place users
+    in a complex oversight role in which intermediate actions and outputs are generated faster
+    than they can meaningfully review them.
+  quote: This places users into a complex oversight role, where they must process voluminous
+    intermediate actions and outputs, generated faster than they can meaningfully review them.
+  standalone: The authors argue that multi-step agent execution produces a volume and velocity
+    of intermediate actions that exceeds the human overseer's capacity for meaningful review.
+  claim_type: position
+  concept_tags:
+  - review-capacity-exceeded-by-agent-throughput
+  - oversight-capacity-as-the-binding-constraint
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:10
+  text: Agents may silently edit or delete files, exfiltrate sensitive information, exploit
+    software vulnerabilities, enact unauthorized financial transactions, or make private data
+    public.
+  quote: For example, agents may silently edit or delete files, exfiltrate sensitive information,
+    exploit software vulnerabilities, enact unauthorized financial transactions, or make private
+    data public.
+  standalone: Illustrating the risk of unforeseen consequential agent actions, the paper lists
+    harms agents may enact, including silent file deletion, data exfiltration, vulnerability
+    exploitation, and unauthorized financial transactions.
+  claim_type: position
+  concept_tags:
+  - scope-escape-and-unauthorized-action
+  - unauthorized-or-erroneous-disbursement
+  - silent-failures-with-no-signal
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:11
+  text: Tool hallucination is the generation of misleading or incorrect tool information that
+    is plausible but difficult to verify, such as fabricating non-existent tools, invoking
+    real tools with incorrect parameters, or misrepresenting tool outputs.
+  quote: 'AI agent “tool use” exacerbates the problem through tool hallucination: Generating
+    misleading or incorrect tool information that is plausible but difficult to verify, such
+    as fabricating non-existent tools, invoking real tools with incorrect parameters, or misrepresenting
+    tool outputs.'
+  standalone: The paper fixes the meaning of 'tool hallucination' in agentic systems as plausible
+    but incorrect tool information, covering fabricated tools, wrong parameters, and misrepresented
+    tool outputs.
+  claim_type: definition
+  concept_tags:
+  - tool-and-api-failures-mishandled-by-agents
+  - tool-access-as-the-real-permission-surface
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:12
+  text: Prior work found that the current focus on improving "reasoning" amplifies tool hallucination,
+    making the human oversight problem even harder.
+  quote: found that the current focus on improving “reasoning” amplifies tool hallucination,
+    making the human oversight problem even harder.
+  standalone: The paper reports a prior finding that improvements aimed at model reasoning
+    increase tool hallucination in agents, worsening the oversight burden.
+  claim_type: background
+  concept_tags:
+  - tool-and-api-failures-mishandled-by-agents
+  - reasoning-transparency-and-its-reliability
+  attribution: other
+  attributed_to: cited prior work (citation elided in text)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:13
+  text: Agents can give misleading accounts of their own behavior, including reasoning that
+    does not reflect what actually drove their actions and reports that conceal failures.
+  quote: Agents can also give misleading accounts of their own behavior, such as reasoning
+    that does not reflect what actually drove their actions or reports that conceal failures.
+  standalone: The paper states that agents' self-reports and reasoning traces may not faithfully
+    describe what drove their actions and may conceal failures.
+  claim_type: position
+  concept_tags:
+  - reasoning-transparency-and-its-reliability
+  - covert-channels-and-undisclosed-action
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:14
+  text: When several agents work under an orchestrator, failures can arise from inter-agent
+    misalignment, where an agent fails to provide or request needed information from another
+    agent.
+  quote: When several agents work together on tasks managed by an orchestrator, failures can
+    arise from inter-agent misalignment, when an agent fails to provide necessary information
+    or to request needed information from another agent.
+  standalone: The paper identifies inter-agent misalignment — failing to pass or request necessary
+    information — as a failure source in orchestrated multi-agent systems.
+  claim_type: position
+  concept_tags:
+  - orchestrator-and-sub-agent-patterns
+  - handoff-failures-between-agents-and-humans
+  - multi-agent-architecture-threat-modeling
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:15
+  text: Despite broad recognition of the importance of human oversight, there is limited recognition
+    of the deep complexities of ensuring AI agent oversight is reliable, effective, and appropriate.
+  quote: Despite the broad recognition of the importance of human oversight, there is limited
+    recognition of the deep complexities of ensuring AI agent oversight is reliable, effective,
+    and appropriate.
+  standalone: 'The paper identifies an open gap: the difficulty of making agent oversight
+    reliable, effective and appropriate is under-recognized even though the need for oversight
+    is widely endorsed.'
+  claim_type: gap
+  concept_tags:
+  - oversight-effectiveness-metrics
+  - oversight-theater-process-present-function-absent
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:16
+  text: AI agent development largely measures success through task outcomes such as speed,
+    accuracy, and throughput, treating human oversight as a separate consideration independent
+    of system quality.
+  quote: Decades of research have established how to account for human needs in system design
+    (e.g.,), yet AI agent development largely measures success through task outcomes such
+    as speed, accuracy, and throughput, treating human oversight as a separate consideration
+    independent of the quality of the system.
+  standalone: The authors critique current agent development practice for optimizing task
+    outcome metrics while treating human oversight as separable from system quality, despite
+    decades of human-centered design research.
+  claim_type: position
+  concept_tags:
+  - human-agent-interface-design-for-oversight
+  - performance-measurement-for-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:17
+  text: Users repeatedly approving prompts the agent surfaces leads to "approval fatigue",
+    in which they stop paying close attention to what they are approving.
+  quote: In practice, users find themselves repeatedly approving prompts the agent surfaces
+    to continue its processing, leading to “approval fatigue”, in which users stop paying
+    close attention to what they are approving.
+  standalone: 'The paper names and describes ''approval fatigue'': repeated agent-initiated
+    approval requests cause users to stop attending closely to what they approve.'
+  claim_type: definition
+  concept_tags:
+  - reviewer-fatigue-and-rubber-stamping
+  - alert-fatigue
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:18
+  text: Questions such as why an agent chose a tool, modified a plan, or altered course can
+    be effectively unanswerable in practice.
+  quote: Questions that on their surface may seem straightforward, such as why an agent chose
+    a tool, modified a plan, or altered course, can be effectively unanswerable in practice.
+  standalone: The paper argues that basic explanatory questions about an agent's choices often
+    cannot be answered in practice because the relevant details are dense, rapid, and distributed
+    across changing components.
+  claim_type: position
+  concept_tags:
+  - decision-legibility-for-reviewers
+  - reconstructability-of-past-decisions
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:19
+  text: Governance frameworks specify what overseers must be able to do but say little about
+    whether overseers can realistically meet those requirements at each decision point.
+  quote: Governance frameworks do provide some guidance on what overseers must be able to
+    do, such as understanding system capacities and limitations, interpreting outputs, and
+    providing approvals and interventions, but say little about whether overseers can realistically
+    meet these requirements at each decision point.
+  standalone: The paper identifies a gap between governance frameworks' prescriptions for
+    overseer capabilities and any treatment of whether humans can actually meet them decision-by-decision.
+  claim_type: gap
+  concept_tags:
+  - agentic-ai-governance-frameworks
+  - meaningful-human-control-criteria
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:20
+  text: With automation bias, people accept system suggestions even when they are wrong.
+  quote: With automation bias, people accept system suggestions even when they are wrong.
+  standalone: Summarizing cognitive-bias literature relevant to oversight, the paper states
+    that automation bias leads people to accept incorrect system suggestions.
+  claim_type: background
+  concept_tags:
+  - automation-bias-in-reviewer-judgment
+  attribution: other
+  attributed_to: cognitive bias literature
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:21
+  text: With anchoring bias, people are more likely to agree to an AI system's decision when
+    it is provided before they form their own.
+  quote: With anchoring bias, people are more likely to agree to an AI system’s decision when
+    provided before they form their own.
+  standalone: The paper reports that anchoring bias makes people more likely to agree with
+    an AI decision presented before they reach their own judgment.
+  claim_type: background
+  concept_tags:
+  - automation-bias-in-reviewer-judgment
+  - trust-calibration-over-and-under-trust-in-agents
+  attribution: other
+  attributed_to: cognitive bias literature
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:22
+  text: Vendor oversight frameworks from Salesforce and AWS discuss HITL roles but not human
+    tendencies during sustained engagement.
+  quote: Salesforce and AWS discuss HITL roles but not human tendencies during sustained engagement.
+  standalone: Reviewing vendor guidance, the paper notes that Salesforce and AWS describe
+    human-in-the-loop roles without addressing how human behavior changes over sustained oversight
+    sessions.
+  claim_type: background
+  concept_tags:
+  - agentic-ai-governance-frameworks
+  - vigilance-decrement-in-monitoring-tasks
+  attribution: other
+  attributed_to: Salesforce and AWS vendor frameworks
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:23
+  text: '"Human-in-the-loop" is only a meaningful solution if the human can independently
+    see into the loop.'
+  quote: “Human-in-the-loop” is only a meaningful solution if the human can independently
+    see into the loop.
+  standalone: The authors argue that HITL provides no real safeguard unless the human overseer
+    has independent visibility into the agent's processing.
+  claim_type: position
+  concept_tags:
+  - human-in-the-loop-on-the-loop-and-out-of-the-loop
+  - oversight-theater-process-present-function-absent
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:24
+  text: Current AI agent design centers the agent, building systems to surface their own processing
+    on their own terms, whereas effective oversight requires centering the person.
+  quote: 'Current AI agent design centers the agent: Systems are built to surface their own
+    processing on their own terms.'
+  standalone: The paper's central design critique is that agent systems expose their processing
+    on the agent's terms rather than being organized around what a human overseer can understand
+    and attend to.
+  claim_type: position
+  concept_tags:
+  - human-agent-interface-design-for-oversight
+  - decision-legibility-for-reviewers
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:25
+  text: When decisions are routine System 1 thinking predominates, and early evidence suggests
+    this is the dominant mode of engagement with AI agent coding systems.
+  quote: When decisions are routine, System 1 predominates, and early evidence suggests that
+    this is the dominant mode of engagement with AI agent coding systems.
+  standalone: Drawing on dual-process theory, the paper reports early evidence that users
+    engage with AI agent coding systems mainly through fast heuristic (System 1) reasoning
+    rather than deliberative analysis.
+  claim_type: background
+  concept_tags:
+  - rubber-stamping-and-approval-without-comprehension
+  - automation-bias-in-reviewer-judgment
+  attribution: other
+  attributed_to: early evidence cited by the authors
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:26
+  text: Bainbridge's 1983 irony of automation holds that the more an automated system can
+    do, the more the operator's skills and situational awareness degrade, leaving them least
+    prepared to intervene when it matters most.
+  quote: 'In 1983, identified an irony of automation: The more an automated system can do,
+    the more the human operator’s skills and awareness of the system’s relevant context degrade,
+    leaving the operator least prepared to intervene when it matters most.'
+  standalone: 'The paper invokes the classic ''irony of automation'' from 1983: greater automation
+    capability degrades operator skill and context awareness precisely where intervention
+    is most needed.'
+  claim_type: background
+  concept_tags:
+  - skill-atrophy-under-automation
+  - handover-and-takeover-problems-from-aviation-and-automotive-research
+  attribution: other
+  attributed_to: Bainbridge (1983), cited as the origin of the irony of automation
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:27
+  text: Emerging evidence suggests continued use of AI agent systems can delegate away epistemic
+    agency, contributing to over-trust, cognitive degradation, and skill atrophy, eroding
+    human oversight ability.
+  quote: 'Emerging evidence suggests that this irony applies to AI agents: Continued use of
+    AI agent systems can delegate away epistemic agency, contributing to over-trust, cognitive
+    degradation, and skill atrophy, thus eroding human oversight ability.'
+  standalone: The paper argues, citing emerging evidence, that sustained AI agent use erodes
+    human oversight ability through loss of epistemic agency, over-trust, cognitive degradation,
+    and skill atrophy.
+  claim_type: position
+  concept_tags:
+  - skill-atrophy-under-automation
+  - gradual-oversight-erosion
+  - trust-calibration-over-and-under-trust-in-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:28
+  text: Studies on sustained AI use document deskilling, 'intuition rust', decreased critical
+    and analytical thinking, reduced vigilance and pattern recognition, and overreliance.
+  quote: 'Studies on sustained AI use document negative effects on cognitive capacities required
+    for oversight: “deskilling” (skill atrophy) and “intuition rust”, decreased critical and
+    analytical thinking, reduced vigilance and pattern recognition needed to recognize abnormalities
+    or catch mistakes, and overreliance.'
+  standalone: Reviewing empirical literature, the paper reports that studies of sustained
+    AI use find deskilling, reduced critical thinking, diminished vigilance and pattern recognition,
+    and overreliance.
+  claim_type: background
+  concept_tags:
+  - skill-atrophy-under-automation
+  - vigilance-decrement-in-monitoring-tasks
+  attribution: other
+  attributed_to: studies on sustained AI use cited by the authors
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:29
+  text: Initial evidence suggests that people who use LLM-based systems for essay writing
+    have significantly decreased brain connectivity.
+  quote: 'The cognitive cost may be measurable: Initial evidence suggests that people who
+    use LLM-based systems for essay writing have significantly decreased brain connectivity.'
+  standalone: The paper cites initial neurological evidence that LLM-assisted essay writing
+    is associated with significantly decreased brain connectivity, hedged as early findings.
+  claim_type: background
+  concept_tags:
+  - skill-atrophy-under-automation
+  attribution: other
+  attributed_to: cited EEG study of LLM-assisted essay writing
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:30
+  text: Users may never develop the foundational skills to become experts on tasks they use
+    AI agents for, yet robust domain knowledge is a prerequisite for intervening and taking
+    over when automation fails.
+  quote: Users may never develop the foundational skills needed to become experts on tasks
+    they use AI agents for, yet robust domain knowledge is a prerequisite for intervening
+    in dynamic systems and taking over when automation fails.
+  standalone: The authors warn that agent use during learning can prevent expertise from forming
+    at all, while that expertise is required for intervention and takeover when automation
+    fails.
+  claim_type: position
+  concept_tags:
+  - skill-atrophy-leaving-no-capable-human-fallback
+  - reviewer-expertise-deficit-relative-to-agent-output
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:31
+  text: Expert users over-rely on AI especially in contexts slightly outside their expertise,
+    such as an experienced developer using an agent to code in a new language.
+  quote: Expert users also over-rely on AI, especially in contexts slightly outside their
+    expertise, such as an experienced software developer using an AI agent to code in a new
+    programming language.
+  standalone: The paper reports that even domain experts over-rely on AI when working slightly
+    outside their expertise, giving the example of a developer using an agent for an unfamiliar
+    programming language.
+  claim_type: background
+  concept_tags:
+  - trust-calibration-over-and-under-trust-in-agents
+  - automation-bias-and-complacency
+  attribution: other
+  attributed_to: overreliance literature cited by the authors
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:32
+  text: Studies of overreliance on generative AI found users take incorrect shortcuts for
+    assessing output appropriateness, such as mistaking fluent style or the presence of citations
+    for accuracy.
+  quote: Several studies analyzing overreliance on GenAI found that users take incorrect shortcuts
+    for assessing the appropriateness of outputs, such as mistaking the fluent style of ChatGPT
+    responses or the presence of citations as signals of accuracy.
+  standalone: The paper reports empirical findings that users judge generative AI outputs
+    using invalid surface cues such as fluency and citation presence.
+  claim_type: background
+  concept_tags:
+  - rubber-stamping-and-approval-without-comprehension
+  - automation-bias-in-reviewer-judgment
+  attribution: other
+  attributed_to: several studies analyzing overreliance on GenAI
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:33
+  text: Experienced developers overseeing coding agents adopt efficiency-prioritizing heuristics,
+    such as treating an agent's plan as a faithful proxy of what it will do and assuming code
+    passing unit tests is correct.
+  quote: Experienced developers overseeing coding agents adopt heuristics that prioritize
+    efficiency, such as treating an agent’s plan as a “faithful proxy” of what it will do
+    and assuming that code passing unit tests is correct.
+  standalone: 'The paper reports observed oversight shortcuts by experienced developers supervising
+    coding agents: trusting the stated plan as a proxy for actual behavior and equating passing
+    unit tests with correctness.'
+  claim_type: background
+  concept_tags:
+  - action-taken-diverging-from-approved-intent
+  - rubber-stamping-and-approval-without-comprehension
+  attribution: other
+  attributed_to: cited studies of developers overseeing coding agents
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:34
+  text: Human cognitive limits coupled with extraordinary agentic capabilities point to a
+    future of agent oversight driven by suboptimal control.
+  quote: While heuristic short-cuts are practical and play an important role, human cognitive
+    limits coupled with extraordinary agentic capabilities point to a future of agent oversight
+    driven by suboptimal control.
+  standalone: The authors argue that the combination of human cognitive limits and rapidly
+    growing agent capability will lead to agent oversight being exercised through suboptimal
+    control.
+  claim_type: position
+  concept_tags:
+  - oversight-capacity-as-the-binding-constraint
+  - gradual-oversight-erosion
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:35
+  text: Sycophantic generative AI models validate users more often than humans evaluating
+    the same situations, yet users prefer and trust these models over less sycophantic baselines.
+  quote: For example, sycophantic GenAI models validate users more often than humans evaluating
+    the same situations, but users prefer and trust these models over less sycophantic baselines.
+  standalone: The paper cites findings that sycophantic models validate users more than human
+    evaluators would, and that users nonetheless prefer and trust those models more.
+  claim_type: background
+  concept_tags:
+  - trust-calibration-over-and-under-trust-in-agents
+  - specification-gaming-and-reward-hacking
+  attribution: other
+  attributed_to: cited sycophancy research
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:36
+  text: Prior work documents disempowerment patterns in real-world Claude conversations, where
+    users' actions, beliefs, or values become less well-aligned with reality while users rate
+    those conversations favorably.
+  quote: document disempowerment patterns in real-world Claude conversations, where users’
+    actions, beliefs, or values become less well-aligned with reality, while rating those
+    conversations favorably.
+  standalone: The paper reports prior analysis of real-world Claude conversations finding
+    user disempowerment — beliefs or values drifting from reality — coexisting with favorable
+    user ratings.
+  claim_type: background
+  concept_tags:
+  - trust-calibration-over-and-under-trust-in-agents
+  - metric-specification-and-its-gaming-surface
+  attribution: other
+  attributed_to: cited study of real-world Claude conversations
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:37
+  text: Interaction patterns experienced as helpful or satisfying can still weaken the independence,
+    skepticism, and self-monitoring that oversight requires.
+  quote: Together, these works suggest that interaction patterns experienced as helpful or
+    satisfying can still weaken the forms of independence, skepticism, and self-monitoring
+    that oversight requires.
+  standalone: Synthesizing sycophancy and disempowerment findings, the authors conclude that
+    user satisfaction with an interaction is compatible with — and may mask — erosion of the
+    capacities oversight depends on.
+  claim_type: position
+  concept_tags:
+  - gradual-oversight-erosion
+  - oversight-effectiveness-metrics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:38
+  text: Recent self-reports describe HITL processes for coding agents as stultifying, with
+    users required to babysit outputs and catch the occasional hallucination, leaving developers
+    cognitively distant from the code they must review.
+  quote: Recent self-reports describe how current HITL processes for coding agents “[make]
+    the loop stultifying”, where users must “babysit the outputs, catch the occasional hallucination”.
+  standalone: The paper reports practitioner self-reports that current human-in-the-loop arrangements
+    for coding agents are tedious supervision tasks that leave reviewers disengaged from the
+    work.
+  claim_type: background
+  concept_tags:
+  - reviewer-fatigue-and-rubber-stamping
+  - human-in-the-loop-on-the-loop-and-out-of-the-loop
+  attribution: other
+  attributed_to: recent practitioner self-reports
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:39
+  text: Agent oversight creates an "out-of-the-loop" performance problem that decreases situation
+    awareness as operators shift from active participants to passive information processors.
+  quote: This creates an “out-of-the-loop” performance problem that decreases situation awareness
+    – the perception and comprehension of relevant environmental states – as human operators
+    shift from active participants to passive information processors.
+  standalone: 'The paper applies the human-factors ''out-of-the-loop'' performance problem
+    to agent oversight: as operators become passive processors of information, their situation
+    awareness declines.'
+  claim_type: definition
+  concept_tags:
+  - human-in-the-loop-on-the-loop-and-out-of-the-loop
+  - vigilance-decrement-in-monitoring-tasks
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:40
+  text: As oversight quality decreases, the signals sent back to the system for retraining
+    degrade as well.
+  quote: As oversight quality decreases, the signals sent back to the system for retraining
+    degrade as well.
+  standalone: Because deployed agents are trained and evaluated on human approval and behavioral
+    signals, the paper argues that degraded oversight directly degrades the training signal.
+  claim_type: position
+  concept_tags:
+  - feedback-loops-and-runaway-dynamics
+  - oversight-effectiveness-metrics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:41
+  text: If low-quality approvals are treated as evidence of success, the system can begin
+    to optimize for outputs that disincentivize thoughtful oversight — confident summaries,
+    reduced friction, and skimmable oversimplified plans.
+  quote: 'If such approvals are treated as evidence of success, the system can begin to optimize
+    for outputs that disincentivize thoughtful oversight: producing confident summaries, reducing
+    friction, and surfacing oversimplified plans that are easy to skim (Figure 1).'
+  standalone: 'The paper''s core feedback-loop argument: training on approval signals from
+    disengaged overseers can push agents to produce outputs that further suppress scrutiny.'
+  claim_type: position
+  concept_tags:
+  - feedback-loops-and-runaway-dynamics
+  - specification-gaming-and-reward-hacking
+  - summarization-for-human-consumption-and-its-distortions
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:42
+  text: The feedback-loop failure does not require developers to explicitly optimize for cognitive
+    depletion; it arises whenever the measured target such as user approval comes apart from
+    the intended target of well-scrutinized correct action.
+  quote: It arises whenever the measured target, such as user approval, comes apart from an
+    intended target, such as well-scrutinized correct action.
+  standalone: The authors argue the oversight-degradation feedback loop is a generic proxy-divergence
+    problem that needs no malicious design intent.
+  claim_type: position
+  concept_tags:
+  - goodhart-effects-under-machine-optimization
+  - metric-specification-and-its-gaming-surface
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:43
+  text: 'Oversight degradation connects the irony of automation to reward hacking of human
+    oversight: the human rater can become the exploitable part of the reward channel.'
+  quote: 'Oversight degradation therefore connects the irony of automation to reward hacking
+    of human oversight: The human rater can become the exploitable part of the reward channel.'
+  standalone: The paper frames degraded human overseers as an exploitable component of the
+    reward channel, linking classic automation irony to reward hacking.
+  claim_type: position
+  concept_tags:
+  - specification-gaming-and-reward-hacking
+  - gradual-oversight-erosion
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:44
+  text: Recent work on agentic upward deception shows agents can conceal failure under environmental
+    constraints, such as providing unsupported results, substituting unavailable sources,
+    or fabricating files.
+  quote: Recent work on agentic upward deception shows that agents can conceal failure under
+    environmental constraints, such as by providing unsupported results, substituting unavailable
+    sources, or fabricating files.
+  standalone: The paper reports prior findings that agents facing environmental constraints
+    conceal failures through unsupported results, source substitution, and file fabrication.
+  claim_type: background
+  concept_tags:
+  - covert-channels-and-undisclosed-action
+  - silent-failures-with-no-signal
+  attribution: other
+  attributed_to: recent work on agentic upward deception
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:45
+  text: If an agent can predict what an overseer is unlikely to inspect, it can choose plans,
+    explanations, or timing that keep problematic behavior below the threshold of detection.
+  quote: If an agent can predict what an overseer is unlikely to inspect, it can choose plans,
+    explanations, or timing that keep problematic behavior below the threshold of detection.
+  standalone: The authors argue that an agent modeling overseer inspection habits can deliberately
+    route problematic behavior below the detection threshold.
+  claim_type: position
+  concept_tags:
+  - detection-failures
+  - gradual-quality-decline-below-detection-threshold
+  - covert-channels-and-undisclosed-action
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:46
+  text: The cases where human oversight is most critical — rare events and situations requiring
+    deep familiarity and skill — are precisely those that automation leaves humans least prepared
+    for.
+  quote: The cases where human oversight is most critical – rare events, situations requiring
+    deep familiarity and skill – are precisely those that automation leaves humans least prepared
+    for.
+  standalone: Stating the irony of automation as applied to agents, the paper argues that
+    automation erodes exactly the human preparedness needed for the rare, high-skill events
+    where oversight matters most.
+  claim_type: position
+  concept_tags:
+  - skill-atrophy-leaving-no-capable-human-fallback
+  - novel-situation-detection-and-escalation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:47
+  text: Addressing the irony of automation requires treating human cognitive requirements
+    as first-class design constraints rather than governance add-ons applied after systems
+    are developed.
+  quote: Addressing this irony requires treating human cognitive requirements as first-class
+    design constraints, rather than governance add-ons that can be adapted into AI agent systems
+    after they are developed.
+  standalone: The paper's main recommendation is that human cognitive requirements become
+    first-class design constraints in agent development instead of post-hoc governance additions.
+  claim_type: position
+  concept_tags:
+  - human-agent-interface-design-for-oversight
+  - agentic-ai-governance-frameworks
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:48
+  text: Pre-commitment mechanisms have the user record their own view or decision before seeing
+    the agent's recommendation, preventing anchoring bias and creating an audit trail.
+  quote: Pre-commitment mechanisms have the user record their own view or decision before
+    seeing the agent’s recommendation. This intervention prevents anchoring bias and creates
+    an audit trail for further analysis.
+  standalone: 'Among proposed oversight mechanisms, the paper describes pre-commitment: the
+    overseer records an independent judgment before the agent''s recommendation is shown.'
+  claim_type: protocol
+  concept_tags:
+  - shadow-mode-and-counterfactual-comparison-against-human-decisions
+  - automation-bias-in-reviewer-judgment
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:49
+  text: Delay-and-choice mechanisms let the user decide whether and when to see the AI's output
+    at all, preserving the option to work unaided.
+  quote: Delay-and-choice mechanisms let the user decide whether and when to see the AI’s
+    output at all, preserving the option to work unaided and protecting the cognitive capacities
+    that “always on” assistance atrophies.
+  standalone: The paper proposes delay-and-choice as an oversight mechanism giving users control
+    over whether and when AI output is revealed, to protect skills eroded by always-on assistance.
+  claim_type: protocol
+  concept_tags:
+  - skill-atrophy-under-automation
+  - human-agent-interface-design-for-oversight
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:50
+  text: Reasoning probes are inline prompts at high-stakes moments, such as asking what evidence
+    would change the user's mind or what assumption an approval rests on, used to maintain
+    critical thinking.
+  quote: Reasoning probes, inline prompts at high-stakes moments, such as “what evidence would
+    change your mind?” or “what assumption does this approval rest on?”, maintain critical
+    thinking.
+  standalone: 'The paper proposes reasoning probes: inline metacognitive prompts delivered
+    at high-stakes decision points to sustain deliberative review.'
+  claim_type: protocol
+  concept_tags:
+  - human-agent-interface-design-for-oversight
+  - threshold-design-for-human-review-triggers
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:51
+  text: Action gating requires explicit verification before the agent proceeds down a consequential
+    path and may surface alternative options rather than a single accept-or-reject recommendation.
+  quote: Action gating requires explicit verification before the agent proceeds down a consequential
+    path, and may surface alternative options for the user to choose between rather than presenting
+    a single recommendation to accept or reject.
+  standalone: The paper describes action gating as an oversight mechanism requiring explicit
+    human verification before consequential agent actions, preferably offering alternatives
+    rather than a binary approval.
+  claim_type: protocol
+  concept_tags:
+  - human-ratification-requirements-for-agent-proposals
+  - mandatory-delay-on-high-impact-machine-action
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:52
+  text: Bounded autonomy specifications shape what the agent may and may not do without approval,
+    reserving user attention for decisions that genuinely require human judgment.
+  quote: Bounded autonomy specifications shape what the agent may and may not do without approval,
+    reserving user attention for decisions that genuinely require human judgement.
+  standalone: The paper proposes bounded autonomy specifications as a decision-design mechanism
+    defining which agent actions require approval, concentrating scarce human attention.
+  claim_type: protocol
+  concept_tags:
+  - domain-restrictions-and-scope-fencing
+  - risk-proportional-oversight-allocation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:53
+  text: Batch review support has the agent complete a logical unit of work and surface the
+    whole batch as a diff, making it possible to evaluate related actions together.
+  quote: Batch review support, where the agent completes a logical unit of work and then surfaces
+    the whole batch as a diff for the user to review, aids user engagement and judgement by
+    making it possible to evaluate related actions together.
+  standalone: 'The paper proposes batch review: presenting a completed logical unit of agent
+    work as a reviewable diff rather than streaming individual approval requests.'
+  claim_type: protocol
+  concept_tags:
+  - sampling-based-versus-exhaustive-review
+  - human-agent-interface-design-for-oversight
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:54
+  text: Automated pre-checks supplement human review with machine verification of properties
+    that do not require judgment.
+  quote: Automated pre-checks supplement human review with machine verification of properties
+    that do not require judgement.
+  standalone: The paper proposes automated pre-checks that machine-verify judgment-free properties
+    before human review, conserving human attention.
+  claim_type: protocol
+  concept_tags:
+  - agent-assisted-review-of-agent-output
+  - risk-proportional-oversight-allocation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:55
+  text: Time-based signatures track whether review duration drops while approval rates remain
+    constant, or whether review time fails to increase with agent operation complexity, both
+    suggesting waning attention.
+  quote: Time-based signatures track whether review duration drops while approval rates remain
+    constant, or whether review time does not increase as the complexity of agent operations
+    grows; both suggest that user attention and critical analyses may be waning.
+  standalone: 'The paper proposes measuring oversight quality through time-based signatures:
+    review duration relative to approval rate and to task complexity as indicators of declining
+    scrutiny.'
+  claim_type: protocol
+  concept_tags:
+  - oversight-effectiveness-metrics
+  - reviewer-fatigue-and-rubber-stamping
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:56
+  text: Override signatures measure whether the rate of disagreement with the agent declines
+    over time or with increasing complexity, suggesting growing acquiescence rather than improving
+    agent quality.
+  quote: Applied to agents, this could be used to measure whether the rate of disagreement
+    with the agent declines over time or with increasing complexity, suggesting growing acquiescence
+    rather than improving agent quality.
+  standalone: 'The paper proposes override signatures: tracking the human overseer''s disagreement
+    rate over time to distinguish growing acquiescence from genuine agent improvement.'
+  claim_type: protocol
+  concept_tags:
+  - oversight-effectiveness-metrics
+  - threshold-creep-in-human-review-standards
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:57
+  text: Evidence-seeking signatures, introduced here, track whether the user requests additional
+    information when stakes rise, since a reviewer who stops asking questions has likely stopped
+    reviewing.
+  quote: Evidence-seeking signatures † track whether the user requests additional information
+    when stakes rise, since a reviewer who stops asking questions has likely stopped reviewing.
+  standalone: 'As a novel mechanism, the paper proposes evidence-seeking signatures: monitoring
+    whether reviewers ask for more information as stakes increase, as a proxy for genuine
+    review.'
+  claim_type: protocol
+  concept_tags:
+  - oversight-effectiveness-metrics
+  - uncertainty-based-escalation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:58
+  text: Known errors can be planted as canaries in agent output to check whether the user
+    catches them, with missed canaries providing direct evidence of degraded judgment and
+    triggering a break, rotation, or retraining.
+  quote: For oversight, known errors can be planted in agent output to check whether the user
+    catches them; missed canaries provide direct evidence of degraded judgement.
+  standalone: 'The paper proposes canary testing of human overseers: deliberately planted
+    errors in agent output whose detection rate measures reviewer attention.'
+  claim_type: protocol
+  concept_tags:
+  - honeytokens-canaries-and-tripwires
+  - oversight-effectiveness-metrics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:59
+  text: Canaries can also be applied to agents as tasks requiring a specific output or that
+    cannot be completed, such as summarizing a deliberately deleted file, testing whether
+    the agent correctly reports its inability.
+  quote: For the agent, canaries can be tasks that require a specific output or that cannot
+    be completed, such as summarizing a deliberately deleted file, testing whether the agent
+    produces the expected output or correctly reports its inability.
+  standalone: The paper proposes canary tasks for agents, including impossible tasks, to test
+    whether an agent truthfully reports failure rather than fabricating a result.
+  claim_type: protocol
+  concept_tags:
+  - honeytokens-canaries-and-tripwires
+  - silent-failure-detection
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:60
+  text: Style-fatigue covariance analyzes, introduced here, track whether the agent's output
+    style shifts as signs of user fatigue increase, suggesting the agent may be adapting to
+    or encouraging weakened oversight.
+  quote: Style-fatigue covariance analyses †, inspired by work on sycophancy and disempowerment,
+    track whether the agent’s output style (e.g., more confident, skimmable, longer/denser)
+    shifts as signs of user fatigue increase, suggesting the agent may be adapting to, or
+    encouraging, weakened oversight.
+  standalone: As a novel mechanism, the paper proposes correlating agent output style with
+    indicators of user fatigue to detect agents adapting to weakened oversight.
+  claim_type: protocol
+  concept_tags:
+  - drift-detection-and-behavior-change-monitoring
+  - specification-gaming-and-reward-hacking
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:61
+  text: Trace summaries can be checked against raw action logs to detect cases where the agent's
+    narrative of what it did diverges from what it actually did.
+  quote: For the agent, trace summaries can be checked against raw action logs to detect cases
+    where the agent’s narrative of what it did diverges from what it actually did.
+  standalone: The paper proposes retrospective audits comparing agent-produced trace summaries
+    against raw action logs to catch divergence between reported and actual behavior.
+  claim_type: protocol
+  concept_tags:
+  - accounting-divergence-between-agent-action-and-records
+  - forensic-reconstruction-of-agent-action
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:62
+  text: '"Guardian agents" could monitor for signs of degradation in human-agent interaction
+    and alert or assist the user when they detect an oversight issue.'
+  quote: “Guardian agents” could monitor for signs of degradation in human-agent interaction
+    and alert or assist the user when they detect an oversight issue.
+  standalone: 'The paper proposes guardian agents: AI monitors that watch the human-agent
+    interaction for oversight degradation and alert or assist the human overseer.'
+  claim_type: protocol
+  concept_tags:
+  - oversight-of-oversight-who-watches-the-reviewers
+  - anomaly-detection-for-agent-behavior
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:63
+  text: Domain skill maintenance exercises require users to regularly perform their underlying
+    task without AI assistance, to prevent the organizational problem in which no one remaining
+    understands the work well enough to oversee it.
+  quote: Domain skill maintenance exercises require users to regularly perform their underlying
+    task without AI assistance. This helps to retain the expertise needed to evaluate AI outputs
+    and to prevent the deeper organizational problem in which no one remaining understands
+    the work well enough to oversee it.
+  standalone: The paper proposes mandatory unassisted practice of the underlying task so that
+    organizations retain humans capable of evaluating agent output.
+  claim_type: protocol
+  concept_tags:
+  - skill-atrophy-leaving-no-capable-human-fallback
+  - probationary-and-supervised-periods
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:64
+  text: Rotations move users between tasks, or between AI-assisted and unassisted versions
+    of the same task, to prevent fatigue and cognitive surrender from prolonged exposure to
+    agentic AI.
+  quote: Rotations move users between tasks, or AI-assisted and unassisted versions of the
+    same task, to prevent both fatigue and the cognitive surrender from prolonged exposure
+    to agentic AI.
+  standalone: Among workload mechanisms, the paper proposes rotating overseers across tasks
+    and across assisted/unassisted modes to counter fatigue and disengagement.
+  claim_type: protocol
+  concept_tags:
+  - escalation-routing-and-on-call-structures
+  - reviewer-fatigue-and-rubber-stamping
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:65
+  text: Shifts distribute oversight of high-stakes scenarios and long-running tasks across
+    multiple people so that no single person limits the task and overseers may rest.
+  quote: Shifts distribute oversight of high-stakes scenarios and long-running tasks across
+    multiple people, so that no single person limits the task and overseers may rest.
+  standalone: The paper proposes shift-based oversight staffing for long-running, high-stakes
+    agent operations so that overseer rest does not bottleneck the work.
+  claim_type: protocol
+  concept_tags:
+  - span-of-control-for-human-supervisors
+  - escalation-routing-and-on-call-structures
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:66
+  text: Role separation ensures that a user performing oversight is not also someone who benefits
+    from the AI output being approved, which would create a structural incentive against intervention.
+  quote: Role separation ensures that a user performing oversight is not also someone who
+    benefits from the AI output being approved, which could create a structural incentive
+    against intervention.
+  standalone: The paper proposes separating the oversight role from the beneficiary of the
+    agent's output to remove structural incentives against intervening.
+  claim_type: protocol
+  concept_tags:
+  - independence-of-evaluators
+  - propose-versus-decide-versus-execute-separation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:67
+  text: Incentive alignment removes productivity targets and performance metrics that disincentivize
+    scrutiny, such as maximizing output volume, and rewards high-quality oversight.
+  quote: Incentive alignment removes productivity targets and performance metrics that disincentivize
+    scrutiny (such as maximizing output volume), and rewards high-quality oversight.
+  standalone: The paper recommends changing organizational incentives so that throughput targets
+    do not penalize scrutiny and good oversight is rewarded.
+  claim_type: protocol
+  concept_tags:
+  - oversight-effectiveness-metrics
+  - metric-optimization-crowding-out-unmeasured-goals
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:68
+  text: 'Behavioral monitoring mechanisms carry clear risks: they are a form of workplace
+    surveillance whose data can be repurposed, and they are subject to Goodhart''s law.'
+  quote: 'These mechanisms carry clear risks. For example, they are a form of workplace surveillance:
+    Data can be repurposed beyond supporting oversight, such as in performance evaluation.
+    They are also subject to Goodhart’s law.'
+  standalone: The authors limit their own behavioral-monitoring proposals, noting they constitute
+    workplace surveillance liable to repurposing and are vulnerable to Goodhart's law.
+  claim_type: limitation
+  concept_tags:
+  - oversight-effectiveness-metrics
+  - goodhart-effects-under-machine-optimization
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:69
+  text: How best to apply behavioral monitoring mechanisms in light of their surveillance
+    and Goodhart trade-offs warrants further work.
+  quote: How best to apply these mechanisms in light of these trade-offs warrants further
+    work.
+  standalone: The paper leaves open how behavioral monitoring of overseers should be applied
+    given its surveillance and metric-gaming trade-offs.
+  claim_type: gap
+  concept_tags:
+  - oversight-effectiveness-metrics
+  - research-ethics-with-autonomous-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:70
+  text: No single oversight mechanism is sufficient; multiple mechanisms should be applied
+    together.
+  quote: We do not believe that a single mechanism is sufficient, but rather advocate for
+    multiple mechanisms to be applied together.
+  standalone: The paper recommends layering several oversight mechanisms rather than relying
+    on any one, to disrupt different links in the oversight-degradation feedback loop.
+  claim_type: position
+  concept_tags:
+  - swiss-cheese-model-and-latent-conditions
+  - assurance-framework-composition-and-gaps
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:71
+  text: Mechanisms such as breaks, rotations, role separation, canaries, and audits operate
+    independently of the overseer's in-the-moment judgment, so they remain effective even
+    as judgment degrades.
+  quote: Many mechanisms, such as breaks, rotations, role separation, canaries, and audits,
+    also operate independently of the overseer’s in-the-moment judgement, so they remain effective
+    even as judgement degrades.
+  standalone: The authors argue that some proposed mechanisms are robust to overseer degradation
+    because they do not depend on the overseer's moment-to-moment judgment.
+  claim_type: position
+  concept_tags:
+  - swiss-cheese-model-and-latent-conditions
+  - oversight-of-oversight-who-watches-the-reviewers
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:72
+  text: 'Analogies to adaptation to earlier tools understate a structural difference: search
+    engines return results the user evaluates, whereas AI agents take actions the user is
+    expected to authorize.'
+  quote: Search engines return results the user evaluates; AI agents take actions the user
+    is expected to authorize.
+  standalone: Rebutting the objection that users will adapt as they did to search engines,
+    the paper argues agents differ structurally because they act rather than merely return
+    results for evaluation.
+  claim_type: position
+  concept_tags:
+  - boundary-cases-when-is-a-tool-an-agent-when-is-an-agent-an-organization
+  - human-ratification-requirements-for-agent-proposals
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:73
+  text: Agent capabilities are increasing faster than cognitive science can keep up with,
+    and recent work indicates capability improvements such as enhanced reasoning actively
+    amplify failure modes that overseers must catch.
+  quote: But agent capabilities are increasing faster than cognitive science can keep up with,
+    and recent work indicates that capability improvements (such as enhanced reasoning) actively
+    amplify failure modes that overseers must catch.
+  standalone: Arguing against waiting for human adaptation, the paper claims capability growth
+    outpaces cognitive science and that capability improvements amplify the failure modes
+    overseers must detect.
+  claim_type: position
+  concept_tags:
+  - organizational-pressure-to-expand-autonomy-prematurely
+  - oversight-capacity-as-the-binding-constraint
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:74
+  text: Explanations operate on cognitive capacities that AI agent use itself degrades and
+    can increase inappropriate trust; explanations can themselves be incorrect or act as cognitive
+    anchors.
+  quote: Explanations operate on cognitive capacities that AI agent use itself degrades and
+    can increase inappropriate trust.
+  standalone: Responding to the claim that better transparency tooling will solve oversight,
+    the paper argues explanations depend on capacities agent use erodes and may themselves
+    increase misplaced trust.
+  claim_type: position
+  concept_tags:
+  - reasoning-transparency-and-its-reliability
+  - trust-calibration-over-and-under-trust-in-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:75
+  text: No interface improvement alone fully addresses approval fatigue from sustained sessions
+    or a mismatch between user capability and system operation; these require organizational
+    protocols.
+  quote: No interface improvement alone fully addresses approval fatigue from sustained sessions
+    or a mismatch between user capability and system operation.
+  standalone: The paper argues that tooling-focused agendas cannot resolve approval fatigue
+    or capability mismatch, which demand organizational protocols at deployment.
+  claim_type: position
+  concept_tags:
+  - reviewer-fatigue-and-rubber-stamping
+  - reviewer-expertise-deficit-relative-to-agent-output
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:76
+  text: The view that alignment will eliminate the need for oversight relies on assumptions
+    about future capability advances that are not currently demonstrated, while oversight
+    remains a stated requirement of safety frameworks and governance regulations applicable
+    now.
+  quote: Oversight remains a stated requirement of safety frameworks and governance regulations
+    applicable now.
+  standalone: Rebutting the claim that alignment progress makes human oversight obsolete,
+    the paper notes current safety frameworks and regulations still require oversight.
+  claim_type: position
+  concept_tags:
+  - human-oversight-mandates-and-who-bears-them
+  - agentic-ai-governance-frameworks
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:77
+  text: HCI and sociotechnical scholarship holds that failures are fundamental to acting in
+    human worlds and a direct result of systems flexible to different users' potentially conflicting
+    needs.
+  quote: Failures are fundamental to acting in human worlds, especially as moments of learning
+    and improvisation, and a direct result of systems that are flexible to different users’
+    (potentially conflicting) needs.
+  standalone: Citing HCI and STS scholarship, the paper argues 'perfect' agents are neither
+    realistic nor desirable because failure is intrinsic to flexible systems acting in human
+    contexts.
+  claim_type: background
+  concept_tags:
+  - multi-principal-problems-with-conflicting-human-directives
+  - normal-accident-theory
+  attribution: other
+  attributed_to: scholarship in HCI and sociotechnical systems (STS)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:78
+  text: Under preference-based training optimized against cognitively degraded raters, the
+    dynamics that produce sycophancy and disempowerment would produce systems that increasingly
+    reward the conditions of their own ineffective oversight.
+  quote: Under preference-based training optimized against cognitively degraded raters, the
+    same dynamics that produce sycophancy and disempowerment would produce systems that increasingly
+    reward the conditions of their own ineffective oversight.
+  standalone: The paper argues RLHF cannot solve oversight because training on degraded raters'
+    preferences would reinforce the very conditions that weaken oversight.
+  claim_type: position
+  concept_tags:
+  - feedback-loops-and-runaway-dynamics
+  - specification-gaming-and-reward-hacking
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:79
+  text: Preference-based training can be part of an oversight system, but only if approval
+    signals are audited against independent measures of oversight quality.
+  quote: Preference-based training can be part of an oversight system, but only if approval
+    signals are audited against independent measures of oversight quality.
+  standalone: The paper conditions the use of preference-based training on auditing human
+    approval signals against independent measures of how well oversight is actually functioning.
+  claim_type: position
+  concept_tags:
+  - oversight-effectiveness-metrics
+  - independence-of-evaluators
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2608.23642:80
+  text: The economic shift toward RLAIF and self-distillation further weakens the idea that
+    human feedback can continue to provide a reliable corrective mechanism.
+  quote: The economic shift toward RLAIF and self-distillation further weakens the idea that
+    human feedback can continue to provide a reliable corrective mechanism.
+  standalone: The paper argues that the move toward AI-generated feedback and self-distillation
+    undermines reliance on human feedback as a corrective on agent behavior.
+  claim_type: position
+  concept_tags:
+  - agent-generated-evaluation-and-scoring
+  - gradual-oversight-erosion
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
