@@ -133,6 +133,19 @@ of deliberation quality that happens to use software is out. A study of what
 changes when an AI drafts the group's position, or designs the rule people then
 ratify, is in.
 
+HOW THE REGISTER'S REPUTATION AND SYBIL-RESISTANCE LINE IS READ (settled 2026-12-18)
+That line was cut to a pointer, and the register itself says it becomes
+load-bearing where agents accrue governance weight. Read it as: work on
+personhood, identity, sybil resistance or coordinated-account detection is in
+scope when a machine agent either acts on the signal to exercise delegated
+authority (an agent that releases funds, admits members or enforces rules on
+endorsements, votes or reputation), or produces it as a synthetic participant
+(taxonomy 10.4 and 2.7). Social-bot or coordinated-behavior detection on
+platforms where no agent holds authority is out, however good the method;
+at most a foundational survey of it is borrowed background. Personhood
+credentials, which exist because AI agents can pass as people, are in. A study
+of bots amplifying articles on a social platform is out.
+
 THE CANDIDATE
 Title: {metadata.get('title') or '(unknown)'}
 Venue/date: {metadata.get('venue') or '?'} {metadata.get('date') or ''}

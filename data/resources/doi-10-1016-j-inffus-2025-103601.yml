@@ -3,8 +3,8 @@ resource_type: peer-reviewed-paper
 title: 'TRiSM for Agentic AI: A review of Trust, Risk, and Security Management in LLM-based
   agentic multi-agent systems'
 published_at: '2026-01-01'
-doi: 10.1016/j.inffus.2025.103601
-url: https://doi.org/10.1016/j.inffus.2025.103601
+doi: 10.1016/j.aiopen.2026.02.006
+url: https://doi.org/10.1016/j.aiopen.2026.02.006
 taxonomy_topics:
 - '9.4'
 - '10.5'
@@ -16,36 +16,18 @@ facets:
   temporal_relevance: current
   applicability: background
 review_status: unreviewed
-source_provenance: seed corpus v1, curated by hand and resolved against OpenAlex. Taxonomy
+source_provenance: 'seed corpus v1, curated by hand and resolved against OpenAlex. Taxonomy
   tags are a first pass from title, abstract, and venue — not classification-pipeline output,
-  and not reviewed.
+  and not reviewed. Corrected 2026-12-18 (issue #100): the seed manifest''s DOI, 10.1016/j.inffus.2025.103601,
+  resolves to a different paper, whose authors and affiliations had been written onto this
+  record. Crossref holds this exact title at 10.1016/j.aiopen.2026.02.006 (AI Open); DOI and
+  byline now come from there, and the other paper''s affiliations and Semantic Scholar id
+  were removed.'
 ingested_at: '2026-08-11'
 description: Most-cited candidate in the queue at 35. Trust, risk and security management
   framed for agentic systems rather than for models.
-semantic_scholar_id: 53df5edae004e6d86c69fcc9dd013e1f192a7338
 authors:
-- Qisai Liu
-- Zhanhong Jiang
-- Md Zahid Hasan
-- Joshua R. Waite
-- Chao Liu
-- Aditya Balu
-- Soumik Sarkar
-affiliations:
-  Qisai Liu:
-  - Iowa State University
-  Zhanhong Jiang:
-  - Iowa State University
-  Md Zahid Hasan:
-  - Iowa State University
-  Joshua R. Waite:
-  - Iowa State University
-  Chao Liu:
-  - Tsinghua University
-  Aditya Balu:
-  - Iowa State University
-  Soumik Sarkar:
-  - Iowa State University
-organizations:
-- Iowa State University
-- Tsinghua University
+- Shaina Raza
+- Ranjan Sapkota
+- Manoj Karkee
+- Christos Emmanouilidis

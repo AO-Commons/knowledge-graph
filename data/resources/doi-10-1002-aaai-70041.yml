@@ -14,8 +14,11 @@ facets:
   temporal_relevance: current
   applicability: background
 review_status: unreviewed
-source_provenance: seed corpus v1, curated by hand and resolved against OpenAlex. Taxonomy
+source_provenance: 'seed corpus v1, curated by hand and resolved against OpenAlex. Taxonomy
   tags are a first pass from title, abstract, and venue — not classification-pipeline output,
-  and not reviewed.
+  and not reviewed. Unresolved as of 2026-12-18 (issue #100): this DOI resolves to an "Issue
+  Information" page, not to this work. The closest registered work by title ends differently,
+  so which work was meant is left to someone who knows; until then the DOI here should not
+  be trusted.'
 ingested_at: '2026-08-11'
 description: Method work for section 16, which is thin. Pairs with Rennie's ethnography paper.

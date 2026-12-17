@@ -1,17 +1,21 @@
 id: resource:web:the-accountable-agents-framework-aaf-a-blueprint-for-ai-agent-ids
 resource_type: written-work
 title: 'The Accountable Agents Framework (AAF): A Blueprint for AI Agent IDs'
-abstract: AI agents are becoming ubiquitous online, but there is no reliable way to identify who is responsible
-  for their actions. This creates an accountability gap and increases hesitation around agent adoption
-  in the economy and society. To help address this challenge, we introduce the Accountable Agents Framework
-  (AAF), a protocol-agnostic framework that uses privacy-preserving IDs to link agents to their principals,
-  such as a legal person. Directories verify principals’ identities and issue IDs, allowing agents to
-  make verifiable claims about themselves as they transact. IDs are pseudonymous, revealing nothing about
-  agents on their own, but if an agent causes harm, directories can deanonymize its principal according
-  to an established process. Services can then more safely engage in transactions with agents that present
-  a verified ID, since harm caused by such agents can be more reliably traced back to their principal.
-  This paper specifies requirements an effective agent ID system should meet, and discusses how accountability
-  infrastructure can help integrate agents into society.
+description: Pseudonymous IDs that tie each agent to the person or organization it acts for,
+  issued by directories that verify that principal. Counterparties can check an agent before
+  they transact, and harm an agent causes can be traced to who is responsible.
+abstract: AI agents are becoming ubiquitous online, but there is no reliable way to identify
+  who is responsible for their actions. This creates an accountability gap and increases hesitation
+  around agent adoption in the economy and society. To help address this challenge, we introduce
+  the Accountable Agents Framework (AAF), a protocol-agnostic framework that uses privacy-preserving
+  IDs to link agents to their principals, such as a legal person. Directories verify principals’
+  identities and issue IDs, allowing agents to make verifiable claims about themselves as
+  they transact. IDs are pseudonymous, revealing nothing about agents on their own, but if
+  an agent causes harm, directories can deanonymize its principal according to an established
+  process. Services can then more safely engage in transactions with agents that present a
+  verified ID, since harm caused by such agents can be more reliably traced back to their
+  principal. This paper specifies requirements an effective agent ID system should meet, and
+  discusses how accountability infrastructure can help integrate agents into society.
 authors:
 - Adam Khoja
 - Leo Wu
@@ -217,14 +221,26 @@ affiliations:
   - Vector Institute
 published_at: '2026-11-24'
 url: https://www.accountableagents.ai/paper.pdf
+taxonomy_topics:
+- '6.3'
 facets:
   artifact_type: technical-report
+  evidence_strength: expert-synthesis
+  source_independence: independent-academic
+  maturity_of_subject: theoretical-proposal
+  temporal_relevance: current
+  applicability: adaptable-with-modification
 review_status: unreviewed
 text_coverage: abstract-only
-source_provenance: 'Admitted by hand on 2026-12-08 after the intake bot refused issue #108 by @ankeliu:
-  the link is a PDF and the web-source reader reads HTML only. No DOI and no arXiv id on that date (arXiv
-  title search returned nothing). Title, byline, affiliations and abstract read off the PDF itself; published_at
-  is the PDF''s creation date, as the document carries no other. The committed snapshot holds the abstract
-  only, keyed to the SHA-256 of the PDF: the paper states no license, so its full text is not copied here,
-  and claims drawn from it cannot say more than the abstract. No topic tags yet — it enters the review queue untagged.'
+source_provenance: 'Admitted by hand on 2026-12-08 after the intake bot refused issue #108
+  by @ankeliu: the link is a PDF and the web-source reader reads HTML only. No DOI and no
+  arXiv id on that date (arXiv title search returned nothing). Title, byline, affiliations
+  and abstract read off the PDF itself; published_at is the PDF''s creation date, as the document
+  carries no other. The committed snapshot holds the abstract only, keyed to the SHA-256 of
+  the PDF: the paper states no license, so its full text is not copied here, and claims drawn
+  from it cannot say more than the abstract. Merged 2026-12-18 with resource:tool:accountable-agents-framework,
+  a second record of the same work added the same day from the project''s landing page; this
+  one is kept because it is the paper. The tool record''s description, taxonomy tag (6.3,
+  a first pass and not reviewed) and facets were carried over, and its oversight profile is
+  in the paper''s own abstract above.'
 ingested_at: '2026-12-08'

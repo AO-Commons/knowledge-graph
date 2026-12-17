@@ -47,6 +47,25 @@ The test: would removing the machine leave the finding intact? A study of
 deliberation quality that happens to use software is out. A study of what
 changes when an AI drafts the group's position is in.
 
+**Sybil resistance and coordination detection are in scope where an agent
+acts on the signal** (2026-12-18, issue #92). The exclusion register cut
+reputation and sybil resistance to a pointer, and named that cut as arguable
+if agents accrue governance weight. Issue #92 made the argument: an agent
+authorized to release funds after ten endorsements can be steered by one
+adversary holding ten accounts, so the integrity of the participation signals
+an agent acts on is part of its operational authority. The taxonomy already
+files that case, under 10.4 (Sybil agents and synthetic participation) and
+2.7 (agent-held reputation and accrued weight).
+
+The test: is a machine agent either acting on the signal to exercise delegated
+authority, or producing it as a synthetic participant? Work on personhood,
+identity or coordinated-account detection that meets it is in. Social-bot and
+coordinated-behavior detection on platforms where no agent holds authority over
+anything is out, however good the method, except for one or two foundational
+works held as section 15 borrowed background. Personhood credentials, which
+exist because AI agents can pass as people, are in. A study of bots amplifying
+articles on a social platform is out.
+
 ## Enforce the scope test
 
 > An item belongs if it would change how you design, operate, oversee, or hold accountable an organization where agents act with real authority.

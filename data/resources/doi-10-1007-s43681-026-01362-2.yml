@@ -24,7 +24,7 @@ abstract: 'Abstract Artificial intelligence (AI) alignment is often framed as th
   whose capacity to reduce correlated failure, preserve privacy and human judgment, and sustain
   correction under residual uncertainty requires empirical evaluation.'
 authors:
-- Markus C. Kolodziej
+- Markus Wagner
 published_at: '2026-09-30'
 url: https://doi.org/10.1007/s43681-026-01362-2
 doi: 10.1007/s43681-026-01362-2
@@ -51,6 +51,8 @@ source_provenance: 'admitted automatically at generation 2 by citation expansion
   simultaneously controls framing, memory, procedure and execution — a concrete architectural
   constraint for organizations delegating operational competences to agents. Unreviewed, like
   everything that has not been through the review queue — and machine-admitted as well as
-  machine-resolved, so the scope judgment here is a model''s until a person confirms it.'
+  machine-resolved, so the scope judgment here is a model''s until a person confirms it. Corrected
+  2026-12-18 (issue #100): OpenAlex linked the byline to the wrong author entity; Crossref
+  gives the author as Markus Wagner.'
 ingested_at: '2026-10-06'
 expansion_generation: 2
