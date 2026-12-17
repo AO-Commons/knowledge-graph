@@ -1,78 +1,42 @@
 # Signing in
 
-Not switched on. The Worker is written, the site works without it, and turning
-it on needs two things only a maintainer can do.
+Sign-in is built but switched off. The site works without it. A maintainer has to turn it on.
 
-## Why it needs a server at all
+## Why it needs a server
 
-The site is static and served from GitHub Pages — `pages.yml` says, correctly,
-that it "needs no server". OAuth needs a client secret, and a secret cannot
-live in a page, so `auth/worker.js` sits beside the site and holds the one
-thing the browser must never see. It is a sibling of `relay/worker.js` and a
-separate Worker for the reason given there: a Worker should answer to exactly
-one set of credentials.
+The site is static, on GitHub Pages. OAuth needs a client secret, which cannot live in a page. `auth/worker.js` is a Cloudflare Worker that holds it. It is a separate Worker so it answers to only one set of credentials.
 
-**Most of what sign-in is for does not need it.** The contribution log is
-committed and public, so the People view already shows who built what and
-traces any claim back through everyone it rests on, for everybody, signed
-in or not. Sign-in adds *this is me* — your own acts marked as yours — and, in
-time, the ability to act as yourself.
+You don't need to sign in to see who built what. The People view reads the public contribution log. Signing in marks your own acts as yours and, later, will let you act as yourself.
 
 ## Turning it on
 
-1. Register a GitHub OAuth App. Callback URL is the Worker's `/callback`.
-2. `wrangler secret put GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`, and
-   `SESSION_SECRET` (any long random string).
-3. Set `SITE_ORIGIN` in `auth/wrangler.toml` to the Pages origin, and deploy.
+1. Register a GitHub OAuth App with the Worker's `/callback` as the callback URL. This step is manual.
+2. Run `wrangler secret put` for `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET` and `SESSION_SECRET` (any long random string).
+3. Check `SITE_ORIGIN` in `auth/wrangler.toml` is the Pages origin (currently `https://ao-commons.github.io`), then deploy.
 
-Step 1 cannot be automated and is the only manual part.
+## What a session holds
 
-## What a session is, and is not
+- **The numeric GitHub account id.** GitHub frees renamed handles for anyone to claim, so a session never keys on the handle. The handle is for display.
+- **No access token.** The flow asks for no scope, so a leaked token could not write.
 
-A session says which GitHub account is present. It carries the **numeric
-account id**, not the login: GitHub lets an account rename and then releases
-the old handle for anybody to claim, so a session keyed on the handle would
-hand a departed contributor's history to whoever registers it next. The handle
-rides along for display.
+A session grants no standing. Whether an account's judgment counts as an author's is set offline by the attestation ladder in `data/people/`, by a person who records how they checked. A session must never set `by_author`.
 
-The access token is **not kept**. The read path does not need it, and a token
-at rest is a liability with no current use. The flow asks for no scope at all,
-so even a leaked token could not write.
+## The write path (open decision)
 
-**Signing in confers nothing.** Whether an account's judgment counts as an
-author's is decided by the attestation ladder in `data/people/`, offline, by a
-person who wrote down how they checked. A session that could set `by_author`
-would make that ladder decorative. Sign-in must never become a second route to
-a rung nobody earned.
+Filing from the site means writing to the corpus. Two options:
 
-## The write path, and the question it turns on
+| Option | For | Against |
+|---|---|---|
+| (a) The signed-in person's own token | The pull request is theirs | Needs `public_repo` scope and a user token held for the session |
+| (b) A bot token that records who asked | No user token at rest | git history credits a bot with a person's decision |
 
-Filing a resource or a verdict from the site means writing to the corpus. Two
-ways, and they pull against each other:
+Whoever accepts the risk chooses. The code does not.
 
-**(a) The signed-in person's own token.** The pull request is genuinely theirs,
-which is the whole point of the contribution layer. Needs `public_repo` scope
-and a user token held for the length of a session — a real liability.
+Either way:
 
-**(b) A bot token, recording who asked.** No user token at rest. But git
-history then says a bot did something a person decided, and this corpus has a
-worked example of why that is bad: nine claim relations carried
-`asserted_by: ankeliu` when a model had drafted them, and correcting that was
-the point of the confidence class.
-
-(a) is right for attribution, (b) is right for security, and the choice belongs
-to whoever accepts the risk. It is not made in the code.
-
-Either way, two things hold. A filing lands as a pull request and never as a
-direct commit — `merge_filing.py` and the review path both assume it. And an
-act performed through the site is recorded in `data/contributions.json` like
-any other, against whoever performed it.
+- A filing lands as a pull request, never a direct commit. `merge_filing.py` and the review path assume this.
+- Site acts are recorded in `data/contributions.json` against whoever performed them.
 
 ## Trusted reviewers
 
-The open question worth settling alongside the write path is what a trusted
-reviewer is. The ladder already has the shape: `claimed`, `vouched`,
-`verified`, with `verified` deliberately empty because nothing can yet produce
-a proof a stranger could re-check. A sign-in that proves control of a GitHub
-account proves exactly that and no more — it is evidence for a vouch, not a
-substitute for one.
+Also open: what is a trusted reviewer? The ladder has `claimed`, `vouched` and `verified`. `verified` is empty because nothing yet produces a proof a stranger could re-check. Signing in proves control of a GitHub account. It can support a vouch but not replace one.
