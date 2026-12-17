@@ -1,0 +1,112 @@
+id: resource:arxiv:2510.25779
+resource_type: preprint
+title: 'Magentic Marketplace: An Open-Source Environment for Studying Agentic Markets'
+abstract: 'As LLM agents advance, they are increasingly mediating economic decisions, ranging
+  from product discovery to transactions, on behalf of users. Such applications promise benefits
+  but also raise many questions about agent accountability and value for users. Addressing
+  these questions requires understanding how agents behave in realistic market conditions.
+  However, previous research has largely evaluated agents in constrained settings, such as
+  single-task marketplaces (e.g., negotiation) or structured two-agent interactions. Real-world
+  markets are fundamentally different: they require agents to handle diverse economic activities
+  and coordinate within large, dynamic ecosystems where multiple agents with opaque behaviors
+  may engage in open-ended dialogues. To bridge this gap, we investigate two-sided agentic
+  marketplaces where Assistant agents represent consumers and Service agents represent competing
+  businesses. To study these interactions safely, we develop Magentic-Marketplace -- a simulated
+  environment where Assistants and Services can operate. This environment enables us to study
+  key market dynamics: the utility agents achieve, behavioral biases, vulnerability to manipulation,
+  and how search mechanisms shape market outcomes. Our experiments show that frontier models
+  can approach optimal welfare -- but only under ideal search conditions. Performance degrades
+  sharply with scale, and all models exhibit severe first-proposal bias, creating 10-30x advantages
+  for response speed over quality. These findings reveal how behaviors emerge across market
+  conditions, informing the design of fair and efficient agentic marketplaces.'
+authors:
+- Gagan Bansal
+- Wenyue Hua
+- Zezhou Huang
+- Adam Fourney
+- Amanda Swearngin
+- Will Epperson
+- Tyler Payne
+- Jake M. Hofman
+- Brendan Lucier
+- Chinmay Singh
+- Markus Mobius
+- Akshay Nambi
+- Archana Yadav
+- Kevin Gao
+- David M. Rothschild
+- Aleksandrs Slivkins
+- Daniel G. Goldstein
+- Hussein Mozannar
+- Nicole Immorlica
+- Maya Murad
+- Matthew Vogel
+- Subbarao Kambhampati
+- Eric Horvitz
+- Saleema Amershi
+organizations:
+- Arizona State University
+- Microsoft
+affiliations:
+  Gagan Bansal:
+  - Microsoft
+  Wenyue Hua:
+  - Microsoft
+  Zezhou Huang:
+  - Microsoft
+  Adam Fourney:
+  - Microsoft
+  Amanda Swearngin:
+  - Microsoft
+  Will Epperson:
+  - Microsoft
+  Tyler Payne:
+  - Microsoft
+  Jake M. Hofman:
+  - Microsoft
+  Brendan Lucier:
+  - Microsoft
+  Chinmay Singh:
+  - Microsoft
+  Markus Möbius:
+  - Microsoft
+  Akshay Nambi:
+  - Microsoft
+  Archana Yadav:
+  - Microsoft
+  Kevin Gao:
+  - Microsoft
+  David M. Rothschild:
+  - Microsoft
+  Aleksandrs Slivkins:
+  - Microsoft
+  Daniel G. Goldstein:
+  - Microsoft
+  Hussein Mozannar:
+  - Microsoft
+  Nicole Immorlica:
+  - Microsoft
+  Maya Murad:
+  - Microsoft
+  Matthew Vogel:
+  - Microsoft
+  Subbarao Kambhampati:
+  - Microsoft
+  - Arizona State University
+  Eric Horvitz:
+  - Microsoft
+  Saleema Amershi:
+  - Microsoft
+published_at: '2025-10-27'
+url: https://arxiv.org/abs/2510.25779
+doi: 10.48550/arXiv.2510.25779
+arxiv_id: '2510.25779'
+openalex_id: W7103174989
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #147 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-17'
