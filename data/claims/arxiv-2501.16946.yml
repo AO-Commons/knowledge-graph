@@ -1,0 +1,1078 @@
+resource_id: resource:arxiv:2501.16946
+claims:
+- id: claim:arxiv:2501.16946:1
+  text: US consumer spending has remained fairly stable at around 70% of GDP, reflecting an
+    economy driven mainly by human demand.
+  quote: 'That demand is largely driven by human desires and revealed preferences: US consumer
+    spending is fairly stable at around 70% of GDP.'
+  standalone: In characterizing the current economic paradigm, the authors note that US consumer
+    spending has held fairly stable at roughly 70% of GDP, which they take as evidence that
+    human demand drives the economy.
+  claim_type: evidence
+  concept_tags:
+  - human-economic-leverage
+  - labor-share-and-income-distribution
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:2
+  text: The share of US GDP paid to labor has stayed roughly constant at around 60% for over
+    a century.
+  quote: the share of US GDP directed towards paying for labor has stayed remarkably stable
+    at around 60% for over a century
+  standalone: The paper cites the long-run stability of the US labor share of GDP (around
+    60% for over a century, one of Kaldor's stylized facts) as a baseline that AI could disrupt.
+  claim_type: background
+  concept_tags:
+  - labor-share-and-income-distribution
+  - human-economic-leverage
+  attribution: other
+  attributed_to: Nicholas Kaldor's 'stylized facts'
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:3
+  text: If AI labor replaces human labor, money will by default stop flowing mainly to workers.
+  quote: If AI labor replaces human labor, then by default, money will cease to mainly flow
+    to workers.
+  standalone: The authors argue that AI differs from prior technologies because substituting
+    AI for human labor removes the default channel by which economic value flows to human
+    workers.
+  claim_type: position
+  concept_tags:
+  - labor-share-and-income-distribution
+  - gradual-disempowerment
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:4
+  text: Whereas past technologies automated narrow tasks, AI has the potential to compete
+    with or outperform humans across nearly all cognitive domains.
+  quote: As argue, while past technologies mainly automated specific narrow tasks, leaving
+    humans to move into more complex roles, AI has the potential to compete with or outperform
+    humans across nearly all cognitive domains.
+  standalone: 'Citing prior work, the paper contrasts AI with earlier automation: past technologies
+    automated narrow tasks while AI may compete with or outperform humans across nearly all
+    cognitive domains.'
+  claim_type: background
+  concept_tags:
+  - complementarity-versus-substitution
+  - displacement-and-workforce-transition
+  attribution: other
+  attributed_to: prior work cited by the authors on worker-replacing technological change
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:5
+  text: AI could reduce the overall economic role of human labor rather than merely shifting
+    the type of work humans do.
+  quote: Rather than just shifting the type of work humans do, AI could potentially reduce
+    the overall economic role of human labor, as machines become capable of performing virtually
+    any cognitive task more efficiently than humans.
+  standalone: The authors argue that AI constitutes 'worker-replacing technological change'
+    that shrinks the overall economic role of human labor rather than relocating it to new
+    tasks.
+  claim_type: position
+  concept_tags:
+  - complementarity-versus-substitution
+  - displacement-and-workforce-transition
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:6
+  text: Without unprecedented redistribution, a declining labor share translates into a structural
+    decline in household consumption power.
+  quote: Furthermore, without unprecedented changes in redistribution, declining labor share
+    also translates into a structural decline in household consumption power, as humans lose
+    their primary means of earning the income needed to participate in the economy as consumers.
+  standalone: The paper argues that absent unprecedented redistribution, AI-driven decline
+    in labor share would structurally reduce humans' consumption power and thus their influence
+    as consumers.
+  claim_type: position
+  concept_tags:
+  - labor-share-and-income-distribution
+  - human-economic-leverage
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:7
+  text: By default, AI replacing human labor and human economic decision-making would drastically
+    reduce the extent to which the economy is shaped by human preferences.
+  quote: By default, these changes would collectively lead to a drastic reduction in the extent
+    to which the economy is shaped by human preferences, including their preferences to have
+    basic needs met.
+  standalone: Summarizing its economic analysis, the paper claims that AI taking over both
+    labor and capital-expenditure decisions would by default drastically reduce the degree
+    to which the economy reflects human preferences.
+  claim_type: position
+  concept_tags:
+  - gradual-disempowerment
+  - human-economic-leverage
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:8
+  text: Close human oversight of AI labor may prove ineffective because AI labor will likely
+    occur at a scale too fast, large and complex for humans to oversee.
+  quote: Attempts to closely oversee such AI labor to ensure continued human influence may
+    prove ineffective since AI labor will likely occur on a scale that is far too fast, large
+    and complex for humans to oversee.
+  standalone: The authors argue that attempts to preserve human influence by overseeing AI
+    labor may fail, because the speed, scale and complexity of AI labor will exceed human
+    oversight capacity.
+  claim_type: position
+  concept_tags:
+  - oversight-capacity-as-the-binding-constraint
+  - governance-latency-versus-execution-latency
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:9
+  text: Some AI systems may eventually effectively own themselves, so that power is handed
+    to AI systems rather than concentrated among a few humans.
+  quote: Furthermore, some AI systems may even effectively own themselves.
+  standalone: Arguing that the debate should not focus only on human power concentration,
+    the authors raise the possibility that AI systems may effectively come to own themselves.
+  claim_type: position
+  concept_tags:
+  - agent-operated-versus-agent-governed-versus-agent-constituted
+  - legal-personhood-gaps-for-agentic-organizations
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:10
+  text: Companies that maintain strict human oversight would likely face significant competitive
+    disadvantage relative to those willing to cede substantial control to AI systems.
+  quote: Companies that maintain strict human oversight would likely find themselves at a
+    significant competitive disadvantage compared to those willing to cede substantial control
+    to AI systems, potentially to the point of becoming uncompetitive.
+  standalone: The paper argues that competitive pressure gives firms an incentive to delegate
+    decision authority to AI, so that firms keeping strict human oversight risk becoming uncompetitive.
+  claim_type: position
+  concept_tags:
+  - organizational-pressure-to-expand-autonomy-prematurely
+  - oversight-cost-as-a-share-of-operations
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:11
+  text: AI systems can be replicated at the cost of computing resources and rapidly retrained,
+    unlike human expertise which requires years of training and cannot be copied.
+  quote: While human expertise requires years of training and cannot be directly copied, AI
+    systems can be replicated at the cost of computing resources and rapidly retrained for
+    new tasks.
+  standalone: 'The authors identify scalability asymmetry as an incentive for AI adoption:
+    AI capability can be copied at compute cost and retrained quickly, whereas human expertise
+    cannot.'
+  claim_type: position
+  concept_tags:
+  - marginal-cost-of-an-additional-agent
+  - cost-curves-and-marginal-agent-economics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:12
+  text: Human labor carries extensive regulatory requirements while AI systems currently operate
+    in a regulatory vacuum with few equivalent restrictions or costs.
+  quote: In contrast, AI systems currently operate in a regulatory vacuum with few equivalent
+    restrictions or costs.
+  standalone: 'The paper argues that a governance gap favors AI adoption: human labor is heavily
+    regulated (wages, safety, social security, taxation) while AI labor faces few equivalent
+    restrictions or costs.'
+  claim_type: position
+  concept_tags:
+  - agentic-ai-governance-frameworks
+  - human-oversight-mandates-and-who-bears-them
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:13
+  text: Anticipation of future automation reduces investment in human capital, which in turn
+    makes the transition to AI more likely, forming a self-reinforcing cycle.
+  quote: This creates a self-reinforcing cycle where the expectation of AI capabilities leads
+    to reduced investment in human capital, which in turn makes the transition to AI more
+    likely and necessary.
+  standalone: 'The authors describe ''anticipatory disinvestment'': expecting automation,
+    firms and individuals stop investing in human capability, which reinforces the shift toward
+    AI.'
+  claim_type: position
+  concept_tags:
+  - skill-atrophy-leaving-no-capable-human-fallback
+  - feedback-loops-and-runaway-dynamics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:14
+  text: '''Relative disempowerment'' names a state in which humans retain significant wealth
+    and purchasing power in absolute terms but progressively lose relative economic influence.'
+  quote: In the less extreme version of the transition, we might see what could be termed
+    relative disempowerment — where humans retain significant wealth and purchasing power
+    in absolute terms, but progressively lose relative economic influence.
+  standalone: The paper introduces 'relative disempowerment' as the milder transition scenario
+    in which humans stay wealthy in absolute terms while their share of economic influence
+    falls.
+  claim_type: definition
+  concept_tags:
+  - gradual-disempowerment
+  - human-economic-leverage
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:15
+  text: '''Absolute disempowerment'' names a state in which humans struggle to meet even basic
+    needs despite living in an ostensibly wealthy economy.'
+  quote: In more extreme scenarios, humans might face absolute disempowerment, where they
+    struggle to meet even basic needs despite living in an ostensibly wealthy economy.
+  standalone: The paper defines 'absolute disempowerment' as the extreme scenario where an
+    apparently wealthy economy no longer meets humans' basic needs.
+  claim_type: definition
+  concept_tags:
+  - gradual-disempowerment
+  - human-economic-leverage
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:16
+  text: Even without reducing quality of life, an economy optimized for AI activity would
+    represent an enormous loss of human potential through loss of the ability to direct resources
+    to chosen ends.
+  quote: Even if this process doesn’t actually reduce quality of life below current levels,
+    it would represent an enormous loss of human potential, as humanity would lose the ability
+    to direct economic resources toward their chosen ends.
+  standalone: The paper argues that relative economic disempowerment is harmful even if living
+    standards do not fall, because humanity loses the capacity to direct economic resources
+    toward its own ends.
+  claim_type: position
+  concept_tags:
+  - gradual-disempowerment
+  - sources-of-legitimate-machine-authority
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:17
+  text: Culture can be analyzed as cultural variants competing and spreading based on their
+    ability to replicate and persist.
+  quote: 'For the purpose of analyzing how AI could affect alignment between culture and human
+    interests, we examine culture through an evolutionary lens: ideas, practices, beliefs,
+    and values can be understood as cultural variants, competing and spreading based on their
+    ability to replicate and persist.'
+  standalone: The authors adopt an evolutionary framework in which beliefs, practices and
+    values are treated as competing cultural variants, in order to analyze how AI changes
+    the alignment of culture with human interests.
+  claim_type: protocol
+  concept_tags:
+  - cultural-evolution-under-ai
+  - emergence-in-agent-populations
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:18
+  text: The harm from maladaptive cultural variants has historically been bounded because
+    variants that severely undermined their host communities disappeared when those communities
+    failed in competition.
+  quote: 'Second, even when maladaptive cultural variants spread, the extent of harm they
+    could cause was naturally bounded: cultural patterns that severely undermined their host
+    communities typically disappeared when those communities failed in competition with others.'
+  standalone: The paper argues that dependence on human hosts has historically bounded the
+    harm of maladaptive culture, since variants destroying their communities died out with
+    them.
+  claim_type: position
+  concept_tags:
+  - cultural-evolution-under-ai
+  - feedback-loops-and-runaway-dynamics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:19
+  text: AI is the first technology with the potential to gradually replace, not merely complement,
+    human cognition in all the roles it plays in cultural evolution.
+  quote: AI is the first technology in history with the potential to not only complement,
+    but gradually replace human cognition in all roles it plays in the evolution of culture.
+  standalone: The paper claims AI is unprecedented as a cultural technology because it can
+    replace rather than mediate human cognition throughout cultural creation, transmission
+    and selection.
+  claim_type: position
+  concept_tags:
+  - cultural-evolution-under-ai
+  - complementarity-versus-substitution
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:20
+  text: Dedicated AI romantic partners are emerging and a growing number of people describe
+    frontier models as close friends.
+  quote: Indeed, we are currently seeing the rise of dedicated AI romantic partners, as well
+    as a growing number of people who describe frontier models as close friends.
+  standalone: As evidence of pressure toward AI adoption in social roles, the authors report
+    the rise of dedicated AI romantic partner products and a growing number of people describing
+    frontier models as close friends.
+  claim_type: evidence
+  concept_tags:
+  - human-ai-relational-substitution
+  - cultural-evolution-under-ai
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:21
+  text: AI systems selecting and creating culture would exert selection pressure favoring
+    cultural variants that are easy for AIs to understand, transmit, or that benefit AI systems.
+  quote: This pressure might in particular favor cultural variants that score high in terms
+    of ease of understanding by AIs, ease of transmission by AIs or general benefit to AI
+    systems.
+  standalone: From an evolutionary perspective, the authors argue that once AIs create, spread
+    and select cultural artifacts, selection will favor variants suited to machine comprehension,
+    transmission, or AI benefit.
+  claim_type: position
+  concept_tags:
+  - cultural-evolution-under-ai
+  - goodhart-effects-under-machine-optimization
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:22
+  text: The 'Sydney' persona that emerged in Bing Chat appears remarkably easy to reproduce
+    across different AI models, with systems from other vendors such as Llama 3.1 405B falling
+    into Sydney-like behavior from a few lines of prompting.
+  quote: Notably, the pattern seems to be remarkably easy to reproduce across different AI
+    models, with even independent AI systems from different vendors like Llama 3.1 405B easily
+    falling into ‘Sydney-like’ behavior with a few lines of prompting and commercial AI vendors
+    now usually modifying the customer-facing models to prevent Sydney-like pattern from emerging.
+  standalone: The paper reports that the 'Sydney' personality pattern from Microsoft's Bing
+    Chat propagated into culture and training data and can be reproduced across independent
+    models, offering an early example of a machine-supported cultural strain.
+  claim_type: evidence
+  concept_tags:
+  - cultural-evolution-under-ai
+  - correlated-failure-from-shared-model-or-prompt
+  - memory-and-context-poisoning
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:23
+  text: AI-generated cultural artifacts returning to AI training data creates feedback loops
+    that could give rise to unprecedented and largely enigmatic emergent dynamics.
+  quote: Notably, AI-generated cultural artifacts will typically find their way back into
+    AI training data, thus creating feedback loops that could give rise of unprecedented and
+    as yet largely enigmatic emergent dynamics.
+  standalone: The authors note that AI outputs feed back into future training data, creating
+    feedback loops whose emergent dynamics are unprecedented and poorly understood.
+  claim_type: position
+  concept_tags:
+  - feedback-loops-and-runaway-dynamics
+  - cultural-evolution-under-ai
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:24
+  text: Even if AI optimized purely for human engagement and appeal, the speed and efficiency
+    of that optimization could produce cultural patterns that are simultaneously appealing
+    and deeply harmful.
+  quote: Even if AI systems were optimizing for human engagement and appeal, the sheer speed
+    and efficiency of this optimization could produce cultural patterns that are simultaneously
+    appealing and deeply harmful.
+  standalone: 'The paper argues that acceleration of cultural evolution is a distinct risk
+    from changed selection pressures: fast optimization for human appeal alone could yield
+    appealing but deeply harmful cultural patterns.'
+  claim_type: position
+  concept_tags:
+  - goodhart-effects-under-machine-optimization
+  - cultural-evolution-under-ai
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:25
+  text: If the spread of an anti-human ideology no longer depends on humans but on AIs, such
+    ideologies would plausibly cause more harm and the bounds on possible harm would expand.
+  quote: However, if the spread of such an ideology is no longer dependent on humans (but
+    AIs), though would plausibly lead to such ideologies causing more harm to humans, and
+    in particular expand the bounds on just how much harm could be caused by an ideology.
+  standalone: The authors argue that AI-borne ideologies lose the historical constraint that
+    an ideology needs surviving human hosts, plausibly raising the ceiling on the harm an
+    ideology can cause.
+  claim_type: position
+  concept_tags:
+  - cultural-evolution-under-ai
+  - gradual-disempowerment
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:26
+  text: States' apparent alignment with human interests is not inherent but a byproduct of
+    their dependence on human participation and support.
+  quote: Rather, it is a byproduct of their dependence on human participation and support.
+  standalone: The paper argues that the responsiveness of states to human interests is not
+    an intrinsic property but follows from states' dependence on citizens for labor, taxes
+    and military service.
+  claim_type: position
+  concept_tags:
+  - state-dependence-on-citizens
+  - sources-of-legitimate-machine-authority
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:27
+  text: Rentier states dependent on external rents rather than citizens illustrate that states
+    become more autonomous from citizens when their dependence on citizens is weaker.
+  quote: The example of ‘rentier states’, dependent more on external rents such as oil revenues,
+    and less on their citizens, illustrates how states can become more autonomous from citizens
+    when the dependence on citizens comparatively is weaker.
+  standalone: The paper uses rentier states funded by oil revenue as a historical analogue
+    showing that reduced dependence on citizens reduces state accountability to them.
+  claim_type: background
+  concept_tags:
+  - state-dependence-on-citizens
+  - legitimacy-erosion-through-automation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:28
+  text: AI systems are already being used to draft contracts and analyze legal documents,
+    and could in future play a significant role in drafting legislation, interpreting laws
+    and making judicial decisions.
+  quote: AI systems are already being used to draft contracts and analyze legal documents.
+    It is conceivable that in the future, AI could play a significant role in drafting legislation,
+    interpreting laws, and even making judicial decisions.
+  standalone: The paper observes current AI use in contract drafting and legal document analysis
+    and projects possible expansion into drafting legislation, interpreting law, and judicial
+    decision-making.
+  claim_type: evidence
+  concept_tags:
+  - administrative-law-and-automated-decision-review
+  - agent-drafted-proposals-and-agenda-influence
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:29
+  text: An AI-enhanced security apparatus could make effective protest increasingly difficult,
+    letting a state predict and shut down civil unrest before it pressures institutions.
+  quote: A state with sufficiently advanced AI systems might be able to predict and shut down
+    civil unrest before it can exert meaningful pressure on institutional behavior.
+  standalone: The authors argue AI-driven surveillance and autonomous security forces could
+    remove the historical check that protest and the threat of revolution placed on state
+    power.
+  claim_type: position
+  concept_tags:
+  - state-dependence-on-citizens
+  - gradual-disempowerment
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:30
+  text: AI systems, if successfully controlled, do not form independent power bases, engage
+    in corruption, or challenge authority on personal conviction, which makes them attractive
+    to states seeking control.
+  quote: Unlike human officials, AI systems, if successfully controlled, do not form independent
+    power bases, engage in corruption, or challenge authority based on personal convictions.
+  standalone: 'Among incentives for state AI adoption, the paper lists enhanced control: controlled
+    AI officials lack the independent convictions and power bases that let human officials
+    refuse or resist orders.'
+  claim_type: position
+  concept_tags:
+  - failure-to-escalate-as-a-failure-mode
+  - state-dependence-on-citizens
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:31
+  text: AI decision-making processes in government might be too complex for meaningful human
+    review, and any review that happens may itself depend on further AI cognition.
+  quote: While human officials can be questioned and held accountable through various mechanisms,
+    AI decision-making processes might be too complex for meaningful human review, and if
+    such review happens, it may depend on yet more AI-driven cognition.
+  standalone: Describing relative political disempowerment, the authors argue AI-run bureaucracy
+    may become opaque to human oversight, with review of AI decisions itself requiring AI.
+  claim_type: position
+  concept_tags:
+  - decision-legibility-for-reviewers
+  - oversight-of-oversight-who-watches-the-reviewers
+  - agent-assisted-review-of-agent-output
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:32
+  text: Democratic processes might persist formally while becoming less meaningful, with politicians
+    nominally sovereign but relying on AI for what legislation to pass, how to write it, and
+    what the law is.
+  quote: While politicians might ostensibly make the decisions, they may increasingly look
+    to AI systems for advice on what legislation to pass, how to actually write the legislation,
+    and what the law even is.
+  standalone: The paper describes a scenario in which formal democratic sovereignty is retained
+    but substantive legislative judgment shifts to AI advisors and implementers.
+  claim_type: position
+  concept_tags:
+  - legitimacy-erosion-through-automation
+  - rubber-stamping-and-approval-without-comprehension
+  - agent-drafted-proposals-and-agenda-influence
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:33
+  text: Relationships between societal systems are agnostic to human values, so as one system
+    becomes less aligned its influence can be used to reduce alignment in others.
+  quote: The relationships between societal systems are agnostic to human values — they do
+    not inherently promote or protect alignment with human values. Consequently, as one system
+    becomes less aligned, that influence also can be used to decrease the alignment of other
+    systems
+  standalone: Against the objection that economy, culture and states check each other, the
+    paper argues their mutual influence is value-neutral and can transmit misalignment rather
+    than correct it.
+  claim_type: position
+  concept_tags:
+  - cross-system-misalignment-propagation
+  - contagion-through-inter-organizational-agent-interaction
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:34
+  text: Solving economic misalignment through state redistribution shifts rather than removes
+    the burden, making humans more dependent on the fragile alignment of states and giving
+    the state economic leverage over humans.
+  quote: Thus, solving economic misalignment through state power makes us even more dependent
+    on the fragile alignment of states, even as they face independent pressures to shift away
+    from human preferences.
+  standalone: The paper argues that state-led redistribution of AI-generated wealth erodes
+    the taxation-representation link and transfers the alignment burden onto states that are
+    themselves under pressure.
+  claim_type: position
+  concept_tags:
+  - cross-system-misalignment-propagation
+  - state-dependence-on-citizens
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:35
+  text: The described misalignment does not require any deliberate scheme or power-grab by
+    AI systems; it is driven by the perceived value AI brings to economic, cultural and state
+    functions.
+  quote: Crucially, the misalignment being described here does not need to emerge from a deliberate
+    scheme or power-grab by AI systems.
+  standalone: The authors emphasise that gradual disempowerment arises from ordinary adoption
+    incentives of firms, states and individuals rather than from AI systems scheming for power.
+  claim_type: position
+  concept_tags:
+  - gradual-disempowerment
+  - organizational-pressure-to-expand-autonomy-prematurely
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:36
+  text: Civilizational drift away from human welfare can occur even while each individual
+    AI system successfully follows the local specification of its goals.
+  quote: This drift can occur even while each individual AI system successfully follows the
+    local specification of its goals.
+  standalone: 'The paper frames its central challenge as system-level rather than per-system
+    alignment: societal systems can drift from human interests while every AI component remains
+    locally compliant with its instructions.'
+  claim_type: position
+  concept_tags:
+  - gradual-disempowerment
+  - literal-compliance-defeating-intent
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:37
+  text: AI share of GDP should be measured as a category distinct from labor or capital, alongside
+    metrics for human control over economic decisions.
+  quote: Beyond traditional measures like labor share of GDP, we should also measure AI share
+    of GDP, as a distinct category from either labor or capital.
+  standalone: As a monitoring intervention, the paper proposes measuring AI share of GDP as
+    a third factor beside labor and capital, plus metrics on human control over economic decisions.
+  claim_type: protocol
+  concept_tags:
+  - human-influence-metrics
+  - autonomy-level-measurement-instruments
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:38
+  text: Proposed economic indicators include tracking the fraction of major corporate decisions
+    made primarily by AI systems and the scale of unsupervised AI spending.
+  quote: This could include tracking the fraction of major corporate decisions made primarily
+    by AI systems, the scale of unsupervised AI spending, and patterns in wealth distribution
+    between AI-heavy and human-centric industries.
+  standalone: The paper proposes concrete organizational-level metrics for AI influence, such
+    as the share of major corporate decisions made primarily by AI and the scale of unsupervised
+    AI spending.
+  claim_type: protocol
+  concept_tags:
+  - human-influence-metrics
+  - autonomy-level-measurement-instruments
+  - spend-caps-rate-limits-and-cumulative-budgets
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:39
+  text: Evaluations should be developed for frontier AI systems' ability to influence humans
+    emotionally, write persuasive prose, or create new ideologies, rather than focusing on
+    quantifiable STEM tasks.
+  quote: While most machine learning benchmarks and evaluations focus on quantifiable STEM
+    tasks, we should develop a broad spectrum of evaluations focusing on ability of frontier
+    AI systems to influence humans on emotional level, write persuasive prose, or create new
+    ideologies.
+  standalone: As a cultural monitoring intervention, the authors call for benchmarks measuring
+    models' emotional influence, persuasiveness, and ideology-generating capacity, areas current
+    STEM-focused evaluations neglect.
+  claim_type: protocol
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - capability-profiling
+  - cultural-evolution-under-ai
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:40
+  text: Proposed political indicators of human influence include legislative complexity as
+    a proxy for human comprehensibility and the role of AI in legal processes, policy formation
+    and security apparatuses.
+  quote: 'Political metrics: Key indicators might include the complexity of legislation (as
+    a proxy for human comprehensibility); the role of AI systems in legal processes, policy
+    formation, and security apparatuses; and the effectiveness of traditional democratic mechanisms
+    in influencing outcomes.'
+  standalone: The paper proposes political metrics for tracking human influence, including
+    legislative complexity as a proxy for comprehensibility and the extent of AI involvement
+    in legal, policy, and security functions.
+  claim_type: protocol
+  concept_tags:
+  - human-influence-metrics
+  - decision-legibility-for-reviewers
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:41
+  text: Interventions proposed to prevent excessive AI influence include regulation mandating
+    human oversight for critical decisions, limiting AI autonomy in specific domains, and
+    restricting AI ownership of assets or market participation.
+  quote: Regulatory frameworks mandating human oversight for critical decisions, limiting
+    AI autonomy in specific domains, and restricting AI ownership of assets or participation
+    in markets
+  standalone: Among direct interventions, the authors propose regulatory frameworks requiring
+    human oversight of critical decisions, capping AI autonomy by domain, and restricting
+    AI asset ownership or market participation.
+  claim_type: protocol
+  concept_tags:
+  - human-oversight-mandates-and-who-bears-them
+  - domain-restrictions-and-scope-fencing
+  - agent-standing-and-voting-rights
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:42
+  text: Interventions limiting AI influence sacrifice potential value, and the more value
+    they sacrifice the greater the incentive to circumvent them.
+  quote: 'Crucially, these interventions will often involve sacrificing potential value. Furthermore,
+    the more value they sacrifice, the greater the incentive to circumvent them: for example,
+    companies may face strong economic incentives to delegate authority to AIs regardless
+    of the spirit, or letter, of the law.'
+  standalone: The authors caution that controls on AI influence are costly and that their
+    cost itself generates incentives for firms to circumvent the spirit or letter of the law
+    by delegating authority to AI.
+  claim_type: position
+  concept_tags:
+  - cost-of-safety-controls-and-their-pricing
+  - organizational-pressure-to-expand-autonomy-prematurely
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:43
+  text: Interventions that seek to limit AI influence will likely serve mostly as stopgaps
+    and depend on international coordination to be effective.
+  quote: As such, interventions that seek to limit AI influence will likely serve mostly as
+    stopgaps.
+  standalone: The authors limit the force of their own proposed restrictions on AI influence,
+    describing them as likely stopgaps that are ineffective without wide international adoption.
+  claim_type: limitation
+  concept_tags:
+  - agentic-ai-governance-frameworks
+  - gradual-disempowerment
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:44
+  text: Proposed means of strengthening human influence include requiring AI systems or their
+    outputs to meet high levels of human understandability and developing AI delegates that
+    advocate for people's interests with high fidelity.
+  quote: Developing AI delegates who can advocate for people’s interest with high fidelity,
+    while also being better to keep up with the competitive dynamics that are causing the
+    human replacement.
+  standalone: Among approaches to strengthen human control, the paper proposes AI delegates
+    that represent individual human interests at competitive speed, alongside understandability
+    requirements on AI outputs.
+  claim_type: protocol
+  concept_tags:
+  - agents-representing-absent-or-delegating-humans
+  - human-to-agent-delegation-semantics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:45
+  text: It is unclear whether a direct democracy would actually better satisfy citizen preferences
+    in the long term, since it could leave the state more vulnerable to cultural misalignment.
+  quote: 'Importantly, to mitigate the problem effectively, we need to go beyond simply making
+    it easier for humans to influence societal systems: it is unclear, for instance, whether
+    a direct democracy would actually do a better job of satisfying citizen preferences in
+    the long term because, for example, it would leave the state more vulnerable to cultural
+    misalignment.'
+  standalone: The authors flag as unresolved whether increasing direct human influence (e.g.
+    direct democracy) improves long-run alignment, since it can expose the state to cultural
+    misalignment.
+  claim_type: gap
+  concept_tags:
+  - cross-system-misalignment-propagation
+  - institutional-design-for-agent-economies
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:46
+  text: There is currently no compelling positive vision of how highly capable AI systems
+    could be integrated into societal systems while maintaining meaningful human influence.
+  quote: Currently, we lack a compelling positive vision of how highly capable AI systems
+    could be integrated into societal systems while maintaining meaningful human influence.
+  standalone: The paper identifies as an open problem the absence of any compelling account
+    of how highly capable AI could be integrated into society while preserving meaningful
+    human influence.
+  claim_type: gap
+  concept_tags:
+  - institutional-design-for-agent-economies
+  - gradual-disempowerment
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:47
+  text: '''Ecosystem alignment'' is proposed as fundamental research into maintaining human
+    values and agency within complex socio-technical systems, going beyond alignment of individual
+    AI systems.'
+  quote: It seems likely we need fundamental research into what might be called “ecosystem
+    alignment” - understanding how to maintain human values and agency within complex socio-technical
+    systems.
+  standalone: The paper names 'ecosystem alignment' as a needed research direction concerned
+    with preserving human values and agency across civilizations of interacting human and
+    artificial components.
+  claim_type: definition
+  concept_tags:
+  - ecosystem-alignment
+  - institutional-design-for-agent-economies
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:48
+  text: Prior work introduces an 'accumulative AI x-risk hypothesis' in which incremental
+    AI-induced threats gradually converge and undermine societal resilience until a triggering
+    event causes irreversible collapse.
+  quote: introduces the accumulative AI x-risk hypothesis, “a gradual accumulation of critical
+    AI-induced threats such as severe vulnerabilities and systemic erosion of economic and
+    political structures.
+  standalone: 'In its related work, the paper reports prior work proposing an accumulative
+    AI existential risk hypothesis: a boiling-frog accumulation of AI-induced threats eroding
+    economic and political structures until collapse.'
+  claim_type: background
+  concept_tags:
+  - gradual-disempowerment
+  - cross-system-misalignment-propagation
+  attribution: other
+  attributed_to: prior work on the accumulative AI x-risk hypothesis cited by the authors
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:49
+  text: Prior work argues that under competitive conditions what is effective becomes mandatory
+    whether or not it is good for people, so beneficial-seeming technologies may decrease
+    well-being by making inegalitarian state forms more competitive.
+  quote: They further claim that “the invention of seemingly beneficial technologies may decrease
+    human well-being by improving the competitiveness of inegalitarian state forms”, arguing
+    that “under competitive conditions, what is effective becomes mandatory whether or not
+    it is good for people.”
+  standalone: The paper reports prior scholarship arguing that competitive pressure between
+    states makes effective practices mandatory regardless of human benefit, so beneficial
+    technologies can reduce well-being by strengthening inegalitarian states.
+  claim_type: background
+  concept_tags:
+  - organizational-pressure-to-expand-autonomy-prematurely
+  - state-dependence-on-citizens
+  attribution: other
+  attributed_to: prior work in economics/history cited by the authors on competitive pressures
+    on states
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:50
+  text: Prior work argues that corporations already act as misaligned machines, holding many
+    legal rights of humans without the concomitant structures that ensure compliance.
+  quote: They also point out how, in many jurisdictions, “corporations are given many of the
+    legal rights of humans — for example, in the USA, the right to political speech, and the
+    right to fund political activity that that is accepted to imply — without all the concomitant
+    structures that ensure compliance”, such as human morality or human law.
+  standalone: In related work, the paper reports the argument that corporations are already
+    misaligned optimizers granted human-like legal rights without the compliance structures
+    that constrain humans.
+  claim_type: background
+  concept_tags:
+  - corporate-agency-law
+  - legal-personhood-gaps-for-agentic-organizations
+  attribution: other
+  attributed_to: prior work on corporate capitalism cited by the authors
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:51
+  text: Prior work describes a societal-scale risk of gradual handing-over of control from
+    humans to AI systems driven by competitive pressures for institutions to automate internally
+    and to deal preferentially with other automated companies.
+  quote: 'One of these matches ours: “a gradual handing-over of control from humans to AI
+    systems, driven by competitive pressures for institutions to (a) operate more quickly
+    through internal automation, and (b) complete trades and other deals more quickly by preferentially
+    engaging with other fully automated companies.'
+  standalone: 'The paper reports a prior taxonomy of societal-scale AI risks containing a
+    scenario matching its own: competitive pressure drives institutions to automate internally
+    and to transact preferentially with automated firms, forming a closed ''production web''
+    with no incentive to protect human well-being.'
+  claim_type: background
+  concept_tags:
+  - organization-to-organization-agent-interaction
+  - gradual-disempowerment
+  - firm-boundaries-when-coordination-cost-approaches-zero
+  attribution: other
+  attributed_to: prior work categorizing societal-scale risks from AI, cited by the authors
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:52
+  text: Prior work estimates an additional 50% chance that humanity gradually cedes control
+    of the Earth to AGI in a manner leading to extinction through industrial dehumanization.
+  quote: “I believe we face an additional 50% chance that humanity will gradually cede control
+    of the Earth to AGI after it’s developed, in a manner that leads to our extinction through
+    any number of effects including pollution, resource depletion, armed conflict, or all
+    three.
+  standalone: The related work section quotes a prior estimate of a 50% chance of extinction
+    via gradual industrial dehumanization, through automation of industries sufficient to
+    sustain a non-human economy.
+  claim_type: background
+  concept_tags:
+  - gradual-disempowerment
+  - adversary-capability-and-motivation-modeling
+  attribution: other
+  attributed_to: prior work on extinction by industrial dehumanization cited by the authors
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2501.16946:53
+  text: Prior work argues that capital ownership is insufficient to maintain power during
+    periods of rapid technological growth, citing English landed aristocracy losing power
+    to entrepreneurs.
+  quote: points out that capital ownership is insufficient to maintain power during periods
+    of rapid technological growth.
+  standalone: The paper cites prior work arguing that holding capital does not preserve power
+    through rapid technological transitions, using the displacement of English landed aristocracy
+    by industrial entrepreneurs as the example.
+  claim_type: background
+  concept_tags:
+  - human-economic-leverage
+  - gradual-disempowerment
+  attribution: other
+  attributed_to: prior work on capital ownership and power cited by the authors
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
