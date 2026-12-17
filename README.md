@@ -14,9 +14,9 @@ The Knowledge Graph is in early preview. We're gradually adding research, improv
 | | |
 |---|---|
 | Records | 579 papers, tools, deployments, benchmarks, and reports |
-| Papers with claims | 27 |
-| Claims | 349, of which 43 have been checked by a person against the paper |
-| Open questions | 13, grouped from questions the papers say are unanswered |
+| Papers with claims | 42 |
+| Claims | 1182, of which 43 have been checked by a person against the paper |
+| Open questions | 23, grouped from questions the papers say are unanswered |
 | Topics | 103, in 16 sections |
 <!-- stats:end -->
 
