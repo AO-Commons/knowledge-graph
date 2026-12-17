@@ -1,0 +1,630 @@
+resource_id: resource:arxiv:1903.04102
+claims:
+- id: claim:arxiv:1903.04102:1
+  text: The paper's definitions are built on the Halpern–Pearl causal model framework.
+  quote: At the heart of our definitions is the causal model framework of Halpern and Pearl
+    (?).
+  standalone: The authors state that their account of blameworthiness in multi-agent settings
+    is constructed on top of the structural-equations causal modeling framework developed
+    by Halpern and Pearl.
+  claim_type: background
+  concept_tags:
+  - counterfactual-analysis-with-stochastic-agents
+  - attribution-difficulty-and-contested-causation
+  attribution: other
+  attributed_to: Halpern and Pearl
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:2
+  text: To model multiple agents, the signature of a causal model is augmented so that an
+    agent is associated with each action variable.
+  quote: Thus, given a set of agents, we augment the signature of the causal model to be,
+    where associates an agent with each action variable in.
+  standalone: The paper extends the standard causal model signature by adding a mapping that
+    assigns each action variable to the agent who controls it, so that causal models can represent
+    scenarios with multiple acting agents.
+  claim_type: protocol
+  concept_tags:
+  - attribution-which-agent-acted-under-whose-authority
+  - counterfactual-analysis-with-stochastic-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:3
+  text: The framework is restricted to scenarios in which each agent takes a single action,
+    with sequential multi-action planning scenarios left for future work.
+  quote: We restrict here to scenarios where there is one action per agent; in future work,
+    we hope to consider blameworthiness in planning scenarios, where agents may take multiple
+    actions sequentially.
+  standalone: The authors limit their formal treatment of blameworthiness to settings where
+    each agent performs exactly one action, and identify multi-step planning settings as future
+    work.
+  claim_type: limitation
+  concept_tags:
+  - long-horizon-and-multi-step-task-evaluation
+  - responsibility-gaps-and-their-allocation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:4
+  text: The notion of blame formalized corresponds at best to only one of the many ways the
+    word 'blame' is used in natural language.
+  quote: While we think that the notion that we are trying to capture (which is essentially
+    the same as the notion that HK tried to capture) is useful, it corresponds at best to
+    only one way that the word “blame” is used by people.
+  standalone: The authors caveat that their formal degree-of-blameworthiness notion, inherited
+    from Halpern and Kleiman-Weiner, captures only one of several nuanced everyday senses
+    of blame.
+  claim_type: limitation
+  concept_tags:
+  - terminology-contests-and-competing-definitions
+  - blame-sanction-and-the-non-punishable-actor
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:5
+  text: Prior work (HK) identified an agent's beliefs about ability to affect an outcome and
+    beliefs about the cost of doing so as the two factors determining blameworthiness.
+  quote: 'HK identified two factors that play a role in determining blameworthiness: ’s beliefs
+    about his ability to affect and ’s beliefs about the cost necessary to affect.'
+  standalone: 'The paper reports that Halpern and Kleiman-Weiner''s earlier definition of
+    individual blameworthiness rests on two factors: the agent''s beliefs about whether he
+    could change the outcome, and his beliefs about what it would cost to do so.'
+  claim_type: background
+  concept_tags:
+  - responsibility-gaps-and-their-allocation
+  - blame-sanction-and-the-non-punishable-actor
+  attribution: other
+  attributed_to: Halpern and Kleiman-Weiner (HK)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:6
+  text: The cost term in the blameworthiness definition is meant to cover cognitive effort,
+    time, emotional cost, and potential negative consequences such as death.
+  quote: Intuitively, the cost measures such factors as the cognitive effort, the time required
+    to perform the action, the emotional cost of the action, and the potential negative consequences
+    of performing the action (like death).
+  standalone: In reviewing the HK definition, the paper explains that the cost an agent ascribes
+    to an alternative action aggregates cognitive effort, time, emotional burden, and bad
+    consequences of acting.
+  claim_type: background
+  concept_tags:
+  - responsibility-gaps-and-their-allocation
+  - cost-of-alternative-action
+  attribution: other
+  attributed_to: Halpern and Kleiman-Weiner (HK)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:7
+  text: Because the balance between the probability-difference term and the cost term is situation-dependent,
+    HK weight the cost term with a tunable parameter.
+  quote: Noting that the balance between these two terms seems to be situation-dependent,
+    HK propose that a parameter be used to weight the cost term in a given scenario.
+  standalone: The paper reports that the HK definition of blameworthiness includes a free
+    balance parameter that sets how heavily the cost of an alternative action counts relative
+    to its effect on outcome probability.
+  claim_type: background
+  concept_tags:
+  - responsibility-gaps-and-their-allocation
+  - cost-of-alternative-action
+  attribution: other
+  attributed_to: Halpern and Kleiman-Weiner (HK)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:8
+  text: Blameworthiness judgments need not be made relative to the agent's own beliefs; the
+    beliefs society thinks the agent ought to have had may be more appropriate.
+  quote: As pointed out by HK, blameworthiness judgments are not always made relative to the
+    beliefs of the agent.
+  standalone: Citing HK, the paper notes that an evaluator may assess blame against the epistemic
+    state the agent should have had rather than the one he actually had — as with a drunk
+    driver who believed driving was safe.
+  claim_type: background
+  concept_tags:
+  - responsibility-gaps-and-their-allocation
+  - epistemic-state-and-beliefs
+  attribution: other
+  attributed_to: Halpern and Kleiman-Weiner (HK)
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:9
+  text: Under the existing single-agent definition, each fisherman in a tragedy-of-the-commons
+    scenario receives blameworthiness close to zero even though the group is clearly to blame.
+  quote: But it seems problematic for each fisherman to have a degree of blameworthiness that
+    is almost 0 when the fishermen as a group are clearly to blame for this outcome.
+  standalone: Applying the HK individual definition to a lake-overfishing example where no
+    single fisherman's action changes the outcome yields near-zero blame for every individual,
+    which the authors argue is an unsatisfactory result given that the group collectively
+    caused the collapse.
+  claim_type: position
+  concept_tags:
+  - responsibility-gaps-and-their-allocation
+  - group-blameworthiness
+  - attribution-difficulty-and-contested-causation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:10
+  text: Assigning blame to a group requires assessing the cost to its members of coordinating
+    their actions.
+  quote: We claim that in order to assign blame to the group, we need to assess the cost to
+    the fishermen of coordinating their actions, just as was done with actions in the case
+    of assigning individual blameworthiness.
+  standalone: The authors' central argument is that group blameworthiness should be determined
+    by how feasible and costly it would have been for the members to coordinate on an alternative,
+    in the same way individual blame depends on the cost of an alternative action.
+  claim_type: position
+  concept_tags:
+  - group-blameworthiness
+  - cost-of-coordination
+  - responsibility-gaps-and-their-allocation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:11
+  text: What matters for group blame is whether feasible coordinating actions existed and
+    what they would have cost, not whether the agents would have wanted to take them.
+  quote: Note that in this discussion we are not considering whether fishermen would want
+    to undertake these actions; only whether there are feasible actions that might lead to
+    coordination, and how much they would cost.
+  standalone: In assessing group blameworthiness the authors deliberately set aside agents'
+    willingness to coordinate and consider only the feasibility and cost of coordinating actions
+    available to them.
+  claim_type: position
+  concept_tags:
+  - cost-of-coordination
+  - group-blameworthiness
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:12
+  text: Fully describing rich causal models that capture the dynamics leading to collaboration
+    may be prohibitively difficult or impossible.
+  quote: Unfortunately, while we may understand how concrete actions might affect the likelihood
+    of the fish population dying out, completely describing a set of rich causal models that
+    capture the possible dynamics that can lead to collaboration may be prohibitively difficult,
+    if not impossible.
+  standalone: The authors acknowledge that explicitly modeling all the coordination mechanisms
+    (lobbying, sensors, social pressure) in a full causal model is generally intractable,
+    which motivates their abstraction.
+  claim_type: limitation
+  concept_tags:
+  - cost-of-coordination
+  - counterfactual-analysis-with-stochastic-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:13
+  text: Instead of modeling coordination mechanisms explicitly, the method assigns costs directly
+    to distributions over causal settings viewed as possible outcomes of coordination attempts.
+  quote: We directly associate a cost with various distributions over causal settings (i.e.,
+    epistemic states) that we view as the possible outcomes of attempts to coordinate.
+  standalone: The paper's technique abstracts away the detailed causal dynamics of coordination
+    by attaching a cost to each epistemic state (distribution over causal settings) that collective
+    action could have induced.
+  claim_type: protocol
+  concept_tags:
+  - cost-of-coordination
+  - group-blameworthiness
+  - epistemic-state-and-beliefs
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:14
+  text: Treating coordination as inducing a new distribution over causal settings also captures
+    side effects of the coordination process itself.
+  quote: It is also worth noting that modeling the effects of an attempt at coordination in
+    the richer models as a distribution over causal settings in the simpler models allows
+    us to capture other effects that the coordination process may have.
+  standalone: The authors note that representing coordination as a shift in the distribution
+    over causal settings lets the model simultaneously capture intended behavioral effects
+    and unintended side effects, such as a persuasive boat ride also affecting lake pollution.
+  claim_type: position
+  concept_tags:
+  - unintended-side-effects-of-authorized-action
+  - cost-of-coordination
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:15
+  text: Bringing about a given epistemic state may require coordination only among a subset
+    of agents, and different subsets may face different costs for the same outcome.
+  quote: The key point here is that we may not require coordination among all the agents to
+    bring about a particular epistemic state; it may only require a subset.
+  standalone: The group blameworthiness definition takes a subset of agents as an argument
+    because a sub-coalition may be able to induce the relevant epistemic state on its own,
+    and at a different cost than the full group.
+  claim_type: definition
+  concept_tags:
+  - group-blameworthiness
+  - cost-of-coordination
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:16
+  text: Group blame must be monotonic in the group, because any coordination a group could
+    achieve could also be achieved by a supergroup containing it.
+  quote: Essentially, when considering the possibility of a group coordinating, we must really
+    consider the possibility of coordination of any subset of that group.
+  standalone: The authors impose a monotonicity requirement on the group blameworthiness function,
+    reasoning that whatever a subset of agents could coordinate, the larger group can also
+    coordinate.
+  claim_type: position
+  concept_tags:
+  - group-blameworthiness
+  - cost-of-coordination
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:17
+  text: The authors propose three axioms — efficiency, symmetry, and strong monotonicity —
+    that any apportionment of group blame among members should satisfy.
+  quote: In this subsection, we suggest three axioms that we believe apportionment of blame
+    should satisfy.
+  standalone: To divide group blameworthiness among individual members, the paper advances
+    three normative axioms on the apportionment rule.
+  claim_type: protocol
+  concept_tags:
+  - shapley-apportionment
+  - group-blameworthiness
+  - responsibility-gaps-and-their-allocation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:18
+  text: The proposed axioms for apportioning blame turn out to be natural analogues of the
+    axioms characterizing the Shapley value.
+  quote: It turns out that these axioms are natural analogues of axioms that have been used
+    to characterize the Shapley value.
+  standalone: The authors observe that their efficiency, symmetry, and strong monotonicity
+    axioms for blame apportionment mirror the classical axioms used to characterize the Shapley
+    value in cooperative game theory.
+  claim_type: evidence
+  concept_tags:
+  - shapley-apportionment
+  - group-blameworthiness
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:19
+  text: The names of agents should not affect how much blame they are assigned.
+  quote: The names of agents should not affect their blameworthiness, so if we simply rename
+    them then the blameworthiness ascribed to them should remain the same.
+  standalone: The symmetry axiom the paper imposes on blame apportionment requires that permuting
+    the identities of agents permutes their assigned blameworthiness correspondingly.
+  claim_type: definition
+  concept_tags:
+  - shapley-apportionment
+  - group-blameworthiness
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:20
+  text: If an agent contributes more to the group blameworthiness of every group in one scenario
+    than in another, that agent should carry greater personal blameworthiness in the first
+    scenario.
+  quote: If agent contributes more to the group blameworthiness of all groups in one scenario
+    than another, then also ought to have a greater degree of (personal) blameworthiness in
+    the first scenario.
+  standalone: The strong monotonicity axiom proposed by the paper ties an individual's assigned
+    blame to his marginal contributions to the blameworthiness of all coalitions.
+  claim_type: definition
+  concept_tags:
+  - shapley-apportionment
+  - group-blameworthiness
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:21
+  text: The Shapley value is the only distribution procedure satisfying efficiency, symmetry,
+    and strong monotonicity.
+  quote: Young (?) showed that the only distribution procedure that would satisfy Efficiency,
+    Symmetry, and Strong Monotonicity is the Shapley value.
+  standalone: The paper invokes Young's uniqueness theorem to conclude that, given their three
+    axioms, individual blameworthiness must be the Shapley value of the group blameworthiness
+    function.
+  claim_type: background
+  concept_tags:
+  - shapley-apportionment
+  - responsibility-gaps-and-their-allocation
+  attribution: other
+  attributed_to: Young
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:22
+  text: Requiring group blame to be monotonic in the group suffices to ensure that individual
+    blameworthiness is always non-negative.
+  quote: It is not hard to see (and we show in the full paper) that this suffices to ensure
+    that individual blameworthiness will always be non-negative.
+  standalone: The authors report a result that the monotonicity condition imposed on the group
+    blameworthiness function guarantees that the Shapley-value apportionment never assigns
+    an agent negative blame.
+  claim_type: evidence
+  concept_tags:
+  - shapley-apportionment
+  - group-blameworthiness
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:23
+  text: In the single-agent case, under the assumption that an agent can decide his own actions
+    without extra decision costs, the new definition agrees with the existing HK definition.
+  quote: Note that in the single-agent setting, where the only agent choosing an action is
+    some particular, if we assume (as HK implicitly did) that an agent can completely decide
+    his or her own actions without the decision process itself incurring costs beyond the
+    costs of the action, then the definition above agrees with the HK definition.
+  standalone: The authors show their group-based definition of individual blameworthiness
+    reduces to the Halpern–Kleiman-Weiner single-agent definition when only one agent acts
+    and deciding costs nothing beyond the action itself.
+  claim_type: evidence
+  concept_tags:
+  - group-blameworthiness
+  - responsibility-gaps-and-their-allocation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:24
+  text: The resulting definitions provide a technique for assigning a degree of blameworthiness
+    for an outcome to individuals in group settings.
+  quote: We thus have a technique for assigning a degree of blameworthiness for an outcome
+    to individuals in group settings.
+  standalone: The paper's contribution is a method that first computes group blameworthiness
+    from the cost and effect of feasible coordination and then apportions it to individuals
+    via the Shapley value.
+  claim_type: protocol
+  concept_tags:
+  - group-blameworthiness
+  - shapley-apportionment
+  - responsibility-gaps-and-their-allocation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:25
+  text: How the epistemic state, cost function, and balance parameter inputs to the definition
+    should be chosen remains an open question.
+  quote: However, this is relative to an epistemic state, a cost function, and a balance parameter.
+    The question still remains how these inputs should be chosen.
+  standalone: The authors note that their blameworthiness assignments depend on three externally
+    supplied inputs and that selecting them is not settled by the theory.
+  claim_type: gap
+  concept_tags:
+  - epistemic-state-and-beliefs
+  - group-blameworthiness
+  - cost-of-alternative-action
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:26
+  text: It is not clear what a 'group epistemic state' should be when assessing group blameworthiness.
+  quote: It is certainly not clear what a “group epistemic state” should be.
+  standalone: Discussing whose beliefs should feed the group blameworthiness definition, the
+    authors say there is no clear notion of a collective epistemic state, suggesting society's
+    view or an individual member's beliefs as substitutes.
+  claim_type: gap
+  concept_tags:
+  - epistemic-state-and-beliefs
+  - group-blameworthiness
+  - collective-agency-and-group-intentionality-with-machine-members
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:27
+  text: The definition does not itself specify the source of the epistemic state and cost
+    function, so applying it requires making that choice explicit.
+  quote: The definition is agnostic as to where the epistemic state and cost function are
+    coming from, but to apply the definition we need to be explicit.
+  standalone: The authors flag that their formalism leaves open whether the beliefs and costs
+    used are the agent's own or society's, and that users of the definition must state which
+    they adopt.
+  claim_type: limitation
+  concept_tags:
+  - epistemic-state-and-beliefs
+  - group-blameworthiness
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:28
+  text: Different subgroups of a group will in general have different degrees of blameworthiness.
+  quote: In general, different subgroups will have different degrees of blameworthiness.
+  standalone: Analyzing the overfishing example, the authors note that a powerful subset of
+    fishermen able to impose fines may bear different blame than the full group or other subsets.
+  claim_type: position
+  concept_tags:
+  - group-blameworthiness
+  - cost-of-coordination
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:29
+  text: In the committee voting example, when the group has fewer effective coordination alternatives,
+    total group blame decreases but a particular agent's individual blameworthiness may still
+    rise.
+  quote: It is worth noting, however, that the blameworthiness of a particular agent may still
+    go up, as it does here for.
+  standalone: Comparing committee members with differing beliefs about how effective social
+    pressure would be, the authors find that weaker group alternatives lower group blame while
+    individual blame can increase, because an individual's own vote becomes more critical.
+  claim_type: evidence
+  concept_tags:
+  - group-blameworthiness
+  - shapley-apportionment
+  - cost-of-coordination
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:30
+  text: An agent who believes the desired outcome was less likely without intervention is
+    deemed more blameworthy, as is the group.
+  quote: Relative to this belief, (as well as the total group) is deemed to be more blameworthy,
+    as it is more critical that the group do something to ensure the bill have a higher change
+    of passing.
+  standalone: In the committee example, a member who believed the bill was less likely to
+    pass absent action receives higher individual and group blameworthiness than an otherwise
+    identical member with more optimistic beliefs.
+  claim_type: evidence
+  concept_tags:
+  - epistemic-state-and-beliefs
+  - group-blameworthiness
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:31
+  text: If base probabilities of agents acting favorably are too low, blameworthiness decreases
+    because coordinating action is unlikely to change the outcome.
+  quote: It is worth noting that if the base probabilities of agents voting were too low,
+    then the blameworthiness would decrease, as the probability of the social pressure being
+    able to actually effect a change would be low.
+  standalone: 'The committee example shows that blameworthiness is non-monotonic in pessimism:
+    very low base rates of cooperation make coordination ineffective and so reduce assigned
+    blame.'
+  claim_type: evidence
+  concept_tags:
+  - group-blameworthiness
+  - epistemic-state-and-beliefs
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:1903.04102:32
+  text: An agent who took the desired action is deemed less blameworthy than an otherwise
+    identical agent who did not, and group blame is also lower.
+  quote: The total group blame is also lower relative to this epistemic state, as the probability
+    of the bill failing to pass is lower (because there is one definitive vote) and so group
+    action was less important.
+  standalone: In the committee example, comparing two members with identical beliefs and cost
+    functions where one voted for the bill, the voter receives less individual blame and the
+    group's blame is lower as well.
+  claim_type: evidence
+  concept_tags:
+  - group-blameworthiness
+  - shapley-apportionment
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
