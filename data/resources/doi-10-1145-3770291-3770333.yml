@@ -1,9 +1,9 @@
 id: resource:doi:10-1145-3770291-3770333
 resource_type: peer-reviewed-paper
 title: An Agent Execution Control Layer for Organizational Multi-Agent Systems
-published_at: '2026-04-01'
-doi: 10.1145/3770291.3770333
-url: https://doi.org/10.1145/3770291.3770333
+published_at: '2026-04-09'
+doi: 10.1109/icietsd68684.2026.11584699
+url: https://doi.org/10.1109/icietsd68684.2026.11584699
 taxonomy_topics:
 - '2.2'
 - '3.1'
@@ -15,8 +15,13 @@ facets:
   temporal_relevance: current
   applicability: background
 review_status: unreviewed
-source_provenance: seed corpus v1, curated by hand and resolved against OpenAlex. Taxonomy
+source_provenance: 'seed corpus v1, curated by hand and resolved against OpenAlex. Taxonomy
   tags are a first pass from title, abstract, and venue — not classification-pipeline output,
-  and not reviewed.
+  and not reviewed. Corrected 2026-12-18 (issue #100): the seed manifest''s DOI, 10.1145/3770291.3770333,
+  is not registered. Crossref holds this exact title at 10.1109/icietsd68684.2026.11584699
+  (ICIETSD 2026), which is where the DOI, date and byline now come from.'
 ingested_at: '2026-08-11'
 description: Execution control as an architectural layer — directly 2.2 and 4.1.
+authors:
+- Soham Dalal
+- Radha Krishna Rambola
