@@ -127,8 +127,72 @@ def test_every_gap_statement_is_accounted_for():
     claims = list(load_claims())
     gaps = {c.id for c in claims if c.claim_type.value == "gap"}
     _, edges = load_questions(claims=claims)
-    addressed = {e.source_id for e in edges}
+    addressed = {e.source_id for e in edges if e.relation is RelationType.ADDRESSES}
     assert gaps <= addressed, f"gap claims with no question: {sorted(gaps - addressed)}"
+
+
+# --- evidence -----------------------------------------------------------
+#
+# Claims that bear on answering a question, as against the gaps that ask it.
+
+def _an_evidence_claim():
+    """Any claim in the corpus that is not a gap, found rather than named so
+    the test does not break when a paper is re-read."""
+    return next(c for c in load_claims() if c.claim_type.value == "evidence")
+
+
+def test_evidence_becomes_bears_on_and_never_addresses(tmp_path):
+    claim = _an_evidence_claim()
+    path = write(tmp_path, minimal(evidence=[{"claim": claim.id, "because": "it measured it"}]))
+    _, edges = load_questions(path, claims=load_claims())
+    relations = [e.relation for e in edges]
+    assert relations == [RelationType.ADDRESSES, RelationType.BEARS_ON]
+    assert edges[1].confidence_class.value == "INFERRED"
+    assert edges[1].source_location == "it measured it"
+
+
+def test_unexplained_evidence_is_refused(tmp_path):
+    claim = _an_evidence_claim()
+    path = write(tmp_path, minimal(evidence=[{"claim": claim.id}]))
+    with pytest.raises(QuestionError, match="missing `because`"):
+        load_questions(path, claims=load_claims())
+
+
+def test_evidence_we_do_not_hold_is_refused(tmp_path):
+    path = write(tmp_path, minimal(
+        evidence=[{"claim": "claim:arxiv:9999.99999:1", "because": "x"}]))
+    with pytest.raises(QuestionError, match="not a claim we hold"):
+        load_questions(path, claims=load_claims())
+
+
+def test_a_gap_cannot_be_filed_as_evidence(tmp_path):
+    """A paper saying something is open would read as a step towards closing it."""
+    gap = next(c for c in load_claims() if c.claim_type.value == "gap"
+               and c.id != OCCURRENCE["claim"])
+    path = write(tmp_path, minimal(evidence=[{"claim": gap.id, "because": "x"}]))
+    with pytest.raises(QuestionError, match="is a gap"):
+        load_questions(path, claims=load_claims())
+
+
+def test_a_claim_cannot_both_ask_and_bear_on_one_question(tmp_path):
+    path = write(tmp_path, minimal(evidence=[dict(OCCURRENCE)]))
+    with pytest.raises(QuestionError, match="already asks this question"):
+        load_questions(path)
+
+
+def test_bearing_is_counted_apart_from_asking(tmp_path):
+    """Two papers bearing on a question is not two papers asking it."""
+    from ao_commons_kg.questions import bearing
+    claims = list(load_claims())
+    evidence = [c for c in claims if c.claim_type.value == "evidence"][:2]
+    position = next(c for c in claims if c.claim_type.value == "position")
+    path = write(tmp_path, minimal(evidence=[
+        {"claim": c.id, "because": "x"} for c in [*evidence, position]]))
+    questions, edges = load_questions(path, claims=claims)
+    towards = bearing(questions, edges, claims)["question:x"]
+    assert towards["claims"] == 3
+    assert towards["shown"] == 2
+    assert reach(questions, edges, claims)["question:x"]["occurrences"] == 1
 
 
 # --- proposing ----------------------------------------------------------

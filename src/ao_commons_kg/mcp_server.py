@@ -323,6 +323,24 @@ def related_records(record_id: str, limit: int = 10) -> str:
     return as_text(queries.related_records(corpus(), record_id, limit))
 
 
+@server.tool()
+def agenda(stream: str = "") -> str:
+    """The AO Commons research agenda, and what the library holds for each part of it.
+
+    Without `stream`: every research stream with its open problems, which of
+    the library's own questions each problem meets, and how much of each
+    stream's reading list has been read down to claims. A problem with no
+    question is one no paper in the library asks yet — the gap, stated.
+
+    With `stream` (an id like `stream:field-infrastructure`, or a word from
+    its name): that stream alone, with every linked question's claims — the
+    ones asking it and the ones bearing on its answer, each with its quote.
+    Links from problems to questions, and from claims to questions, were drafted
+    by a model and are unconfirmed unless a record says otherwise.
+    """
+    return as_text(queries.agenda(corpus(), stream))
+
+
 def main() -> None:
     """Entry point for `aokg-mcp`, and for running the module directly."""
     server.run()

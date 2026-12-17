@@ -66,6 +66,10 @@ Folding is conservative. Punctuation, accents and hyphens fold; initials never e
 | `SIMILAR_TO` | Computed | `method` and `score` |
 | `TAGGED_WITH`, `DISCUSSES`, `PROPOSES`, `EVALUATES`, `IMPLEMENTS`, `DESCRIBES_FAILURE_OF`, `BELONGS_TO_TOPIC`, `RELATED_TO`, `EXTENDS` | Read from the source, or inferred | `confidence_class`, plus provenance |
 
+| `SUPPORTS`, `DISAGREES_WITH`, `QUALIFIES`, `EXTENDS_CLAIM` | Claim to claim, inferred | `confidence_class` and reasoning |
+| `ADDRESSES` | Claim to question: a gap that asks it | `confidence_class` and `because` |
+| `BEARS_ON` | Claim to question: a claim worth reading towards an answer | `confidence_class` and `because`; never a gap |
+
 `confidence_class` is one of `EXTRACTED`, `INFERRED`, `AMBIGUOUS` — the distinction Graphify makes, and the reason a reader can trust the graph at all. Attaching one to a `CITES` edge is an error: it implies a judgment that was never made.
 
 `AUTHORED` and `AFFILIATED_WITH` are read off what a record already says, so both are `EXTRACTED` and neither carries reasoning. The affiliation runs from the person rather than the paper: it is whose it is, a paper reaches an organization in one hop through its authors, and the same researcher at two institutions on two papers is a fact a paper-level edge cannot hold.

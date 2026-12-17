@@ -437,17 +437,20 @@ def cmd_questions(args) -> int:
     because a question is the sentence somebody writes after reading the
     claims, and no counting produces that sentence.
     """
-    from .questions import load_questions, propose, reach
+    from .questions import bearing, load_questions, propose, reach
 
     claims = list(load_claims())
     questions, edges = load_questions(claims=claims)
 
     if not args.propose:
         counts = reach(questions, edges, claims)
+        towards = bearing(questions, edges, claims)
         for question in questions:
             count = counts[question.id]
             papers = "paper " if count["papers"] == 1 else "papers"
+            near = towards[question.id]
             print(f"{count['papers']:>3} {papers}  {count['occurrences']:>2} asking  "
+                  f"{near['claims']:>2} bearing ({near['shown']} shown)  "
                   f"{question.text}")
         crossing = sum(1 for c in counts.values() if c["papers"] > 1)
         print(f"\n{len(questions)} questions, {crossing} asked by more than one paper")
