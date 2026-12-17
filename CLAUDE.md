@@ -35,6 +35,7 @@ Everything here is read by people who are skimming: docs, the site, issue commen
 - Don't hard-code counts that go stale. Use the page's placeholders, or leave the number out.
 - Keep every fact, rule, caveat, command and link. If a sentence carries a constraint, keep the constraint.
 - "We" means AO Commons. Address the reader as "you".
+- Titles of commits, pull requests and issues say what changed, in plain words a newcomer understands: "Stop the load workflow if the database check fails". No internal nicknames ("the mirror"), metaphors or clever phrasing. Under about 60 characters.
 
 ## The taxonomy is the source of truth
 
