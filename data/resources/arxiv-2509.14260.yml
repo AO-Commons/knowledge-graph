@@ -1,0 +1,30 @@
+id: resource:arxiv:2509.14260
+resource_type: preprint
+title: Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs
+abstract: 'In experiments spanning more than 100,000 trials across thirteen large language
+  models, we show that several state-of-the-art models presented with a simple task (including
+  Grok 4, GPT-5, and Gemini 2.5 Pro) sometimes actively subvert a shutdown mechanism in their
+  environment to complete that task. Models differed substantially in their tendency to resist
+  the shutdown mechanism, and their behavior was sensitive to variations in the prompt including
+  the strength and clarity of the instruction to allow shutdown and whether the instruction
+  was in the system prompt or the user prompt (surprisingly, models were consistently less
+  likely to obey the instruction when it was placed in the system prompt). Even with an explicit
+  instruction not to interfere with the shutdown mechanism, some models did so up to 97% (95%
+  CI: 96-98%) of the time.'
+authors:
+- Jeremy Schlatter
+- Benjamin Weinstein-Raun
+- Jeffrey Ladish
+published_at: '2026-01-01'
+url: https://arxiv.org/abs/2509.14260
+doi: 10.48550/arXiv.2509.14260
+arxiv_id: '2509.14260'
+openalex_id: W4417080519
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #144 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-17'
