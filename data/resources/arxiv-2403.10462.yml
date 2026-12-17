@@ -1,0 +1,41 @@
+id: resource:arxiv:2403.10462
+resource_type: preprint
+title: 'Safety Cases: How to Justify the Safety of Advanced AI Systems'
+abstract: 'As AI systems become more advanced, companies and regulators will make difficult
+  decisions about whether it is safe to train and deploy them. To prepare for these decisions,
+  we investigate how developers could make a ''safety case,'' which is a structured rationale
+  that AI systems are unlikely to cause a catastrophe. We propose a framework for organizing
+  a safety case and discuss four categories of arguments to justify safety: total inability
+  to cause a catastrophe, sufficiently strong control measures, trustworthiness despite capability
+  to cause harm, and -- if AI systems become much more powerful -- deference to credible AI
+  advisors. We evaluate concrete examples of arguments in each category and outline how arguments
+  could be combined to justify that AI systems are safe to deploy.'
+authors:
+- Joshua Clymer
+- Nick Gabrieli
+- David Krueger
+- Thomas Larsen
+organizations:
+- Columbia University
+- Harvard University
+- University of Cambridge
+affiliations:
+  Joshua Clymer:
+  - Columbia University
+  Nick Gabrieli:
+  - Harvard University
+  David Krueger:
+  - University of Cambridge
+published_at: '2024-03-15'
+url: https://arxiv.org/abs/2403.10462
+doi: 10.48550/arXiv.2403.10462
+arxiv_id: '2403.10462'
+openalex_id: W4392933274
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #154 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-17'
