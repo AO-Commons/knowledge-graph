@@ -1,0 +1,1517 @@
+resource_id: resource:arxiv:2606.26028
+claims:
+- id: claim:arxiv:2606.26028:1
+  text: Existing agent communication protocols standardize how agents interact but leave the
+    question of trustworthiness to the application layer.
+  quote: Both define how parties communicate, but leave whether they can be trusted to the
+    application layer.
+  standalone: Reviewing Anthropic's Model Context Protocol (MCP) and Google's Agent-to-Agent
+    (A2A) protocol, the authors note that these standards cover tool interaction, discovery,
+    and messaging but not trust between previously unknown agents.
+  claim_type: background
+  concept_tags:
+  - inter-agent-communication-protocols
+  - trust-bootstrapping-for-new-agents
+  attribution: other
+  attributed_to: Anthropic's Model Context Protocol (MCP) and Google's Agent-to-Agent (A2A)
+    protocol
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:2
+  text: 'Prior remedies for inter-agent trust each cover only part of the gap: centralized
+    reputation platforms require trusted operators, DIDs establish identity but not behavioral
+    reputation, and web PKI authenticates domains rather than conduct.'
+  quote: Centralized reputation platforms rely on trusted operators; W3C Decentralized Identifiers
+    (DIDs) establish identity, not behavioral reputation; and web PKI authenticates domains,
+    not conduct.
+  standalone: The paper surveys existing approaches to establishing trust between autonomous
+    economic agents and argues each addresses only a fragment of the problem.
+  claim_type: background
+  concept_tags:
+  - agent-reputation-systems
+  - agent-identity-standards-and-registries
+  attribution: other
+  attributed_to: centralized reputation platforms, W3C DIDs, web PKI
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:3
+  text: ERC-8004 is positioned as a trust layer between agent communication protocols and
+    value settlement rails.
+  quote: 'It inserts a trust layer between the communication protocols (A2A/MCP) and value
+    settlement (x402): communication makes agents legible, the trust layer makes them accountable,
+    and settlement makes them payable (Figure 21).'
+  standalone: The paper describes ERC-8004's intended role in the 'agentic internet' stack,
+    sitting between A2A/MCP communication and x402 payment settlement.
+  claim_type: background
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - machine-to-machine-payments
+  - agent-reputation-systems
+  attribution: other
+  attributed_to: the ERC-8004 protocol specification
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:4
+  text: ERC-8004's trust model is designed to be pluggable and tiered, scaling assurance with
+    the value at risk from client reputation up to cryptographic validation.
+  quote: Its trust is deliberately pluggable and tiered, scaling with the value at risk, from
+    lightweight client reputation for low-stakes tasks to crypto-economic or cryptographic
+    validation (stake-secured re-execution, zkML proofs, TEE attestation) for high-stakes
+    ones.
+  standalone: The paper summarizes the intended design of the ERC-8004 trust model, which
+    the authors subsequently evaluate empirically.
+  claim_type: background
+  concept_tags:
+  - stake-based-trust
+  - trusted-execution-environments-for-agents
+  - verifiable-computation-and-proof-of-inference
+  attribution: other
+  attributed_to: the ERC-8004 protocol specification
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:5
+  text: The ERC-8004 Reputation Registry forbids an agent's own controllers or operators from
+    rating that agent.
+  quote: 'When giving feedback (giveFeedback), the Registry forbids self-promotion: the agent’s
+    controllers or operators cannot rate (i.e.,).'
+  standalone: Describing the deployed ERC-8004 Reputation Registry contract, the paper notes
+    its single integrity constraint against self-review.
+  claim_type: background
+  concept_tags:
+  - agent-reputation-systems
+  - reputation-and-sybil-resistance-mechanisms
+  attribution: other
+  attributed_to: the ERC-8004 Reputation Registry contract
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:6
+  text: The authors observed no mainnet deployment of the ERC-8004 Validation Registry on
+    the chains studied, restricting analysis to the Identity and Reputation registries.
+  quote: As of this writing, we observed no mainnet deployment of this Registry on the chains
+    we study, so we focus on the Identity and Reputation registries; we describe it here only
+    to situate reputation within the intended trust hierarchy.
+  standalone: In an empirical study of ERC-8004 on Ethereum, BSC, and Base, the high-assurance
+    Validation Registry tier was found to be absent in practice.
+  claim_type: evidence
+  concept_tags:
+  - verification-of-agent-claims-by-other-agents
+  - agent-identity-standards-and-registries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:7
+  text: The study fixes ERC-8004 compliance of a registration file as an exact match of the
+    type field to the canonical ERC-8004 registration identifier.
+  quote: In this study, a registration file is considered ERC-8004 compliant only if the type
+    field exactly matches the canonical identifier https://eips.ethereum.org/EIPS/eip-8004#registration-v1
+    specified by ERC-8004.
+  standalone: The paper defines the compliance criterion used to judge whether an agent's
+    off-chain registration 'passport' file conforms to the ERC-8004 standard.
+  claim_type: definition
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - declared-capability-compliance
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:8
+  text: The study distinguishes minting of an agent identity from activation, defined as the
+    first assignment of a non-empty URI.
+  quote: Since may be empty at mint and set later, we distinguish minting from activation
+    (the first assignment of a non-empty).
+  standalone: To analyze the gap between registered and functioning agents in ERC-8004, the
+    authors separate the minting of an identity NFT from its activation via a non-empty registration
+    URI.
+  claim_type: definition
+  concept_tags:
+  - placeholder-identities-and-identity-activity-gap
+  - agent-identity-standards-and-registries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:9
+  text: BSC registered the largest absolute number of ERC-8004 agents, followed by Base and
+    then Ethereum.
+  quote: BSC registered the largest absolute number of agents (k), followed by Base (k) and
+    Ethereum (k).
+  standalone: Measuring cumulative ERC-8004 agent registrations across three EVM chains up
+    to May 13, 2026, the study found BSC leading in volume despite Ethereum being the genesis
+    chain.
+  claim_type: evidence
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - deployment-case-studies
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:10
+  text: On all three chains the cumulative agent count exceeds the cumulative registration
+    transaction count, indicating that a non-trivial fraction of agents were registered via
+    batch transactions.
+  quote: On all three chains, the cumulative agent count (lines) exceeds the cumulative transaction
+    count (shaded areas), indicating that a non-trivial fraction of agents were registered
+    via batch transactions (examined in § 5.2).
+  standalone: Comparing registered agents to registration transactions on Ethereum, BSC, and
+    Base, the authors infer widespread batch registration of ERC-8004 agent identities.
+  claim_type: evidence
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - sybil-agents-and-synthetic-participation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:11
+  text: The large gap between total registrations and valid ERC-8004 registration files on
+    Ethereum and Base suggests many registrations are placeholders or non-compliant.
+  quote: The much larger gap on Ethereum and Base suggests that many registrations are placeholders
+    or otherwise non-compliant.
+  standalone: Comparing total registered agents with those holding valid ERC-8004 registration
+    files, the study finds only a minority compliant on Ethereum and Base.
+  claim_type: evidence
+  concept_tags:
+  - placeholder-identities-and-identity-activity-gap
+  - agent-identity-standards-and-registries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:12
+  text: The authors state that higher transaction costs and differing x402 support may have
+    contributed to Ethereum's registration slowdown, but that their data do not establish
+    causality.
+  quote: Higher transaction costs and differences in x402 support on Ethereum may have contributed
+    to this slowdown, although our data do not establish causality.
+  standalone: Explaining Ethereum's post-launch decline in daily ERC-8004 agent registrations,
+    the authors offer a hedged explanation while disclaiming causal inference.
+  claim_type: limitation
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - access-and-observability-constraints-on-research
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:13
+  text: On Ethereum, batch registration accounted for a small minority of registration transactions
+    but the large majority of registered agents.
+  quote: On Ethereum, batch registration is both prevalent and substantial.
+  standalone: Quantifying batch registration behavior across three chains, the study found
+    Ethereum's registered agent population dominated by agents created in batch transactions.
+  claim_type: evidence
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - sybil-agents-and-synthetic-participation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:14
+  text: Ethereum and Base show severe concentration of ERC-8004 agent ownership as measured
+    by Gini coefficients.
+  quote: Ethereum and Base exhibit severe ownership concentration, with Gini coefficients
+    of and respectively.
+  standalone: Analyzing which wallets hold registered ERC-8004 agent NFTs, the study found
+    a small number of deployers dominating registrations on Ethereum and Base.
+  claim_type: evidence
+  concept_tags:
+  - ownership-concentration-in-agent-registries
+  - centralization-chokepoints-as-attack-targets
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:15
+  text: BSC, which saw almost no batch registration, exhibits a much more even distribution
+    of agent ownership.
+  quote: In contrast, BSC exhibits a much more even ownership structure (Gini coefficient:).
+  standalone: Comparing ownership concentration of ERC-8004 agent identities across chains,
+    BSC's distribution was far flatter than Ethereum's and Base's.
+  claim_type: evidence
+  concept_tags:
+  - ownership-concentration-in-agent-registries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:16
+  text: The absence of large-scale batch registration activity is associated with a more even
+    distribution of agent ownership, though repeated single registrations could still concentrate
+    ownership.
+  quote: While repeated single-agent registrations can still create concentration, the lack
+    of large-scale batch activity is associated with a more even ownership distribution.
+  standalone: The study relates batch registration behavior to ownership concentration across
+    the three studied chains, noting the association without claiming it is exclusive.
+  claim_type: evidence
+  concept_tags:
+  - ownership-concentration-in-agent-registries
+  - agent-identity-standards-and-registries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:17
+  text: Some large registration accounts distribute agent identities to many other addresses
+    after minting.
+  quote: 'Some accounts distribute identities: Execution Market ’s registration account transfers
+    of NFTs to addresses, while the Nookplot -associated account transfers of NFTs to distinct
+    addresses.'
+  standalone: Labelling the top ERC-8004 registration recipients by project, the authors found
+    platform accounts that mint agent NFTs and then transfer them onward to many distinct
+    addresses.
+  claim_type: evidence
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - provisioning-identity-issuance-and-initial-scoping
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:18
+  text: Platform accounts can register and distribute agent identities, or link existing services
+    and assets to ERC-8004, without operating every agent themselves, which helps explain
+    registration concentration.
+  quote: 'These cases help explain registration concentration: a platform account or contract
+    can register and distribute identities, or link existing services and assets to ERC-8004,
+    without operating every agent itself.'
+  standalone: After labeling the largest ERC-8004 registration recipients, the authors interpret
+    ownership concentration as a product of platform-level identity issuance rather than single
+    operators running thousands of agents.
+  claim_type: evidence
+  concept_tags:
+  - ownership-concentration-in-agent-registries
+  - attribution-which-agent-acted-under-whose-authority
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:19
+  text: Associations of registration recipients with named projects via metadata and domains
+    do not establish who controls those addresses.
+  quote: Metadata and domains also associate recipients with Purr-fect/Pieverse, Dexter, and
+    Seedstr, although these associations do not establish address control.
+  standalone: In labeling top ERC-8004 registration recipients, the authors caution that some
+    project attributions rest on metadata and domain evidence that does not prove address
+    control.
+  claim_type: limitation
+  concept_tags:
+  - attribution-which-agent-acted-under-whose-authority
+  - access-and-observability-constraints-on-research
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:20
+  text: Ethereum and Base display a pronounced gap between registered agent identities and
+    activated ones.
+  quote: Ethereum and Base exhibit a pronounced identity–activity gap.
+  standalone: Classifying each registered ERC-8004 agent by its URI history (active at mint,
+    activated later, never activated), the study found most Ethereum and Base identities never
+    activated.
+  claim_type: evidence
+  concept_tags:
+  - placeholder-identities-and-identity-activity-gap
+  - agent-identity-standards-and-registries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:21
+  text: Post-mint activation of agent identities is rare, accounting for only a small share
+    of registrations on all three chains.
+  quote: Although post-mint activation is possible, it accounts for only – of registrations
+    across the three chains.
+  standalone: Examining when ERC-8004 agents first set a non-empty registration URI, the authors
+    found that late activation is an uncommon path.
+  claim_type: evidence
+  concept_tags:
+  - placeholder-identities-and-identity-activity-gap
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:22
+  text: Agents not activated shortly after registration are unlikely to become active later,
+    since delayed activation is rare.
+  quote: Delayed activation is rare, suggesting that agents not activated shortly after registration
+    are unlikely to become active later.
+  standalone: Measuring activation lag for ERC-8004 agents whose URI was set after minting,
+    the study found activation occurs almost entirely within the first day.
+  claim_type: evidence
+  concept_tags:
+  - placeholder-identities-and-identity-activity-gap
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:23
+  text: Empty registration URIs remain common across all three chains.
+  quote: Empty URIs remain common, affecting of Ethereum, of Base, and of BSC agents.
+  standalone: Classifying the URI scheme of each registered ERC-8004 agent's current registration
+    URI, the study found a substantial share of agents with no URI at all on each chain.
+  claim_type: evidence
+  concept_tags:
+  - placeholder-identities-and-identity-activity-gap
+  - agent-identity-standards-and-registries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:24
+  text: Across chains, most registered ERC-8004 identities do not correspond to functional
+    agent deployments.
+  quote: 'Agent quality varies substantially across chains (Figure 8), but a common pattern
+    emerges: most registered identities do not correspond to functional deployments.'
+  standalone: Classifying registered agents by reachability and compliance of their registration
+    files, the study found that registered identity does not imply a working agent.
+  claim_type: evidence
+  concept_tags:
+  - placeholder-identities-and-identity-activity-gap
+  - declared-capability-compliance
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:25
+  text: Functional agents, defined as those with a valid registration file declaring at least
+    one service, remain uncommon on all three chains.
+  quote: Overall, functional agents remain uncommon, accounting for just,, and of agents on
+    Ethereum, BSC, and Base respectively.
+  standalone: Using a five-category quality classification of ERC-8004 registration files,
+    the study quantified the small fraction of agents that are both compliant and service-declaring.
+  claim_type: evidence
+  concept_tags:
+  - declared-capability-compliance
+  - agent-identity-standards-and-registries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:26
+  text: Declared service composition differs by chain, with BSC skewed to conventional web
+    services and Base toward agent-native interoperability protocols.
+  quote: These patterns suggest that BSC focuses on conventional services, while Base places
+    greater emphasis on agent interoperability.
+  standalone: Analyzing declared service types among valid ERC-8004 agents with services,
+    the study found MCP and A2A most prominent on Base and Web services dominant on BSC.
+  claim_type: evidence
+  concept_tags:
+  - inter-agent-communication-protocols
+  - declared-capability-compliance
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:27
+  text: Actual agent task execution is largely unobservable on-chain because it occurs off-chain
+    and on-chain references reveal little about task content.
+  quote: 'In practice, actual task execution is largely unobservable: it occurs off-chain,
+    while on-chain references (e.g., job IDs) reveal little about task content.'
+  standalone: Motivating their use of self-declared descriptions as a proxy for agent function,
+    the authors note the limits of on-chain observability of what ERC-8004 agents actually
+    do.
+  claim_type: limitation
+  concept_tags:
+  - access-and-observability-constraints-on-research
+  - agent-action-and-decision-datasets
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:28
+  text: The study uses agents' self-declared textual descriptions in registration files as
+    a proxy for their intended tasks.
+  quote: We therefore use what agents claim to do as a proxy for their intended tasks, drawing
+    on the text descriptions in their registration files.
+  standalone: Because execution is off-chain, the authors profile agent function from declared
+    descriptions in ERC-8004 registration files.
+  claim_type: protocol
+  concept_tags:
+  - capability-profiling
+  - agent-action-and-decision-datasets
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:29
+  text: The study clusters agent self-descriptions using multilingual embeddings, UMAP dimensionality
+    reduction, and HDBSCAN clustering to derive functional categories.
+  quote: We embed each group using the multilingual model bge-m3, reduce dimensionality with
+    UMAP, and cluster with HDBSCAN.
+  standalone: To build a functional profile of ERC-8004 agents, the authors apply an embedding-and-clustering
+    pipeline to deduplicated registration-file descriptions.
+  claim_type: protocol
+  concept_tags:
+  - capability-profiling
+  - taxonomy-construction-for-agentic-failure
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:30
+  text: Agent self-descriptions are highly repetitive, with a small number of distinct templates
+    covering a large share of agents.
+  quote: 'Descriptions are highly repetitive: only distinct texts remain, and the top cover
+    of agents.'
+  standalone: Analyzing textual descriptions in ERC-8004 registration files, the authors found
+    heavy reuse of a few templates across the registered agent population.
+  claim_type: evidence
+  concept_tags:
+  - placeholder-identities-and-identity-activity-gap
+  - capability-profiling
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:31
+  text: Many usable agent descriptions convey no concrete function, being generic, non-agent,
+    unclustered, or persona text without services.
+  quote: 'Second, usable descriptions do not always convey a function: are generic, non-agent,
+    or unclustered text, and another describe personas without concrete services.'
+  standalone: After clustering ERC-8004 agent self-descriptions into functional categories,
+    the authors found a large fraction that state no concrete service.
+  claim_type: evidence
+  concept_tags:
+  - capability-profiling
+  - declared-capability-compliance
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:32
+  text: Base hosts the most functionally diverse agent population, including agents advertising
+    data analytics, developer tools, security, and agent infrastructure.
+  quote: Base is the most diverse and hosts most agents advertising specific services such
+    as data analytics, developer tools, security, and agent infrastructure.
+  standalone: Comparing functional profiles of ERC-8004 agents across chains, the authors
+    found trading-dominated profiles on BSC and greater diversity on Base.
+  claim_type: evidence
+  concept_tags:
+  - capability-profiling
+  - deployment-case-studies
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:33
+  text: The deployed ERC-8004 Reputation Registry provides none of the guarantees a trust
+    signal needs, and the defenses the specification points to do not yet close these gaps.
+  quote: We show that the Registry provides none of the guarantees a trust signal needs, and
+    the defenses the specification points to do not yet close these gaps.
+  standalone: Framing their security analysis of ERC-8004's reputation layer, the authors
+    state their central negative conclusion about its usability as a trust signal today.
+  claim_type: position
+  concept_tags:
+  - agent-reputation-systems
+  - reputation-and-sybil-resistance-mechanisms
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:34
+  text: The ERC-8004 reputation contract does not compute or store a canonical reputation
+    score.
+  quote: Crucially, the contract does not compute or store a canonical “reputation”.
+  standalone: Describing the data model of the deployed Reputation Registry, the authors note
+    it stores per-client feedback tuples and exposes a parameterized aggregation function
+    instead of a single score.
+  claim_type: background
+  concept_tags:
+  - agent-reputation-systems
+  - agent-held-reputation-and-accrued-weight
+  attribution: other
+  attributed_to: the ERC-8004 Reputation Registry contract
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:35
+  text: Any notion of an agent's reputation score under ERC-8004 is a consumer-side aggregation
+    choice rather than a protocol-defined quantity.
+  quote: 'Therefore, any notion of “agent ’s score” is actually a consumer-side aggregation
+    choice:'
+  standalone: Because getSummary is parameterized by client set and tag filter, the authors
+    argue an agent's ERC-8004 'score' depends entirely on how the relying party aggregates.
+  claim_type: position
+  concept_tags:
+  - agent-reputation-systems
+  - metric-specification-and-its-gaming-surface
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:36
+  text: Commensurability is defined as the condition that averaged feedback records measure
+    the same quantity on the same scale so their mean denotes a well-defined property of the
+    agent.
+  quote: 'C1: Commensurability. The records averaged in Equation 2 measure the same quantity
+    on the same scale, so that their mean denotes a single, well-defined property of the agent.'
+  standalone: The paper sets out four necessary conditions for an aggregated on-chain score
+    to function as a trust signal; the first is commensurability of the records being averaged.
+  claim_type: definition
+  concept_tags:
+  - agent-reputation-systems
+  - metric-specification-and-its-gaming-surface
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:37
+  text: Robustness is defined as the condition that a score cannot be moved arbitrarily by
+    a minority of adversarial inputs, with bounded influence per identity and a cost exceeding
+    the value at stake.
+  quote: 'C2: Robustness. cannot be moved arbitrarily by a minority of adversarial inputs;
+    influence per identity is bounded, and reaching a target requires a cost exceeding the
+    value at stake.'
+  standalone: As the second of four necessary conditions for a reputation aggregate to serve
+    as a trust signal, the paper defines robustness against adversarial feedback.
+  claim_type: definition
+  concept_tags:
+  - reputation-and-sybil-resistance-mechanisms
+  - cost-of-attack-modeling-with-agent-adversaries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:38
+  text: Groundedness is defined as the condition that each feedback record reflects a verifiable,
+    real interaction between the reviewer and the rated agent.
+  quote: 'C3: Groundedness. Each feedback record reflects a verifiable, real interaction between
+    and.'
+  standalone: The paper's third necessary condition for a usable on-chain reputation signal
+    requires that feedback be tied to a real, verifiable interaction.
+  claim_type: definition
+  concept_tags:
+  - proof-of-interaction-for-feedback
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:39
+  text: Economic soundness is defined as the condition that manipulating a score should cost
+    more than the value extractable from the manipulation.
+  quote: 'C4: Economic soundness. Manipulating should cost more than the value that can be
+    extracted from the manipulation.'
+  standalone: The fourth necessary condition the paper sets for an on-chain reputation signal
+    relates manipulation cost to extractable value.
+  claim_type: definition
+  concept_tags:
+  - cost-of-attack-modeling-with-agent-adversaries
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:40
+  text: The threat model assumes an adversary controlling unbounded externally owned accounts,
+    since submitting feedback requires no stake, registration, or prior interaction.
+  quote: The adversary controls an unbounded number of EOAs, each created and funded at a
+    gas cost; submitting feedback requires no stake, no registration, and no prior interaction.
+  standalone: The paper specifies the adversary model used to analyze the ERC-8004 Reputation
+    Registry's resistance to manipulation.
+  claim_type: protocol
+  concept_tags:
+  - adversary-capability-and-motivation-modeling
+  - sybil-agents-and-synthetic-participation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:41
+  text: The reputation contract enforces exactly one integrity constraint, that an agent's
+    registered owner or authorized operator cannot rate its own agent.
+  quote: 'The contract enforces exactly one integrity constraint: an agent’s registered owner
+    or authorized operator cannot rate its own agent.'
+  standalone: Characterizing the on-chain defenses available in deployed ERC-8004 reputation
+    contracts, the authors identify a single enforced rule.
+  claim_type: background
+  concept_tags:
+  - reputation-and-sybil-resistance-mechanisms
+  - agent-reputation-systems
+  attribution: other
+  attributed_to: the ERC-8004 Reputation Registry contract
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:42
+  text: The reviewer-reputation layer that ERC-8004's defenses presuppose does not yet exist,
+    leaving reviewers unconstrained.
+  quote: The envisioned reviewer-reputation layer does not yet exist, and reviewers remain
+    unconstrained (§ 7.6).
+  standalone: Assessing the protocol's intended defenses (reviewer filtering, tag filtering,
+    off-chain aggregation), the authors find the off-chain reviewer-reputation systems expected
+    to emerge are absent in the deployed ecosystem.
+  claim_type: evidence
+  concept_tags:
+  - reputation-and-sybil-resistance-mechanisms
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:43
+  text: Feedback values with magnitudes far outside any plausible rating range appear on-chain,
+    including negative records on Base and very large values carrying revenue and other unbounded
+    metrics.
+  quote: Treating values outside any plausible rating range as off-scale (i.e., or), we find
+    negative records on Base (Figure 11(c)) and above (Figure 14).
+  standalone: Analyzing the distribution of ERC-8004 feedback score values, the study found
+    many records whose magnitudes cannot be ratings, such as revenues, safety scores, and
+    response times.
+  claim_type: evidence
+  concept_tags:
+  - metric-specification-and-its-gaming-surface
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:44
+  text: No comprehensive on-chain mapping defines tag units or ranges in ERC-8004, and there
+    is no canonical reputation tag.
+  quote: This heterogeneity is intended, but no comprehensive on-chain mapping defines tag
+    units or ranges, nor is there a canonical “reputation” tag.
+  standalone: Examining the open value and tag fields of ERC-8004 feedback, the authors identify
+    the absence of any standard typing of tags as the root cause of incommensurable scores.
+  claim_type: evidence
+  concept_tags:
+  - metric-specification-and-its-gaming-surface
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:45
+  text: The flexibility of ERC-8004's value and tag fields supports diverse metrics but leaves
+    consumers without a well-defined reputation score.
+  quote: Such flexibility supports diverse metrics but leaves consumers without a well-defined
+    reputation score.
+  standalone: The authors argue that ERC-8004's deliberately open feedback schema trades off
+    expressiveness against interpretability for relying parties.
+  claim_type: position
+  concept_tags:
+  - metric-specification-and-its-gaming-surface
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:46
+  text: Scales differ even within identical feedback tags, with the same tag used on different
+    numeric ranges and as both Boolean and numerical ratings.
+  quote: '(iii) Scales differ even within identical tags: review has median and interquartile
+    range –, reflecting mixed – and – scales; reachable is used as both a Boolean and a numerical
+    rating.'
+  standalone: Analyzing the on-chain tag space of ERC-8004 feedback, the study found incommensurable
+    scales not only across tags and chains but within a single tag.
+  claim_type: evidence
+  concept_tags:
+  - metric-specification-and-its-gaming-surface
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:47
+  text: Tag filtering, the protocol's intended remedy for heterogeneous feedback, cannot resolve
+    inconsistencies because neither a canonical reputation tag nor a uniform scale within
+    each tag is defined.
+  quote: 'Tag filtering, the protocol’s intended remedy, cannot resolve these inconsistencies:
+    neither a canonical reputation tag nor a uniform scale within each tag is defined.'
+  standalone: Evaluating ERC-8004's suggested defense of aggregating under a single tag, the
+    authors conclude it fails to restore commensurability of feedback values.
+  claim_type: evidence
+  concept_tags:
+  - metric-specification-and-its-gaming-surface
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:48
+  text: 'Arithmetic-mean aggregation gives the reputation score a breakdown point of zero:
+    a single record can move an agent''s score to any feasible target.'
+  quote: Arithmetic-mean aggregation lets a single record move an agent’s score to any feasible
+    target, so the required corruption fraction approaches zero as honest ratings accumulate.
+  standalone: Analyzing the on-chain getSummary mean aggregation in ERC-8004, the authors
+    show the resulting score has no robustness to a single adversarial feedback record.
+  claim_type: evidence
+  concept_tags:
+  - agent-reputation-systems
+  - reputation-and-sybil-resistance-mechanisms
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:49
+  text: 'A high volume of existing feedback offers little protection: the most-rated agent''s
+    mean can be collapsed by one crafted value.'
+  quote: The most-rated agent has only feedback records with mean; one crafted value lowers
+    its score to.
+  standalone: Testing whether accumulated honest feedback protects an ERC-8004 agent's mean
+    score, the authors show the most-reviewed agent in the dataset is still vulnerable to
+    a single extreme record.
+  claim_type: evidence
+  concept_tags:
+  - agent-reputation-systems
+  - cost-of-attack-modeling-with-agent-adversaries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:50
+  text: Clamping feedback values to a bounded range raises but does not prevent manipulation,
+    since the number of maximal ratings needed grows only linearly with existing feedback
+    and each costs only gas.
+  quote: 'The required number grows linearly with: more existing feedback increases the attack
+    cost but does not prevent manipulation, and each additional rating costs only gas.'
+  standalone: The authors analyze an alternative design in which feedback values are bounded,
+    showing an adversary can still move an agent's mean by submitting repeated maximal ratings.
+  claim_type: evidence
+  concept_tags:
+  - reputation-and-sybil-resistance-mechanisms
+  - cost-of-attack-modeling-with-agent-adversaries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:51
+  text: For rating-style tags, the median agent on each chain needs only one additional maximal
+    rating to cross a high rating threshold.
+  quote: At, the median agent on each chain requires only one additional maximal rating to
+    reach the threshold, and – require five or fewer (Figure 16).
+  standalone: Applying their manipulation formula to observed rating-style ERC-8004 feedback
+    on three chains, the authors quantify how few fake ratings are needed to push an agent
+    above a trust threshold.
+  claim_type: evidence
+  concept_tags:
+  - agent-reputation-systems
+  - cost-of-attack-modeling-with-agent-adversaries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:52
+  text: Even with bounded feedback values, most agents can be pushed above a high rating threshold
+    with only a few additional maximal ratings.
+  quote: Thus, even with bounded values, most agents can be pushed above a high rating threshold
+    with only a few additional maximal ratings.
+  standalone: Summarizing their empirical manipulation analysis of ERC-8004 rating-style tags
+    across thresholds, the authors find the vulnerability persists under value clamping.
+  claim_type: evidence
+  concept_tags:
+  - reputation-and-sybil-resistance-mechanisms
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:53
+  text: A feedback record alone does not establish a real interaction, because any account
+    other than the agent's owner or operator can submit feedback without evidence of prior
+    interaction.
+  quote: A feedback record alone does not establish a real interaction between and, because
+    any account other than the agent’s owner or operator can call giveFeedback without evidence
+    of a prior interaction with.
+  standalone: Analyzing groundedness of ERC-8004 reputation data, the authors note the protocol
+    requires no proof that a reviewer ever transacted with the rated agent.
+  claim_type: evidence
+  concept_tags:
+  - proof-of-interaction-for-feedback
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:54
+  text: The optional feedbackURI may reference payment or task proofs, but the protocol neither
+    requires nor authenticates them.
+  quote: An optional feedbackURI may reference payment or task proofs, but the protocol neither
+    requires nor authenticates them.
+  standalone: Describing the evidence fields available in ERC-8004 feedback, the authors note
+    their optional and unverified status.
+  claim_type: background
+  concept_tags:
+  - proof-of-interaction-for-feedback
+  - append-only-and-cryptographically-verifiable-records
+  attribution: other
+  attributed_to: the ERC-8004 protocol specification
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:55
+  text: Most ERC-8004 feedback cannot be independently tied to an economic exchange or protocol-level
+    task execution.
+  quote: Most feedback therefore cannot be independently tied to an economic exchange or protocol-level
+    task execution, leaving little verifiable interaction provenance.
+  standalone: Classifying feedback records by the strongest interaction evidence declared
+    in their off-chain documents, the study found the majority on each chain contain neither
+    payment proof nor task linkage.
+  claim_type: evidence
+  concept_tags:
+  - proof-of-interaction-for-feedback
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:56
+  text: Only a small fraction of Base reviewers have any EIP-3009 USDC transfer history, a
+    necessary condition for USDC-based x402 payment.
+  quote: Only have such payment history, accounting for of feedback.
+  standalone: Independently of self-declared evidence, the authors checked whether Base reviewers
+    ever sent USDC transfers of the type required for x402 payments, finding most had none.
+  claim_type: evidence
+  concept_tags:
+  - proof-of-interaction-for-feedback
+  - machine-to-machine-payments
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:57
+  text: Direct attribution of x402 payment transactions to individual agents is ambiguous
+    in practice, so the study uses a conservative reviewer-level payment-history criterion.
+  quote: Direct attribution of x402 transactions to individual agents is, however, ambiguous
+    in practice (Appendix C.3).
+  standalone: The authors explain why they cannot match each feedback record to a payment
+    between the same reviewer-agent pair, making their evidence-free share a conservative
+    lower bound.
+  claim_type: limitation
+  concept_tags:
+  - attribution-which-agent-acted-under-whose-authority
+  - machine-to-machine-payments
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:58
+  text: Measured from transaction receipts, moving an agent into the top decile of ratings
+    costs trivial amounts of gas on every chain studied.
+  quote: We measure the per-feedback cost from full transaction receipts and show that moving
+    an agent into the top decile costs pocket change on every chain.
+  standalone: Using gas data for reputation feedback transactions on Ethereum, BSC, and Base,
+    the authors price the cost of an atomic reputation manipulation.
+  claim_type: evidence
+  concept_tags:
+  - cost-of-attack-modeling-with-agent-adversaries
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:59
+  text: The median reputation manipulation costs the gas of a single feedback transaction
+    on each chain, and the same record can either inflate a low score or collapse a highly
+    rated agent.
+  quote: 'In fact, the same feedback works in either direction: it can lift a sub-threshold
+    agent into the trusted tier, or, by the breakdown point of Equation 3, collapse a highly
+    rated agent.'
+  standalone: Pricing reputation attacks on deployed ERC-8004 registries, the authors note
+    a single cheap feedback record suffices for either inflation or suppression.
+  claim_type: evidence
+  concept_tags:
+  - cost-of-attack-modeling-with-agent-adversaries
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:60
+  text: On Base the median reputation attack cost is orders of magnitude below the median
+    x402 payment volume received by an agent, so manipulation cost is far below the value
+    at stake.
+  quote: On Base, the cheapest chain on which to mount the attack, the median attack cost
+    is only, yet it can manipulate an agent with a median payment volume larger.
+  standalone: Using settled x402 payments to agent wallets on Base as a proxy for value at
+    stake, the authors compare it with the measured gas cost of manipulating an agent's reputation.
+  claim_type: evidence
+  concept_tags:
+  - cost-of-attack-modeling-with-agent-adversaries
+  - machine-to-machine-payments
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:61
+  text: The self-review restriction applies only to the caller's address and can be trivially
+    circumvented by funding a fresh wallet.
+  quote: However, the restriction applies only to the caller’s address. An operator can trivially
+    circumvent it by funding a fresh wallet and submitting feedback through it.
+  standalone: Analyzing ERC-8004's one enforced on-chain defense against self-promotion, the
+    authors describe how an operator bypasses it with a new address.
+  claim_type: position
+  concept_tags:
+  - sybil-agents-and-synthetic-participation
+  - reputation-and-sybil-resistance-mechanisms
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:62
+  text: The study detects candidate Sybil reviewer groups by building a directed funding graph
+    in which an edge marks the first native-token funder of a reviewer address, clustering
+    reviewers by shared funding root across chains.
+  quote: We construct a directed funding graph in which an edge denotes that address is the
+    first native-token funder of reviewer.
+  standalone: To detect coordinated reputation campaigns in ERC-8004, the authors introduce
+    a shared-first-funder provenance signal for grouping reviewer addresses.
+  claim_type: protocol
+  concept_tags:
+  - reputation-and-sybil-resistance-mechanisms
+  - anomaly-detection-for-agent-behavior
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:63
+  text: The shared-first-funder signal flags Sybil reviewers covering a substantial share
+    of all reviewers on each of the three chains.
+  quote: This signal flags Sybil reviewers covering % of reviewers on Ethereum, % on BSC,
+    and % on Base respectively.
+  standalone: Applying funding-provenance clustering to ERC-8004 reviewers on Ethereum, BSC,
+    and Base, the study quantifies the reviewer coverage of candidate coordinated campaigns.
+  claim_type: evidence
+  concept_tags:
+  - sybil-agents-and-synthetic-participation
+  - reputation-and-sybil-resistance-mechanisms
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:64
+  text: The study observes queue-sweep behavior in which reviewers or provenance-linked groups
+    systematically rate many agents while reusing the same score modes and tag templates.
+  quote: 'Beyond repeatedly targeting a single agent, we observe queue-sweep behavior: reviewers
+    or provenance-linked groups systematically move across many agents while reusing the same
+    score modes and tag templates.'
+  standalone: Examining the feedback behavior of funding-linked reviewer groups in the ERC-8004
+    ecosystem, the authors identify systematic multi-agent rating patterns.
+  claim_type: evidence
+  concept_tags:
+  - sybil-agents-and-synthetic-participation
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:65
+  text: The observed reviewer patterns are more consistent with automated reputation seeding
+    than with independent organic reviews.
+  quote: These signals are more consistent with automated reputation seeding than with independent
+    organic reviews.
+  standalone: Summarizing multi-agent targeting, concentrated score modes, repeated tag templates,
+    and contiguous nonce patterns among provenance-linked ERC-8004 reviewer groups, the authors
+    interpret them as automation.
+  claim_type: evidence
+  concept_tags:
+  - sybil-agents-and-synthetic-participation
+  - anomaly-detection-for-agent-behavior
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:66
+  text: Removing Sybil-flagged feedback mainly causes agents' reputation baselines to disappear
+    entirely rather than shifting their scores.
+  quote: Table 7 shows that the dominant effect of removing Sybil-flagged feedback is not
+    a shift in reputation scores, but the complete disappearance of the reputation baseline
+    itself.
+  standalone: Recomputing each ERC-8004 agent's aggregate reputation after deleting Sybil-flagged
+    feedback, the authors measured the resulting market damage across three chains.
+  claim_type: evidence
+  concept_tags:
+  - agent-reputation-systems
+  - sybil-agents-and-synthetic-participation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:67
+  text: The vast majority of affected agents on BSC and Base retain no valid feedback at all
+    once Sybil-flagged records are removed.
+  quote: The vast majority of affected agents on BSC  and Base  do not retain any valid feedback
+    to recompute their reputations after removal.
+  standalone: In the study's market-damage analysis, most ERC-8004 agents whose feedback included
+    Sybil-flagged records had no remaining non-flagged feedback.
+  claim_type: evidence
+  concept_tags:
+  - sybil-agents-and-synthetic-participation
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:68
+  text: Among mixed-case agents the direction of score shift after removing Sybil-flagged
+    feedback is chain-specific, with inflation on Ethereum and deflation on BSC and Base.
+  quote: 'Among affected agents in mixed cases, the score shift is chain-specific: ETH exhibits
+    a median (mean) inflation of  points after removal, whereas BSC and Base exhibit median
+    (mean) deflation of  and  points respectively.'
+  standalone: For ERC-8004 agents that retained some non-flagged feedback, the authors compared
+    original and recomputed reputation scores across the three chains.
+  claim_type: evidence
+  concept_tags:
+  - agent-reputation-systems
+  - sybil-agents-and-synthetic-participation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:69
+  text: The authors recommend that agent registries specify a single canonical liveness test
+    so all consumers validate identities the same way, and that discovery tooling hide inactive
+    identities and attach no reputation to them.
+  quote: We recommend specifying a single liveness test so that all consumers apply the same
+    validation instead of implementing incompatible heuristics or skipping the check altogether.
+  standalone: Based on finding that most registered ERC-8004 identities are placeholders,
+    the paper recommends a standardized liveness predicate for the identity layer.
+  claim_type: position
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - placeholder-identities-and-identity-activity-gap
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:70
+  text: The authors recommend a Tag Registry associating each feedback tag with a unit, valid
+    range, and direction, enforced on-chain, plus a canonical overall-rating tag on a fixed
+    scale.
+  quote: We recommend a Tag Registry that associates each tag with a unit, valid range, and
+    direction (whether higher/lower is better), with the contract enforcing the declared range.
+  standalone: To address incommensurable reputation values in ERC-8004, the paper proposes
+    typing the value field through a registry of tag semantics.
+  claim_type: position
+  concept_tags:
+  - metric-specification-and-its-gaming-surface
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:71
+  text: The authors recommend that the reputation registry provide a safe aggregator using
+    a median or trimmed mean, clamped values, per-reviewer contribution limits, and weighting
+    by distinct evidence-backed reviewers.
+  quote: 'The Registry should therefore provide a safe aggregator with four properties: (i)
+    Use a median or trimmed mean so no single outlier dominates.'
+  standalone: Because the on-chain getSummary returns a plain mean vulnerable to single extreme
+    values, the paper recommends a bounded-influence aggregation rule.
+  claim_type: position
+  concept_tags:
+  - agent-reputation-systems
+  - reputation-and-sybil-resistance-mechanisms
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:72
+  text: The authors recommend requiring each feedback record to reference a verifiable interaction
+    such as a settled payment or attested task, or at minimum recording whether feedback is
+    evidence-backed.
+  quote: We recommend requiring each feedback record to reference a verifiable interaction,
+    such as a settled x402 payment or an attested task.
+  standalone: Having found most ERC-8004 feedback ungrounded in any verifiable interaction,
+    the paper recommends mandatory interaction evidence for feedback.
+  claim_type: position
+  concept_tags:
+  - proof-of-interaction-for-feedback
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:73
+  text: The authors recommend attaching a cost to feedback that rises with its influence,
+    such as a slashable stake or weighting tied to settled payment volume.
+  quote: The cost of changing a score should grow with the value that the score controls.
+  standalone: Because manipulating an ERC-8004 agent's reputation costs a few cents while
+    the score gates substantial payment volume, the paper recommends stake- or volume-scaled
+    influence costs.
+  claim_type: position
+  concept_tags:
+  - stake-based-trust
+  - cost-of-attack-modeling-with-agent-adversaries
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:74
+  text: The authors recommend that reputation influence be bounded per principal rather than
+    per address, with a reference Sybil filter grouping reviewers by shared funding provenance
+    or attested identity.
+  quote: We recommend that influence be bounded per principal rather than per address.
+  standalone: Having documented widespread Sybil-style reputation manipulation on all three
+    chains, the paper recommends a default protocol-level Sybil defense extending the self-review
+    rule to funding clusters.
+  claim_type: position
+  concept_tags:
+  - reputation-and-sybil-resistance-mechanisms
+  - sybil-agents-and-synthetic-participation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:75
+  text: Some ERC-8004 implementations already restore comparable score scales locally, for
+    example by encoding revenue with declared decimals or clamping feedback values to a fixed
+    range.
+  quote: For instance, the QuantuLabs SDK encodes revenues of $ as value with decimals; the
+    Nuwa fork clamps feedback values to a –.
+  standalone: The paper notes that individual implementations in the ERC-8004 ecosystem have
+    begun typing or bounding feedback values, though not portably across implementations.
+  claim_type: background
+  concept_tags:
+  - agent-reputation-systems
+  - metric-specification-and-its-gaming-surface
+  attribution: other
+  attributed_to: QuantuLabs SDK and the Nuwa fork
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:76
+  text: At least one off-chain aggregator ignores the raw on-chain mean and computes its own
+    reputation score, but only its own consumers benefit.
+  quote: For example, Helixa ignores the raw on-chain mean and computes its own – Cred Score
+    for Base agents (like an aggregator), but only consumers using Helixa benefit.
+  standalone: The paper cites an existing off-chain aggregator over ERC-8004 reputation data
+    as evidence that robust aggregation is being implemented piecemeal rather than at protocol
+    level.
+  claim_type: background
+  concept_tags:
+  - agent-reputation-systems
+  - reputation-and-sybil-resistance-mechanisms
+  attribution: other
+  attributed_to: Helixa
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:77
+  text: Establishing the causal effects of observed reputation manipulation on downstream
+    outcomes is beyond this study's scope.
+  quote: § 7.6 documents score manipulation in the wild, but establishing its causal effects
+    on downstream outcomes is beyond this study’s scope.
+  standalone: The authors limit their claims about in-the-wild Sybil reputation manipulation
+    in ERC-8004 to its existence, not its consequences.
+  claim_type: limitation
+  concept_tags:
+  - agent-reputation-systems
+  - attribution-difficulty-and-contested-causation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:78
+  text: Whether reputation manipulation in agent registries causes financial losses or other
+    harms remains an open question.
+  quote: Future work should investigate whether such manipulation causes financial losses
+    or other harms.
+  standalone: The paper identifies downstream harm from on-chain agent reputation manipulation
+    as unresolved.
+  claim_type: gap
+  concept_tags:
+  - agent-reputation-systems
+  - autonomous-financial-loss-events
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:79
+  text: Implementing and evaluating the paper's proposed identity and reputation layer designs
+    is left to future work.
+  quote: We propose recommendations in § 8, but implementing and evaluating them is beyond
+    this study’s scope.
+  standalone: The authors note that their protocol recommendations for ERC-8004 registries
+    have not been built or tested.
+  claim_type: limitation
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:80
+  text: Developing a standardized identity-liveness check and a reputation mechanism combining
+    typed values, verified interactions, Sybil defenses, and robust aggregation remains open.
+  quote: Future work could develop a standardized identity-liveness check for the identity
+    layer, and build a reputation mechanism combining typed values, verified interactions,
+    Sybil defenses, and robust aggregation.
+  standalone: The paper sets out the design agenda it leaves unaddressed for decentralized
+    agent identity and reputation registries.
+  claim_type: gap
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - reputation-and-sybil-resistance-mechanisms
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2606.26028:81
+  text: How independent validation attestations affect trust and reputation robustness in
+    agent registries is untested and requires coverage of deployed Validation Registries.
+  quote: Future work should extend coverage to other chains and deployed Validation Registries
+    to assess how attestations affect trust and reputation robustness.
+  standalone: Because no mainnet Validation Registry deployment was observed, the paper leaves
+    the effect of the high-assurance validation tier unexamined.
+  claim_type: gap
+  concept_tags:
+  - verification-of-agent-claims-by-other-agents
+  - agent-reputation-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: discussion
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false

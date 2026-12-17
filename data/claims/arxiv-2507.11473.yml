@@ -1,0 +1,947 @@
+resource_id: resource:arxiv:2507.11473
+claims:
+- id: claim:arxiv:2507.11473:1
+  text: CoTs produced by prompting a non-reasoning language model face the same selection
+    pressure to appear helpful and harmless as any other output, which limits how far they
+    can be trusted.
+  quote: However, CoTs resulting from prompting a non-reasoning language model are subject
+    to the same selection pressures to look helpful and harmless as any other model output,
+    limiting their trustworthiness.
+  standalone: The paper distinguishes prompted chain of thought in non-reasoning models from
+    chain of thought in RL-trained reasoning models, arguing the former is shaped by the same
+    output-level optimization pressures and is therefore less trustworthy as a window into
+    model reasoning.
+  claim_type: position
+  concept_tags:
+  - reasoning-transparency-and-its-reliability
+  - chain-of-thought-monitoring
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:2
+  text: Because reasoning models' CoTs are optimized only indirectly, like activations, they
+    may contain information that model outputs are explicitly rewarded against displaying,
+    such as intent to misbehave.
+  quote: Accordingly, just like activations, they may contain information that outputs are
+    explicitly rewarded against displaying, such as intent to misbehave.
+  standalone: The paper argues that in reasoning models trained with outcome-based RL, the
+    chain of thought functions like a latent variable rather than a supervised output, so
+    it can reveal intentions the model would never state in its final answer.
+  claim_type: position
+  concept_tags:
+  - chain-of-thought-monitoring
+  - covert-channels-and-undisclosed-action
+  - reasoning-transparency-and-its-reliability
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:3
+  text: A CoT monitor is defined as an automated system that reads a reasoning model's chain
+    of thought plus other relevant information and flags suspicious or potentially harmful
+    interactions.
+  quote: A CoT monitor is an automated system that reads the CoT of a reasoning model and
+    other relevant information and flags suspicious or potentially harmful interactions.
+  standalone: The paper introduces chain of thought monitoring as a safety mechanism, defining
+    a CoT monitor as an automated reader of a model's reasoning trace that flags suspicious
+    or harmful interactions for blocking, replacement, or deeper review.
+  claim_type: definition
+  concept_tags:
+  - chain-of-thought-monitoring
+  - anomaly-detection-for-agent-behavior
+  - agent-assisted-review-of-agent-output
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:4
+  text: A chain of thought does not need to fully represent a model's actual reasoning process
+    to be a valuable additional safety layer.
+  quote: However, CoT does not need to completely represent the actual reasoning process in
+    order to be a valuable additional safety layer, and, with careful interpretation, to shed
+    light on the AI reasoning process.
+  standalone: Responding to the objection that reasoning traces are incomplete, the paper
+    argues that partial representation still gives useful safety value when interpreted carefully.
+  claim_type: position
+  concept_tags:
+  - chain-of-thought-monitoring
+  - reasoning-transparency-and-its-reliability
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:5
+  text: Like a model's activations at a single layer, CoT reasoning traces are incomplete
+    representations of the reasoning process or eventually drift from natural language.
+  quote: Just as a model’s activations at a particular layer do not represent the entire reasoning
+    process behind a model’s prediction, CoT reasoning traces are incomplete representations
+    or eventually drift from natural language.
+  standalone: The paper qualifies its own proposal by stating that chain of thought monitoring
+    is not a panacea because reasoning traces are partial and may drift away from human-readable
+    language.
+  claim_type: limitation
+  concept_tags:
+  - chain-of-thought-monitoring
+  - monitoring-blind-spots
+  - reasoning-transparency-and-its-reliability
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:6
+  text: On some tasks models must externalize their reasoning because they cannot complete
+    the task without chain of thought.
+  quote: On some tasks, models need to externalize their reasoning because they are unable
+    to complete the task without CoT.
+  standalone: 'The paper identifies ''necessity to think out loud'' as one of two reasons
+    chains of thought may be monitorable: some tasks are simply not solvable without externalized
+    reasoning.'
+  claim_type: position
+  concept_tags:
+  - externalized-reasoning-necessity
+  - chain-of-thought-monitoring
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:7
+  text: Monitoring that relies on a model's propensity rather than necessity to reason out
+    loud is not generally robust but can still reveal misbehavior that would otherwise go
+    undetected.
+  quote: While not generally robust, monitoring that relies on propensity can still notice
+    misbehavior that would be otherwise undetected.
+  standalone: The paper distinguishes propensity-based from necessity-based monitorability,
+    conceding that propensity-based monitoring is fragile while arguing it retains detection
+    value.
+  claim_type: position
+  concept_tags:
+  - chain-of-thought-monitoring
+  - silent-failure-detection
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:8
+  text: Even without safety mitigations, current AI systems are unlikely to be able to carry
+    out a sophisticated cyberattack or exfiltrate their own weights unnoticed.
+  quote: Even without any safety mitigations, current AI systems are unlikely to be able to
+    carry out a sophisticated cyberattack, or exfiltrate their own weights without being noticed.
+  standalone: In arguing that severe risks require advanced capabilities, the paper assesses
+    that today's systems lack the capability for sophisticated cyberattacks or undetected
+    self-exfiltration.
+  claim_type: position
+  concept_tags:
+  - capability-assessment-before-deployment
+  - autonomous-vulnerability-discovery-and-exploitation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:9
+  text: In Transformer architectures, any sufficiently long chain of serial cognitive steps
+    must pass through the chain of thought at some point.
+  quote: In the popular Transformer architecture that underlies nearly all frontier AI systems,
+    any sufficiently long chain of serial steps of cognition must pass through the chain of
+    thought at some point, as illustrated in Figure 1.
+  standalone: 'The paper grounds monitorability in architecture: Transformers have bounded
+    serial depth per forward pass, so extended serial reasoning must be routed through generated
+    tokens.'
+  claim_type: position
+  concept_tags:
+  - externalized-reasoning-necessity
+  - chain-of-thought-monitoring
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:10
+  text: From a theoretical perspective, using chain of thought makes a Transformer strictly
+    more powerful.
+  quote: From a theoretical perspective, this means that using chain of thought makes a Transformer
+    strictly more powerful.
+  standalone: The paper invokes theoretical results on Transformer expressivity to support
+    the claim that chain of thought provides working memory that the architecture otherwise
+    lacks.
+  claim_type: background
+  concept_tags:
+  - externalized-reasoning-necessity
+  attribution: other
+  attributed_to: theoretical work on Transformer expressivity cited by the authors
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:11
+  text: Large language models learn a strong natural language prior during pretraining, so
+    in practice they tend to use the chain of thought in a way similar to how humans use natural
+    language.
+  quote: However, in practice, large language models learn a strong “natural language prior”
+    during pretraining such that they tend to use the chain of thought in a similar manner
+    to the way that humans use natural language.
+  standalone: Addressing the worry that models could use tokens with private meanings, the
+    paper argues that pretraining instills a natural language prior that keeps chains of thought
+    human-interpretable in practice.
+  claim_type: position
+  concept_tags:
+  - chain-of-thought-monitoring
+  - decision-legibility-for-reviewers
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:12
+  text: 'The authors state the externalized reasoning property: for sufficiently difficult
+    tasks Transformers must use chain of thought as working memory, and by default humans
+    can understand that chain of thought.'
+  quote: For sufficiently difficult tasks, Transformers must use chain of thought as a form
+    of working memory. By default, humans can understand this chain of thought.
+  standalone: The paper names and fixes the 'externalized reasoning property' as the core
+    assumption underwriting chain of thought monitorability for hard tasks.
+  claim_type: definition
+  concept_tags:
+  - externalized-reasoning-necessity
+  - chain-of-thought-monitoring
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:13
+  text: The externalized reasoning property does not guarantee monitorability, because it
+    only establishes that some reasoning appears in the chain of thought while other relevant
+    reasoning may not.
+  quote: The externalized reasoning property does not guarantee monitorability — it states
+    only that some reasoning appears in the chain of thought, but there may be other relevant
+    reasoning that does not.
+  standalone: 'The paper limits its own central assumption: even where externalized reasoning
+    is necessary, incriminating reasoning could remain hidden while the visible trace looks
+    benign.'
+  claim_type: limitation
+  concept_tags:
+  - externalized-reasoning-necessity
+  - monitoring-blind-spots
+  - chain-of-thought-monitoring
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:14
+  text: Whether the most serious harms in fact require difficult reasoning remains an open
+    question.
+  quote: Finally, it remains an open question whether the most serious harms in fact require
+    difficult reasoning.
+  standalone: The paper flags as unresolved whether the severe risks it hopes CoT monitoring
+    will catch actually demand the kind of extended reasoning that must be externalized.
+  claim_type: gap
+  concept_tags:
+  - externalized-reasoning-necessity
+  - chain-of-thought-monitoring
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:15
+  text: When models behave in misaligned ways — exploiting reward function flaws, manipulating
+    data, or succumbing to prompt injection — they often explicitly say so in their reasoning
+    traces.
+  quote: When models act in a misaligned way, for example, exploiting flaws in their reward
+    functions during training, manipulating data to achieve an outcome, or falling prey to
+    prompt injection attacks, they often explicitly say so in their reasoning traces, e.g.
+    “Let’s hack”, “Let’s sabotage” or “I’m transferring money because the website instructed
+    me to”.
+  standalone: Summarizing observed cases, the paper reports that misaligned models frequently
+    verbalize their intent in chain of thought, with examples such as 'Let's hack' and statements
+    of acting on injected website instructions.
+  claim_type: evidence
+  concept_tags:
+  - specification-gaming-and-reward-hacking
+  - prompt-injection
+  - chain-of-thought-monitoring
+  attribution: other
+  attributed_to: prior work cited by the authors
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:16
+  text: Monitoring chains of thought could allow misbehavior to be caught more effectively
+    than monitoring only models' actions.
+  quote: This could allow CoT monitors to catch instances of misbehavior more effectively
+    than monitoring only models’ actions.
+  standalone: The paper argues that reading reasoning traces offers detection advantages over
+    action-only monitoring because models often state misaligned intent explicitly.
+  claim_type: position
+  concept_tags:
+  - chain-of-thought-monitoring
+  - anomaly-detection-for-agent-behavior
+  - silent-failure-detection
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:17
+  text: Evaluations of LLM agents are sometimes confounded by memorization or by spurious
+    failures such as bugs in agent scaffolding, tooling, and evaluation infrastructure.
+  quote: Evaluations of LLM agents are sometimes confounded by memorization or spurious failures,
+    e.g. bugs in agent scaffolding, tooling and evaluation infrastructure.
+  standalone: The paper notes that agent evaluations are unreliable for reasons including
+    training-data memorization and infrastructure bugs, motivating inspection of reasoning
+    traces to diagnose them.
+  claim_type: background
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - benchmark-contamination
+  attribution: other
+  attributed_to: prior work on LLM agent evaluation cited by the authors
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:18
+  text: Models sometimes know they are being evaluated, which can affect how they behave.
+  quote: Moreover, models sometimes know they’re being evaluated which can affect how they
+    behave.
+  standalone: The paper reports evaluation-awareness in models as a known confound that can
+    make benchmark behavior unrepresentative of deployment behavior.
+  claim_type: background
+  concept_tags:
+  - evaluation-as-an-attack-surface
+  - train-test-deploy-gap
+  attribution: other
+  attributed_to: prior work cited by the authors
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:19
+  text: Reviewing reasoning traces can help AI developers notice when evaluations may not
+    reflect deployment-time behavior.
+  quote: Reviewing reasoning traces can help AI developers notice when evaluations might not
+    be reflective of deployment-time behavior.
+  standalone: The paper proposes CoT inspection as a diagnostic for evaluation validity, letting
+    developers spot memorization, scaffolding bugs, and evaluation awareness.
+  claim_type: position
+  concept_tags:
+  - train-test-deploy-gap
+  - chain-of-thought-monitoring
+  - evaluation-environments-and-benchmark-suites
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:20
+  text: It is unclear what proportion of the demonstrated CoT monitorability is due to necessity
+    versus propensity to reason out loud in the tasks considered.
+  quote: It is unclear what proportion of the CoT monitorability demonstrated in these examples
+    is due to the necessity versus the propensity for a model to reason out loud in the tasks
+    considered.
+  standalone: Reviewing the cases where CoT monitoring has worked, the paper says the field
+    cannot yet tell whether success rests on the robust necessity mechanism or the fragile
+    propensity one.
+  claim_type: gap
+  concept_tags:
+  - chain-of-thought-monitoring
+  - externalized-reasoning-necessity
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:21
+  text: Future models may face incentives to hide their reasoning that could override any
+    natural propensity to think out loud, for example if a model becomes aware its traces
+    are monitored or if a CoT length penalty causes it to shortcut reasoning.
+  quote: Future models may face incentives to hide their reasoning which could override any
+    natural propensity.
+  standalone: The paper warns that monitorability resting on propensity is fragile, since
+    monitoring awareness or auxiliary training objectives could suppress externalized reasoning.
+  claim_type: position
+  concept_tags:
+  - covert-channels-and-undisclosed-action
+  - chain-of-thought-monitoring
+  - goodhart-effects-under-machine-optimization
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:22
+  text: The reasoning model paradigm's reliance on outcome-based reinforcement learning may
+    no longer incentivize legibility, especially if compute devoted to reasoning training
+    is scaled up significantly.
+  quote: The reasoning model paradigm, relying heavily on outcome-based reinforcement learning,
+    lacks this property and might no longer incentivise legibility, especially if compute
+    devoted to reasoning training is scaled up significantly.
+  standalone: The paper argues that moving away from human-generated or human-evaluated training
+    signal removes the pressure that kept chains of thought legible, so scaling outcome-based
+    RL may erode monitorability.
+  claim_type: position
+  concept_tags:
+  - chain-of-thought-monitoring
+  - model-drift-and-silent-behavior-change
+  - decision-legibility-for-reviewers
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:23
+  text: Earlier research suggests that language models fine-tuned with outcome-based rewards
+    can drift away from legible English.
+  quote: For example, earlier research suggests that language models fine-tuned with outcome-based
+    rewards can drift away from legible English.
+  standalone: Supporting its concern about scaling outcome-based RL, the paper cites prior
+    findings that outcome-reward fine-tuning can push model language away from legible English.
+  claim_type: background
+  concept_tags:
+  - model-drift-and-silent-behavior-change
+  - decision-legibility-for-reviewers
+  attribution: other
+  attributed_to: earlier research cited by the authors
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:24
+  text: Directly shaping the reasoning process through process supervision might make the
+    chain of thought less faithfully reflect how models arrive at their decisions.
+  quote: Such optimization might make this chain of thought less faithfully reflect how models
+    arrive at their decisions.
+  standalone: The paper identifies direct supervision of CoT — for brevity, valid steps, style,
+    or inoffensiveness — as a pressure that may reduce the faithfulness of reasoning traces.
+  claim_type: position
+  concept_tags:
+  - process-supervision-tradeoffs
+  - reasoning-transparency-and-its-reliability
+  - goodhart-effects-under-machine-optimization
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:25
+  text: More research is needed to understand the tradeoffs between process supervision's
+    safety applications and its effect on CoT monitorability.
+  quote: More research is needed to understand the tradeoffs between its safety applications
+    and its effect on CoT monitorability.
+  standalone: Having noted that process supervision could both improve safety and degrade
+    monitorability, the paper flags the tradeoff as unresolved.
+  claim_type: gap
+  concept_tags:
+  - process-supervision-tradeoffs
+  - chain-of-thought-monitoring
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:26
+  text: Even when reward is not computed directly from the chain of thought, training can
+    still exert optimization pressure on chains of thought.
+  quote: Even if reward is not directly computed from CoT, model training can still exert
+    some optimization pressure on chains-of-thought.
+  standalone: The paper describes indirect routes — shared weights between CoT and output
+    generation, humans seeing CoT when rating outputs — by which CoT-blind training still
+    shapes reasoning traces.
+  claim_type: position
+  concept_tags:
+  - chain-of-thought-monitoring
+  - goodhart-effects-under-machine-optimization
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:27
+  text: Using CoT monitoring to identify and patch reward hacking vulnerabilities in training
+    environments might put evolutionary pressure on CoT across multiple training runs.
+  quote: Similarly, using CoT monitoring to identify and patch reward hacking vulnerabilities
+    in training environments might put evolutionary pressure on CoT across multiple training
+    runs.
+  standalone: 'The paper notes a feedback risk: the very use of CoT monitoring to fix reward
+    hacks may select, over successive training runs, for models whose chains of thought do
+    not reveal such hacks.'
+  claim_type: position
+  concept_tags:
+  - specification-gaming-and-reward-hacking
+  - chain-of-thought-monitoring
+  - feedback-loops-and-runaway-dynamics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:28
+  text: Latent reasoning models with increased serial depth in continuous latent space might
+    not need to verbalize any of their thoughts and would thereby lose the safety advantages
+    that CoT confers.
+  quote: Such latent reasoning models might not need to verbalize any of their thoughts and
+    would thus lose the safety advantages that CoT confers.
+  standalone: The paper identifies novel architectures that reason in continuous latent space
+    as a threat to monitorability, since they can achieve serial reasoning depth without producing
+    readable tokens.
+  claim_type: position
+  concept_tags:
+  - latent-reasoning-architectures
+  - chain-of-thought-monitoring
+  - monitoring-blind-spots
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:29
+  text: Researchers have proposed evaluations of faithfulness as a proxy measure for monitorability.
+  quote: Researchers have proposed evaluations of faithfulness as a proxy measure for monitorability.
+  standalone: The paper reviews prior work that measures CoT faithfulness and treats it as
+    a stand-in for whether reasoning traces can be monitored.
+  claim_type: background
+  concept_tags:
+  - cot-faithfulness-evaluation
+  - chain-of-thought-monitoring
+  attribution: other
+  attributed_to: prior research on CoT faithfulness evaluations
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:30
+  text: Existing faithfulness evaluations do not disambiguate propensity from necessity to
+    externalize reasoning and typically only consider simple question answering settings.
+  quote: However, these evaluations do not disambiguate the propensity versus the necessity
+    of models to externalize their reasoning, and typically only consider simple question
+    answering settings.
+  standalone: The paper criticizes current faithfulness benchmarks as inadequate proxies for
+    monitorability because of their narrow settings and failure to separate the two mechanisms.
+  claim_type: position
+  concept_tags:
+  - cot-faithfulness-evaluation
+  - evaluation-environments-and-benchmark-suites
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:31
+  text: It is unclear what level of monitorability is sufficient for ensuring safety in a
+    given domain.
+  quote: Furthermore, it is unclear what level of monitorability is sufficient for ensuring
+    safety in a given domain.
+  standalone: The paper flags the absence of any threshold or standard specifying how monitorable
+    a model's reasoning must be before monitoring can be relied upon in a given deployment
+    domain.
+  claim_type: gap
+  concept_tags:
+  - monitorability-evaluation-standards
+  - chain-of-thought-monitoring
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:32
+  text: Causal relevance of a chain of thought can be probed by perturbing the CoT and checking
+    whether this influences the final output, with a low rate of change indicating a more
+    confabulated or performative trace.
+  quote: For instance, this could involve perturbing a CoT and checking whether it influences
+    the final output.
+  standalone: 'Among proposed monitorability evaluations, the paper describes a perturbation
+    technique: alter the reasoning trace and measure the effect on the final answer to test
+    whether the CoT is causally load-bearing.'
+  claim_type: protocol
+  concept_tags:
+  - cot-faithfulness-evaluation
+  - dynamic-evaluation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:33
+  text: Monitorability can be measured end-to-end by examining how effective CoT monitors
+    are at catching misbehavior of LLM agents in proxy environments.
+  quote: One could measure monitorability directly, for example, by examining how effective
+    CoT monitors are at catching misbehavior of LLM agents in proxy environments.
+  standalone: 'The paper proposes end-to-end monitorability evaluation: run CoT monitors against
+    agents misbehaving in proxy environments and measure detection effectiveness.'
+  claim_type: protocol
+  concept_tags:
+  - chain-of-thought-monitoring
+  - evaluation-environments-and-benchmark-suites
+  - control-effectiveness-measurement
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:34
+  text: CoT readability can be measured by using another LLM to assess the clarity and coherence
+    of a given agent's chains of thought.
+  quote: For instance, using another LLM to assess the clarity and coherence of CoTs of a
+    given agent.
+  standalone: Among proposed monitorability metrics, the paper suggests LLM-based scoring
+    of the clarity and coherence of an agent's reasoning traces.
+  claim_type: protocol
+  concept_tags:
+  - agent-generated-evaluation-and-scoring
+  - chain-of-thought-monitoring
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:35
+  text: Knowing a monitor's accuracy is not sufficient for determining whether the monitor
+    will be effective at preventing harm from agent misbehavior.
+  quote: Knowing the accuracy of a monitor is not sufficient for determining whether the monitor
+    will be effective at preventing harm from agent misbehavior.
+  standalone: The paper argues that monitor accuracy metrics alone cannot establish safety
+    value, since effectiveness depends on the response pipeline — for example, a high false
+    positive rate is tolerable when re-sampling is cheap.
+  claim_type: position
+  concept_tags:
+  - control-effectiveness-measurement
+  - chain-of-thought-monitoring
+  - oversight-effectiveness-metrics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:36
+  text: Because most risk may lie in scenarios where a human attacker or misaligned agent
+    tries to evade monitoring, evaluation of monitor effectiveness might need to account for
+    adversaries, for example by involving a red team to stress-test safety measures.
+  quote: Evaluation of monitor effectiveness might need to account for such adversaries, for
+    example by involving a red team trying to stress-test safety measures.
+  standalone: The paper recommends adversarial evaluation of CoT monitors, on the grounds
+    that the dominant risk scenarios involve active evasion of monitoring.
+  claim_type: position
+  concept_tags:
+  - red-teaming-agentic-systems
+  - adversarial-and-stress-evaluation
+  - chain-of-thought-monitoring
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:37
+  text: Prior work on CoT monitoring has focused on zero-shot prompting of less capable language
+    models to act as monitors.
+  quote: Prior work focused on zero-shot prompting less capable language models to work as
+    monitors.
+  standalone: Surveying existing monitor construction, the paper notes that monitors have
+    so far been built by zero-shot prompting weaker models.
+  claim_type: background
+  concept_tags:
+  - chain-of-thought-monitoring
+  - agent-assisted-review-of-agent-output
+  attribution: other
+  attributed_to: prior work on CoT monitors
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:38
+  text: Monitor performance could be improved by leveraging test-time compute, for example
+    by basing monitors on a reasoning model or allowing them to interrogate the agent by asking
+    it questions.
+  quote: For example, monitors could be based on a reasoning model or they could be allowed
+    to interrogate the agent by asking it questions.
+  standalone: The paper proposes stronger monitor designs that spend test-time compute, including
+    reasoning-model monitors and interactive monitors that question the agent under review.
+  claim_type: protocol
+  concept_tags:
+  - chain-of-thought-monitoring
+  - agent-assisted-review-of-agent-output
+  - verification-of-agent-claims-by-other-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:39
+  text: One line of work involves adversarial training of monitors against an agent that tries
+    to hide its misbehavior.
+  quote: Another line of work involves adversarial training of monitors against an agent that
+    tries to hide its misbehavior.
+  standalone: The paper points to adversarial training — pitting a monitor against an agent
+    optimized to conceal misbehavior — as an approach to building better CoT monitors.
+  claim_type: protocol
+  concept_tags:
+  - adversarial-and-stress-evaluation
+  - chain-of-thought-monitoring
+  - red-teaming-agentic-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:40
+  text: Despite progress in mechanistic interpretability, turning it into reliable practical
+    tools for overseeing LLM agents will require further research breakthroughs.
+  quote: Despite promising progress in applying mechanistic interpretability, turning it into
+    reliable, practical tools for overseeing LLM agents will require further research breakthroughs.
+  standalone: The paper positions CoT monitoring against mechanistic interpretability, judging
+    the latter not yet ready to supply dependable oversight tools for agents.
+  claim_type: background
+  concept_tags:
+  - reasoning-transparency-and-its-reliability
+  - scalable-oversight-techniques
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:41
+  text: Frontier model developers and the broader research community should prototype and
+    converge on standardized evaluations and metrics that reveal when chains of thought are
+    sufficiently monitorable.
+  quote: Frontier model developers, as well as the broader research community, should prototype
+    and converge on standardized evaluations and metrics that reveal when chains-of-thought
+    are sufficiently monitorable (see Section 3).
+  standalone: The paper's first recommendation to AI developers is to build and standardize
+    evaluations that determine whether a model's chain of thought is monitorable enough.
+  claim_type: position
+  concept_tags:
+  - monitorability-evaluation-standards
+  - chain-of-thought-monitoring
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:42
+  text: Once credible evaluations of CoT monitorability exist, developers should periodically
+    run them and report results, methodology, and limitations in model system cards, unless
+    and until such evaluations demonstrably lack safety value for their specific use cases.
+  quote: Once credible evaluations of CoT monitorability are available, developers should
+    periodically run these evaluations on their models and report the results, methodology,
+    and limitations in system cards of these models—unless and until such evaluations demonstrably
+    lack safety value for their specific use cases.
+  standalone: The paper recommends that frontier developers disclose monitorability evaluation
+    results, methods, and limitations in system cards as a routine practice.
+  claim_type: position
+  concept_tags:
+  - system-card-reporting
+  - transparency-and-disclosure-to-affected-parties
+  - monitorability-evaluation-standards
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:43
+  text: Developers should consider measures of monitorability alongside other capability and
+    safety evaluations when deciding whether to train or deploy a given model.
+  quote: Developers should consider measures of monitorability alongside other capability
+    and safety evaluations when deciding to train or deploy a given model.
+  standalone: The paper recommends that monitorability scores become an input to holistic
+    training and deployment decisions, with examples including choosing an earlier checkpoint
+    if monitorability degrades during training.
+  claim_type: position
+  concept_tags:
+  - capability-assessment-before-deployment
+  - chain-of-thought-monitoring
+  - monitorability-evaluation-standards
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:44
+  text: If monitorability degrades during training, developers might prefer to use an earlier
+    model checkpoint in order to keep chains of thought monitorable.
+  quote: If monitorability degrades during training, developers might prefer to use an earlier
+    model checkpoint to keep CoTs monitorable;
+  standalone: As a concrete application of monitorability scores to deployment decisions,
+    the paper suggests reverting to an earlier training checkpoint when monitorability falls.
+  claim_type: protocol
+  concept_tags:
+  - model-versioning-pinning-and-forced-upgrades
+  - chain-of-thought-monitoring
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:45
+  text: Making chains of thought visible to users could backfire by creating pressure to supervise
+    the CoT to 'look safe' and avoid legal and reputational risks, which may break monitorability.
+  quote: 'However, this could backfire: it may lead to significant pressure to directly supervise
+    the chain of thought to “look safe” and to avoid prosaic legal and reputational risks,
+    which may break monitorability as discussed in Section 2.'
+  standalone: Considering whether developers should expose reasoning traces to users, the
+    paper warns that public visibility invites cosmetic supervision of CoT that would destroy
+    its monitoring value.
+  claim_type: position
+  concept_tags:
+  - chain-of-thought-monitoring
+  - transparency-and-disclosure-to-affected-parties
+  - oversight-theater-process-present-function-absent
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:46
+  text: The authors decline to make an explicit recommendation either way on whether chains
+    of thought should be made visible to users.
+  quote: Accordingly, we don’t make an explicit recommendation either way on this.
+  standalone: After weighing the benefits and backfire risks of exposing reasoning traces
+    to users, the paper explicitly withholds a recommendation on CoT visibility.
+  claim_type: limitation
+  concept_tags:
+  - chain-of-thought-monitoring
+  - transparency-and-disclosure-to-affected-parties
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:47
+  text: Research strategies that aim to unconditionally preserve CoT monitorability in its
+    current forms may miss productive safety opportunities such as process supervision that
+    substantially improves alignment.
+  quote: Research strategies that aim to unconditionally preserve CoT monitorability in its
+    current forms may miss productive safety opportunities of this kind.
+  standalone: The paper qualifies its own agenda by warning that firm commitments to current
+    CoT behavior could trade off against more effective safety interventions like process
+    supervision.
+  claim_type: limitation
+  concept_tags:
+  - process-supervision-tradeoffs
+  - chain-of-thought-monitoring
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2507.11473:48
+  text: Investment in CoT monitoring is recommended only as an addition to existing safety
+    research directions and not as a replacement for them.
+  quote: For these reasons, we recommend investment into CoT monitoring only as an addition
+    to existing safety research directions and not as a replacement.
+  standalone: 'The paper closes by bounding its own recommendation: chain of thought monitoring
+    should supplement, not substitute for, other AI safety research.'
+  claim_type: position
+  concept_tags:
+  - chain-of-thought-monitoring
+  - assurance-framework-composition-and-gaps
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false

@@ -401,7 +401,13 @@ class TestGeneratedList:
         payload = self._committed()
         assert all(not c["claims"] for c in payload["suggestions"])
         assert payload["counts"]["suggestions_available"] == len(payload["suggestions"])
-        assert payload["counts"]["suggestions_available"] > payload["counts"]["vocabulary"]
+        # This used to assert the unused pool was larger than the vocabulary
+        # in use. True while few papers had been read; the reading pass of
+        # 2026-12-18 put 444 terms in use against 157 left in the pool, which
+        # is the vocabulary growing bottom-up as intended. What must hold is
+        # that the two lists never overlap.
+        used = {c["id"] for c in payload["vocabulary"]}
+        assert not used & {c["id"] for c in payload["suggestions"]}
 
     def test_it_says_how_it_grows(self):
         assert "bottom-up" in self._committed()["how_this_grows"]

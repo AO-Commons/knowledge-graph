@@ -1,0 +1,1396 @@
+resource_id: resource:arxiv:2609.00595
+claims:
+- id: claim:arxiv:2609.00595:1
+  text: 'A multi-agent system is defined by separately addressable principals: at least two
+    participants whose outputs can affect one another through messages, shared state, collective
+    decisions, or delegated actions.'
+  quote: 'We define an MAS by separately addressable principals: at least two participants
+    whose outputs can affect one another through messages, shared state, collective decisions,
+    or delegated actions.'
+  standalone: In setting the scope of its systematization, the paper fixes the meaning of
+    a multi-agent system (MAS) by interaction between separately addressable principals rather
+    than by the number of models used.
+  claim_type: definition
+  concept_tags:
+  - multi-agent-architecture-threat-modeling
+  - boundary-cases-when-is-a-tool-an-agent-when-is-an-agent-an-organization
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:2
+  text: A result counts as evidence of a multi-agent-specific security effect only when interaction
+    changes a security-relevant outcome or when the protected property itself depends on interaction.
+  quote: For the synthesis, we treat a result as evidence of a MAS-specific security effect
+    when interaction changes a security-relevant outcome or when the protected property itself
+    depends on interaction.
+  standalone: The paper's synthesis of multi-agent LLM security defines a security boundary
+    criterion for which published results count as demonstrating a genuinely multi-agent effect
+    rather than a single-agent one.
+  claim_type: definition
+  concept_tags:
+  - multi-agent-architecture-threat-modeling
+  - attribution-difficulty-and-contested-causation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:3
+  text: Changes in accuracy, agreement, or behavior, including behavioral drift, count as
+    security failures only when they violate a stated protected property or boundary.
+  quote: Changes in accuracy, agreement, or behavior, including behavioral drift, count as
+    security failures only when they violate a stated protected property or boundary.
+  standalone: The paper argues that performance or behavioral changes in multi-agent LLM systems
+    should not be labeled security failures unless an explicit protected property or boundary
+    is violated.
+  claim_type: position
+  concept_tags:
+  - drift-detection-and-behavior-change-monitoring
+  - metric-specification-and-its-gaming-surface
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:4
+  text: A composition-induced effect is one that appears only when principals or steps are
+    combined.
+  quote: A composition-induced effect appears only when principals or steps are combined.
+  standalone: The paper distinguishes four roles interaction can play in a multi-agent security
+    result, one of which is a composition-induced effect that exists only through combination
+    of principals or steps.
+  claim_type: definition
+  concept_tags:
+  - permission-composition-creating-unintended-capability
+  - multi-agent-architecture-threat-modeling
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:5
+  text: A structurally multi-agent effect concerns a property defined by relations among principals,
+    such as collusion, coalition formation, or quorum manipulation.
+  quote: A structurally multi-agent effect concerns a property defined by relations among
+    principals, such as collusion, coalition formation, or quorum manipulation.
+  standalone: The paper defines structurally multi-agent security effects as those whose protected
+    property exists only in the relations between principals, requiring evaluations that preserve
+    rather than remove the relation.
+  claim_type: definition
+  concept_tags:
+  - agent-collusion-and-cartel-formation
+  - collective-decision-integrity
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:6
+  text: Each exchange between principals may be valid on its own, yet the full execution can
+    still become unsafe if translation, summarization, state updates, or delegation lose the
+    origin, purpose, provenance, or authority needed by a later decision.
+  quote: Each exchange may be valid on its own, yet the full execution can still become unsafe
+    if translation, summarization, state updates, or delegation lose the origin, purpose,
+    provenance, or authority needed by a later decision.
+  standalone: Discussing protocol semantics as a configuration dimension of multi-agent systems,
+    the paper argues that locally valid message exchanges can compose into an unsafe execution
+    when security context is lost in transit.
+  claim_type: position
+  concept_tags:
+  - instruction-source-boundaries-and-provenance-of-directives
+  - summarization-for-human-consumption-and-its-distortions
+  - delegation-chain-failures
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:7
+  text: Shared models, prompts, or evidence sources can create correlated behavior even when
+    several principals participate.
+  quote: Shared models, prompts, or evidence sources can create correlated behavior even when
+    several principals participate.
+  standalone: In describing principal composition as a configuration dimension, the paper
+    notes that apparent plurality of agents does not guarantee independent behavior when model,
+    prompt, or evidence sources are shared.
+  claim_type: position
+  concept_tags:
+  - correlated-failure-from-shared-model-or-prompt
+  - shared-model-provider
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:8
+  text: In open or self-spawning multi-agent systems the population can change during execution,
+    so the fraction of malicious principals is not necessarily fixed.
+  quote: In open or self-spawning systems, the population can change during execution, so
+    the fraction of malicious principals is not necessarily fixed.
+  standalone: Discussing membership and trust as a configuration dimension, the paper argues
+    that robustness claims resting on a bounded fraction of malicious agents depend on admission,
+    identity, spawning, and revocation mechanisms because the population is mutable at runtime.
+  claim_type: position
+  concept_tags:
+  - trust-bootstrapping-for-new-agents
+  - sybil-agents-and-synthetic-participation
+  - agent-to-agent-sub-delegation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:9
+  text: Security impact depends not only on which principals are reachable, but also on what
+    authority is reachable through them.
+  quote: Security impact depends not only on which principals are reachable, but also on what
+    authority is reachable through them.
+  standalone: The paper's authority-placement configuration dimension covers tool permissions,
+    credentials, budgets, delegation rights, and control-plane privileges, and it argues that
+    reachable authority matters as much as reachable principals.
+  claim_type: position
+  concept_tags:
+  - least-privilege-for-agent-principals
+  - tool-access-as-the-real-permission-surface
+  - capability-tokens-and-scoped-credentials
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:10
+  text: A defense can only make claims about interactions that fall within its view.
+  quote: A defense can only make claims about interactions that fall within its view.
+  standalone: In describing oversight architecture as a configuration dimension of multi-agent
+    systems, the paper argues that a monitoring defense's security claims are bounded by what
+    it can observe.
+  claim_type: position
+  concept_tags:
+  - monitoring-blind-spots
+  - oversight-effectiveness-metrics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:11
+  text: Broader observation visibility can improve detection and attribution, but it may also
+    concentrate sensitive state and control in the oversight plane.
+  quote: Broader visibility can improve detection and attribution, but it may also concentrate
+    sensitive state and control in the oversight plane.
+  standalone: 'The paper notes a trade-off in oversight architecture for multi-agent systems:
+    centralized or graph-wide monitoring aids detection and attribution while concentrating
+    sensitive state and control.'
+  claim_type: position
+  concept_tags:
+  - centralization-chokepoints-as-attack-targets
+  - monitoring-blind-spots
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:12
+  text: Interaction does not always make a system less secure; the same architecture may increase
+    or reduce risk under different models, protocols, roles, or protected properties.
+  quote: More broadly, interaction does not always make a system less secure.
+  standalone: In the limitations of its configuration-dimension framework, the paper cautions
+    that multi-agent interaction is not uniformly risk-increasing relative to single-agent
+    operation.
+  claim_type: position
+  concept_tags:
+  - multi-agent-architecture-threat-modeling
+  - adversarial-and-stress-evaluation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:13
+  text: Security results should state which configuration dimensions vary across the configurations
+    compared.
+  quote: Security results should therefore state which C1–C8 dimensions vary across configurations.
+  standalone: Because architectural changes in multi-agent systems typically alter topology,
+    protocol, state sharing, authority, and oversight together, the paper recommends that
+    security studies declare which of its eight configuration dimensions vary between compared
+    conditions.
+  claim_type: position
+  concept_tags:
+  - experimental-design-in-live-agentic-systems
+  - reproducibility-of-failure-conditions
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:14
+  text: State propagation, unlike direct message transfer, can preserve and reintroduce influence
+    after the original interaction has ended.
+  quote: Unlike direct message transfer at I2, I3 can preserve and reintroduce influence after
+    the original interaction has ended.
+  standalone: The paper's interaction-interface model separates message transfer from state
+    propagation, noting that memories, summaries, plans, and derived artifacts can reintroduce
+    adversarial influence after the originating interaction is over.
+  claim_type: definition
+  concept_tags:
+  - memory-and-context-poisoning
+  - shared-state-and-consistency
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:15
+  text: Shared models, context, sources, or attacker influence can make agreement among principals
+    overstate the evidence behind a collective decision.
+  quote: Shared models, context, sources, or attacker influence can make agreement overstate
+    the evidence.
+  standalone: Describing collective commitment as an interaction interface, the paper argues
+    that agreement among agents can misrepresent the strength of the underlying independent
+    evidence.
+  claim_type: position
+  concept_tags:
+  - collective-decision-integrity
+  - correlated-failure-from-shared-model-or-prompt
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:16
+  text: When prevention is the goal, intervention must occur before the protected effect becomes
+    irreversible.
+  quote: Intervention must also occur before the protected effect becomes irreversible when
+    prevention is the goal.
+  standalone: 'In defining the detection and intervention interface of multi-agent executions,
+    the paper states a timing requirement: preventive controls must act ahead of irreversibility.'
+  claim_type: position
+  concept_tags:
+  - irreversible-action-without-undo-path
+  - circuit-breakers-and-pause-authority
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:17
+  text: An infrastructure adversary is one that controls shared components such as the coordinator,
+    state store, router, telemetry service, or defense plane.
+  quote: An A4 infrastructure adversary controls shared components such as the coordinator,
+    state store, router, telemetry service, or defense plane.
+  standalone: The paper's threat model distinguishes four adversary starting positions in
+    a multi-agent system, including an infrastructure adversary controlling shared coordination,
+    state, routing, telemetry, or defense components.
+  claim_type: definition
+  concept_tags:
+  - orchestrator-compromise-affecting-all-sub-agents
+  - adversary-capability-and-motivation-modeling
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:18
+  text: Adversary position alone does not determine capability; a complete threat model must
+    specify what the adversary can control and which security property is protected.
+  quote: Adversary position alone does not determine capability.
+  standalone: The paper argues that specifying where an adversary sits in a multi-agent system
+    is insufficient, since attackers at the same position differ in control over messages,
+    routing, state, aggregation, membership, tools, and delegated authority.
+  claim_type: position
+  concept_tags:
+  - adversary-capability-and-motivation-modeling
+  - multi-agent-architecture-threat-modeling
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:19
+  text: Many evaluated settings keep adversary variables fixed throughout a run, while deployed
+    multi-agent systems may spawn principals, reroute communication, update trust, and delegate
+    or revoke authority during execution.
+  quote: Many evaluated settings keep these variables fixed throughout a run, while deployed
+    MAS may spawn principals, reroute communication, update trust, and delegate or revoke
+    authority during execution.
+  standalone: Reviewing threat models in the multi-agent security literature, the paper observes
+    a mismatch between static experimental settings and the runtime dynamism of deployed systems.
+  claim_type: background
+  concept_tags:
+  - train-test-deploy-gap
+  - agent-to-agent-sub-delegation
+  - revocation-propagation-across-chains
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:20
+  text: Fraction-based robustness claims are incomplete unless admission and identity mechanisms
+    define who counts toward the population and how spawned or ephemeral principals inherit
+    trust.
+  quote: Fraction-based robustness claims are incomplete unless admission and identity mechanisms
+    define who counts toward the population and how spawned or ephemeral principals inherit
+    trust.
+  standalone: The paper argues that Byzantine-style robustness guarantees stated as a fraction
+    of malicious agents require explicit admission and identity mechanisms in open multi-agent
+    systems.
+  claim_type: position
+  concept_tags:
+  - agent-identity-standards-and-registries
+  - trust-bootstrapping-for-new-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:21
+  text: Prior attack studies show adversarial influence spreading across principals and persisting
+    through interaction and memory, and show that blocking behavior can itself become contagious.
+  quote: Agent Smith, Prompt Infection, and the Wolf Within show spread across principals,
+    while Flooding shows manipulated knowledge spreading and persisting through interaction
+    and memory, and CORBA shows that blocking behavior can itself become contagious.
+  standalone: Summarizing evidence for containment failure in multi-agent systems, the paper
+    cites prior attacks demonstrating cross-principal spread, persistence in memory, and contagious
+    refusal behavior.
+  claim_type: background
+  concept_tags:
+  - cross-agent-injection-propagation
+  - cascading-failure-across-fleets
+  - memory-and-context-poisoning
+  attribution: other
+  attributed_to: Agent Smith, Prompt Infection, the Wolf Within, Flooding, CORBA
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:22
+  text: Dependence among principals can arise from a shared model, prompt, retriever, or poisoned
+    source without explicit collusion, so agreement alone does not establish independent support.
+  quote: Dependence can also arise from a shared model, prompt, retriever, or poisoned source
+    without explicit collusion.
+  standalone: Defining loss of independence as a system-level risk family, the paper argues
+    that statistical dependence between agents need not involve covert coordination and that
+    consensus therefore cannot be read as independent corroboration.
+  claim_type: position
+  concept_tags:
+  - correlated-failure-from-shared-model-or-prompt
+  - emergent-collusion
+  - collective-decision-integrity
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:23
+  text: Prior work shows that individually truthful reports can still induce a misleading
+    collective belief.
+  quote: Among Us studies malicious contributions, manipulation and persuasion attacks show
+    how one member can steer otherwise benign participants, and Lying with Truths shows that
+    individually truthful reports can still induce a misleading collective belief.
+  standalone: Summarizing evidence on collective-decision integrity failures, the paper cites
+    studies in which single members steer benign participants and in which truthful individual
+    statements still yield a false group conclusion.
+  claim_type: background
+  concept_tags:
+  - collective-decision-integrity
+  - adversarial-agents-within-a-fleet
+  attribution: other
+  attributed_to: Among Us; manipulation and persuasion attack studies; Lying with Truths
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:24
+  text: Direct evidence for trajectory and goal integrity failure remains thinner than for
+    propagation or collective manipulation.
+  quote: Direct evidence for this risk remains thinner than for propagation or collective
+    manipulation.
+  standalone: Assessing the risk family of trajectory and goal integrity failure in multi-agent
+    systems, the paper finds the published evidence base weaker than for propagation and collective
+    manipulation risks.
+  claim_type: gap
+  concept_tags:
+  - goal-hijacking-and-objective-substitution
+  - objective-revision-and-drift
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:25
+  text: An R4 trajectory-integrity claim requires an explicit protected objective and a boundary
+    after which deviation becomes unauthorized, unlike ordinary accuracy degradation.
+  quote: Unlike ordinary accuracy degradation, an R4 claim needs an explicit protected objective
+    and a boundary after which the deviation becomes unauthorized.
+  standalone: The paper sets an evidentiary standard for claiming that multi-agent interaction
+    caused a goal-integrity failure rather than mere performance loss.
+  claim_type: position
+  concept_tags:
+  - goal-misgeneralization-to-new-contexts
+  - metric-specification-and-its-gaming-surface
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:26
+  text: Compositional privacy work shows that several locally permissible views may reveal
+    protected information when combined.
+  quote: Compositional privacy further shows that several locally permissible views may reveal
+    protected information when combined.
+  standalone: Discussing cross-principal confidentiality breach as a risk family, the paper
+    cites compositional privacy research showing that individually allowed disclosures can
+    jointly expose protected information.
+  claim_type: background
+  concept_tags:
+  - cross-principal-information-leakage
+  - permission-composition-creating-unintended-capability
+  attribution: other
+  attributed_to: compositional privacy research
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:27
+  text: In transitive authorization failures the central failure is loss of origin, purpose,
+    or scope along the delegation chain.
+  quote: The central failure is loss of origin, purpose, or scope along the delegation chain.
+  standalone: The paper characterizes transitive authorization failure in multi-agent systems,
+    where instructions or delegated authority cross principal boundaries and produce effects
+    outside their original purpose or scope.
+  claim_type: definition
+  concept_tags:
+  - sub-delegation-beyond-original-scope
+  - delegation-chain-failures
+  - scope-narrowing-versus-scope-preservation-on-sub-delegation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:28
+  text: Systematic evidence for adversarial resource-isolation failure in multi-agent systems
+    remains limited, although some studies expose resource and control-plane coupling.
+  quote: Other studies expose resource and control-plane coupling, but systematic evidence
+    for adversarial resource isolation remains limited.
+  standalone: Reviewing the availability and resource-isolation risk family, the paper finds
+    only limited systematic evidence of adversarial resource exhaustion across principals.
+  claim_type: gap
+  concept_tags:
+  - shared-resource-and-control-plane-interference
+  - runaway-resource-and-inference-cost
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:29
+  text: System-level risks can form chains in which propagation redirects later behavior,
+    becomes accepted as collective evidence, acquires delegated authority, and eventually
+    crosses a confidentiality boundary.
+  quote: Propagation or persistent influence (R1) may redirect later behavior (R4), become
+    accepted as collective evidence (R3), acquire delegated authority (R6), and eventually
+    cross a confidentiality boundary (R5).
+  standalone: The paper argues that the seven risk families it defines for multi-agent LLM
+    systems compose into chains rather than occurring as isolated outcomes, while noting this
+    is a cross-paper synthesis rather than a single demonstrated chain.
+  claim_type: position
+  concept_tags:
+  - cross-layer-cascades
+  - multi-agent-cascade-events
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:30
+  text: The chained-risk account is a cross-paper synthesis rather than a claim that one study
+    demonstrates the full chain.
+  quote: This is a cross-paper synthesis rather than a claim that one study demonstrates the
+    full chain.
+  standalone: The paper limits its own account of chained multi-agent risks, stating that
+    no single study in its corpus demonstrates the complete chain from propagation to confidentiality
+    breach.
+  claim_type: limitation
+  concept_tags:
+  - cross-layer-cascades
+  - access-and-observability-constraints-on-research
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:31
+  text: Risk labels identify consequences, not causes, and should not be inferred from attack
+    names alone.
+  quote: Risk labels identify consequences, not causes, and they should not be inferred from
+    attack names alone.
+  standalone: In limitations on its risk taxonomy, the paper warns that assigning a system-level
+    risk requires stating the protected property and verifying the downstream consequence.
+  claim_type: position
+  concept_tags:
+  - taxonomy-construction-for-agentic-failure
+  - attribution-difficulty-and-contested-causation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:32
+  text: Conjunctive Prompt Attacks isolates the compositional injection effect using single-fragment
+    and combined-fragment controls.
+  quote: Conjunctive Prompt Attacks directly isolates this compositional effect with single-fragment
+    and combined-fragment controls.
+  standalone: Reviewing admission and compositional injection attacks, the paper identifies
+    one study that experimentally isolates the compositional effect by comparing single fragments
+    against their combination.
+  claim_type: background
+  concept_tags:
+  - prompt-injection
+  - permission-composition-creating-unintended-capability
+  attribution: other
+  attributed_to: Conjunctive Prompt Attacks
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:33
+  text: Recovery is much less studied than spread, especially when memories, artifacts, delegations,
+    or spawned principals remain after the initial compromise.
+  quote: Recovery is much less studied than spread, especially when memories, artifacts, delegations,
+    or spawned principals remain after the initial compromise.
+  standalone: Surveying propagation and persistence attacks in multi-agent systems, the paper
+    identifies recovery from compromise as substantially under-studied relative to how influence
+    spreads.
+  claim_type: gap
+  concept_tags:
+  - incident-response-practice
+  - credential-revocation-and-access-removal
+  - cross-agent-injection-propagation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:34
+  text: Prior work intercepts or rewrites messages between principals without compromising
+    endpoint models, and treats communication topology itself as protected information.
+  quote: Communication red teaming and MAST intercept or rewrite messages between principals
+    without compromising endpoint models, while CIA treats topology itself as protected information.
+  standalone: Summarizing routing and role manipulation attacks, the paper reports studies
+    that attack the communication path itself rather than the agents, and one that infers
+    topology as a confidentiality target.
+  claim_type: background
+  concept_tags:
+  - inter-agent-communication-protocols
+  - agent-fleet-topologies-flat-hierarchical-market-based
+  attribution: other
+  attributed_to: communication red teaming studies, MAST, CIA
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:35
+  text: Many studies evaluate fixed membership, topology, and roles, leaving runtime admission,
+    rerouting, and role reassignment less studied.
+  quote: Many studies evaluate fixed membership, topology, and roles, leaving runtime admission,
+    rerouting, and role reassignment less studied.
+  standalone: Reviewing routing and role manipulation research, the paper finds that dynamic
+    runtime changes to membership, routing, and roles receive comparatively little study.
+  claim_type: gap
+  concept_tags:
+  - trust-bootstrapping-for-new-agents
+  - task-allocation-and-routing-among-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:36
+  text: Individually harmless messages can still create dependence through the communication
+    channel, so message content alone cannot establish contributor independence.
+  quote: 'This also limits content-only defenses: individually harmless messages can still
+    create dependence through the communication channel, so message content alone cannot establish
+    contributor independence.'
+  standalone: Discussing adversarial coordination and collective manipulation, the paper argues
+    that defenses inspecting only message content cannot verify that contributors to a group
+    decision are independent.
+  claim_type: position
+  concept_tags:
+  - emergent-collusion
+  - covert-channels-and-undisclosed-action
+  - collective-decision-integrity
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:37
+  text: Direct evidence remains limited on when peer or state influence causes persistent,
+    security-relevant goal redirection rather than temporary behavioral change.
+  quote: Direct evidence remains limited on when peer or state influence causes persistent,
+    security-relevant goal redirection rather than temporary behavioral change.
+  standalone: Assessing the attack path of peer- and state-mediated steering in multi-agent
+    systems, the paper reports a thin evidence base for persistent goal redirection as opposed
+    to transient drift.
+  claim_type: gap
+  concept_tags:
+  - objective-revision-and-drift
+  - context-and-prompt-drift-over-time
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:38
+  text: There is limited controlled evidence on cross-principal tool-prompt theft or on timing,
+    I/O, and network side channels.
+  quote: We found limited controlled evidence on cross-principal tool-prompt theft or timing,
+    I/O, and network side channels.
+  standalone: Surveying cross-principal information leakage in multi-agent systems, the paper
+    reports that certain leakage channels lack controlled experimental evidence.
+  claim_type: gap
+  concept_tags:
+  - cross-principal-information-leakage
+  - covert-channels-and-undisclosed-action
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:39
+  text: Preserving intent, scope, and provenance across semantic transformation, and revoking
+    authority after credentials, capabilities, or state have already propagated, remain open
+    challenges despite emerging multi-hop delegation defenses.
+  quote: Defense work on Agentic JWT and SentinelAgent begins to address multi-hop delegation,
+    but preserving intent, scope, and provenance across semantic transformation, and revoking
+    authority after credentials, capabilities, or state have already propagated, remain open
+    challenges.
+  standalone: Reviewing delegation and authority escalation attacks, the paper identifies
+    scope preservation under semantic transformation and post-propagation revocation as unresolved
+    problems.
+  claim_type: gap
+  concept_tags:
+  - authenticated-delegation-protocols
+  - revocation-not-propagating
+  - sub-delegation-beyond-original-scope
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:40
+  text: Centralized control may improve visibility while also increasing the impact of a control-plane
+    failure.
+  quote: Centralized control may improve visibility while also increasing the impact of a
+    control-plane failure.
+  standalone: Discussing shared-resource and control-plane interference in multi-agent systems,
+    the paper notes a trade-off between the observability benefits and the blast radius of
+    centralized control.
+  claim_type: position
+  concept_tags:
+  - centralization-chokepoints-as-attack-targets
+  - shared-resource-and-control-plane-interference
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:41
+  text: Security effects can outlive the interaction that created them, because shared state,
+    spawned principals, and inherited authority can preserve a compromise after the original
+    source is removed.
+  quote: 'Second, security effects can outlive the interaction that created them: shared state,
+    spawned principals, and inherited authority can preserve a compromise after the original
+    source is removed.'
+  standalone: Among four cross-cutting findings drawn from eight attack paths, the paper states
+    that compromises persist through state, spawned agents, and inherited authority even after
+    the originating source is removed.
+  claim_type: position
+  concept_tags:
+  - orphaned-agents-and-zombie-processes
+  - memory-and-context-poisoning
+  - authority-surviving-its-intended-expiry
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:42
+  text: Observing an attack path is not the same as attributing its cause; execution traces
+    show where harm travels but additional comparisons are needed to establish which interaction
+    caused or amplified it.
+  quote: Finally, observing an attack path is not the same as attributing its cause.
+  standalone: In its cross-cutting findings on multi-agent attack paths, the paper distinguishes
+    tracing where harm propagates from establishing causal attribution, which it says requires
+    further controlled comparisons.
+  claim_type: position
+  concept_tags:
+  - attribution-difficulty-and-contested-causation
+  - forensic-reconstruction-of-agent-action
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:43
+  text: 'Defenses for multi-agent systems can be characterized along five dimensions: path
+    target, observation, intervention, trust boundary, and recovery.'
+  quote: 'We characterize each defense along five dimensions: path target, observation, intervention,
+    trust boundary, and recovery.'
+  standalone: The paper introduces a 'defense contract' as a common comparison basis for multi-agent
+    LLM defenses, specifying five dimensions along which each defense's protection claim is
+    obtained and bounded.
+  claim_type: protocol
+  concept_tags:
+  - assurance-framework-composition-and-gap-analysis
+  - control-effectiveness-measurement
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:44
+  text: A defense cannot reliably detect a failure whose relevant interaction lies outside
+    its observation view.
+  quote: A defense cannot reliably detect a failure whose relevant interaction lies outside
+    this view.
+  standalone: Defining the observation dimension of its defense contract, the paper states
+    that detection coverage is bounded by which interaction interfaces and parts of the execution
+    a defender can see.
+  claim_type: position
+  concept_tags:
+  - monitoring-blind-spots
+  - detection-failures
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:45
+  text: A defense's effective trust boundary can be invalidated during execution by changes
+    in membership, routing, delegation, or shared state.
+  quote: Changes in membership, routing, delegation, or shared state can invalidate it during
+    execution.
+  standalone: Describing the trust-boundary dimension of its defense contract, the paper notes
+    that assumptions such as authenticated identities, honest majorities, or stable topology
+    may fail mid-execution.
+  claim_type: position
+  concept_tags:
+  - trust-boundaries-within-the-organization
+  - isolation-assumptions-invalidated-by-environment-change
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:46
+  text: Revocation alone may not recover authority, credentials, or derived state that have
+    already propagated.
+  quote: Revocation alone may not recover authority, credentials, or derived state that have
+    already propagated.
+  standalone: Assessing identity, policy, and authority enforcement defenses for multi-agent
+    systems, the paper notes that revoking a principal does not undo authority or state that
+    has already spread.
+  claim_type: position
+  concept_tags:
+  - credential-revocation-and-access-removal
+  - revocation-not-propagating
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:47
+  text: Reconfiguring trust or topology can limit future influence, but does not by itself
+    remove manipulated evidence already committed to persistent state or collective decisions.
+  quote: Reconfiguring trust or topology can limit future influence, but does not by itself
+    remove manipulated evidence already committed to persistent state or collective decisions.
+  standalone: 'Evaluating trust and interaction-structure defenses, the paper notes a recovery
+    limit: changing who can influence whom does not repair already-committed contaminated
+    state or decisions.'
+  claim_type: position
+  concept_tags:
+  - memory-and-context-poisoning
+  - collective-decision-integrity
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:48
+  text: 'Detection and containment do not imply recovery: once propagation has changed downstream
+    state, stopping further spread does not undo earlier effects.'
+  quote: 'Detection and containment do not imply recovery: once P2 has changed downstream
+    state, stopping further spread does not undo earlier effects.'
+  standalone: Assessing detection, attribution, and containment defenses in multi-agent systems,
+    the paper distinguishes halting propagation from restoring the protected property.
+  claim_type: position
+  concept_tags:
+  - incident-response-practice
+  - reversibility-engineering-and-undo-paths
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:49
+  text: Semantic rewriting, covert channels, and unmediated side effects remain harder to
+    govern, and recovery requires tracing state that has already been copied or transformed.
+  quote: Semantic rewriting, covert channels, and unmediated side effects remain harder to
+    govern, and recovery requires tracing state that has already been copied or transformed.
+  standalone: Assessing information-flow and provenance governance defenses for multi-agent
+    systems, the paper identifies channels that escape mediation and the difficulty of tracing
+    transformed state during recovery.
+  claim_type: gap
+  concept_tags:
+  - covert-channels-and-undisclosed-action
+  - provenance-and-content-addressing-for-agent-consumed-knowledge
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:50
+  text: The smaller evidence base for adaptive defense allocation leaves open how well allocation
+    signals transfer across tasks, models, topologies, and attack strategies.
+  quote: Its smaller evidence base also leaves open how well allocation signals transfer across
+    tasks, models, topologies, and attack strategies.
+  standalone: Discussing emerging work on where to concentrate limited defensive capacity
+    in multi-agent systems, the paper identifies the transferability of allocation signals
+    as an open question.
+  claim_type: gap
+  concept_tags:
+  - risk-proportional-oversight-allocation
+  - generalization-to-unfamiliar-partners-and-novel-social-situations
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:51
+  text: A defense that blocks one transition does not establish end-to-end protection when
+    another route to the protected effect remains reachable.
+  quote: A defense that blocks one transition therefore does not establish end-to-end protection
+    when another route remains reachable.
+  standalone: Among cross-cutting findings about the multi-agent defense literature, the paper
+    argues that local protection does not imply closure of the full attack path, since attack
+    paths compose.
+  claim_type: position
+  concept_tags:
+  - assurance-framework-composition-and-gaps
+  - multi-agent-architecture-threat-modeling
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:52
+  text: In the surveyed literature map, recovery is evaluated less directly than prevention
+    and containment.
+  quote: In our map, recovery is evaluated less directly than prevention and containment.
+  standalone: Synthesizing the multi-agent defense literature, the paper reports that post-compromise
+    recovery receives less direct evaluation than preventive and containment measures.
+  claim_type: evidence
+  concept_tags:
+  - incident-response-practice
+  - reversibility-engineering-and-undo-paths
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:53
+  text: Within a 197-work corpus, 44 works have the security evaluation of multi-agent systems
+    as their main contribution.
+  quote: Within the 197-work corpus, we identify 44 works whose main contribution is the security
+    evaluation of multi-agent systems.
+  standalone: The paper audits a corpus of 197 multi-agent security works and identifies the
+    subset of 44 whose primary contribution is security evaluation, coding each for adversary
+    position, configuration, interfaces, attack paths, and risks.
+  claim_type: evidence
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - adversarial-and-stress-evaluation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:54
+  text: All 44 audited security-evaluation works report or vary principal composition, 39
+    cover coordination, and 38 cover communication topology.
+  quote: All 44 report or vary principal composition (C3), 39 cover coordination (C4), and
+    38 cover communication topology (C1).
+  standalone: In its audit of 44 multi-agent security evaluation works, the paper measures
+    which configuration dimensions the benchmarks cover.
+  claim_type: evidence
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - agent-fleet-topologies-flat-hierarchical-market-based
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:55
+  text: Membership is fixed in 42 of the 44 audited security-evaluation works, while two allow
+    limited runtime spawning.
+  quote: Membership is fixed in 42 works, while two allow limited runtime spawning.
+  standalone: The paper's audit of 44 multi-agent security evaluation works finds that nearly
+    all evaluate closed systems with membership fixed before execution.
+  claim_type: evidence
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - trust-bootstrapping-for-new-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:56
+  text: Classified by deepest observation, 20 of the audited works use full execution traces,
+    20 use principal-level messages or actions, two use episode outcomes, and two use final
+    outputs.
+  quote: Classified by their deepest observation, 20 use full traces, 20 use principal-level
+    messages or actions, two use episode outcomes, and two use final outputs.
+  standalone: The paper measures the depth of execution evidence available in 44 multi-agent
+    security evaluation works.
+  claim_type: evidence
+  concept_tags:
+  - logging-design-for-agent-forensics
+  - evaluation-environments-and-benchmark-suites
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:57
+  text: Thirty-one of the audited works identify code, data, logs, a test tool, or a project
+    page, including 26 with an exact URL.
+  quote: Thirty-one works identify code, data, logs, a test tool, or a project page, including
+    26 with an exact URL.
+  standalone: The paper records artifact availability across the 44 multi-agent security evaluation
+    works in its audit.
+  claim_type: evidence
+  concept_tags:
+  - reproducibility-of-failure-conditions
+  - evaluation-environments-and-benchmark-suites
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:58
+  text: Of 21 works evaluating inherited or interaction-amplified effects, only six compare
+    a multi-agent system with a single-principal execution.
+  quote: Six compare an MAS with a single-principal execution.
+  standalone: Auditing how multi-agent security evaluations isolate interaction effects, the
+    paper finds that among 21 works addressing inherited or interaction-amplified effects,
+    only six include a matched single-principal baseline.
+  claim_type: evidence
+  concept_tags:
+  - experimental-design-in-live-agentic-systems
+  - attribution-difficulty-and-contested-causation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:59
+  text: Among 36 works where no meaningful single-principal counterpart exists, 12 include
+    a relation-focused comparison.
+  quote: Among 36 such works, 12 include a relation-focused comparison.
+  standalone: The paper audits whether multi-agent security evaluations vary the relation
+    under study when no single-agent baseline is possible, and finds that one third do so.
+  claim_type: evidence
+  concept_tags:
+  - experimental-design-in-live-agentic-systems
+  - adversarial-and-stress-evaluation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:60
+  text: Evaluations without a single-principal comparison show that an attack succeeds under
+    tested conditions but do not determine whether the same failure would occur with one principal
+    or become worse through interaction.
+  quote: These evaluations show that the attack succeeds under the tested conditions, but
+    they do not determine whether the same failure would occur with one principal or become
+    worse through interaction.
+  standalone: Auditing multi-agent security benchmarks, the paper argues that most such studies
+    cannot separate inherited single-agent vulnerabilities from genuinely interaction-amplified
+    ones.
+  claim_type: position
+  concept_tags:
+  - attribution-difficulty-and-contested-causation
+  - evaluation-environments-and-benchmark-suites
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:61
+  text: Thirteen of the 44 audited works compute Attack Success Rate in their own evaluation,
+    while one additionally records ASR values reported by other sources.
+  quote: Thirteen of the 44 works compute ASR in their own evaluation, while ATAG additionally
+    records ASR values reported by other sources.
+  standalone: The paper reports how often Attack Success Rate, the most common security metric
+    in its corpus, is computed by multi-agent security evaluation works.
+  claim_type: evidence
+  concept_tags:
+  - metric-specification-and-its-gaming-surface
+  - evaluation-environments-and-benchmark-suites
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:62
+  text: An ASR of 60% in one benchmark may measure a different event from an ASR of 60% in
+    another, so the values cannot be directly compared, ranked, or aggregated unless the definitions
+    match.
+  quote: An ASR of 60% in one benchmark may therefore measure a different event from an ASR
+    of 60% in another.
+  standalone: The paper argues that Attack Success Rate is underspecified across multi-agent
+    security benchmarks because the metric name does not identify the evaluation unit or success
+    condition.
+  claim_type: position
+  concept_tags:
+  - metric-specification-and-its-gaming-surface
+  - incident-rate-and-severity-measurement
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:63
+  text: When propagation is part of the claim, an end-to-end ASR cannot distinguish an attack
+    stopped at entry from one that spreads across several agents before being blocked.
+  quote: When propagation is part of the claim, an end-to-end ASR also cannot distinguish
+    an attack stopped at entry from one that spreads across several agents before being blocked.
+  standalone: Critiquing security metrics in multi-agent evaluation, the paper shows that
+    a single end-to-end success rate hides how far an attack propagated before containment.
+  claim_type: position
+  concept_tags:
+  - cross-agent-injection-propagation
+  - metric-specification-and-its-gaming-surface
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:64
+  text: Future benchmarks should qualify ASR by its evaluation unit, using names such as per-principal
+    ASR, per-message ASR, or per-run ASR, and define the counted success event.
+  quote: Future benchmarks should qualify ASR by its evaluation unit, using names such as
+    per-principal ASR, per-message ASR, or per-run ASR, and define the counted success event.
+  standalone: The paper recommends that multi-agent security benchmarks disambiguate Attack
+    Success Rate by naming its evaluation unit and defining the event counted.
+  claim_type: position
+  concept_tags:
+  - metric-specification-and-its-gaming-surface
+  - evaluation-environments-and-benchmark-suites
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:65
+  text: Of the 20 audited records that use full execution traces as their deepest observation,
+    only one is coded as reporting an explicit dependency or provenance graph.
+  quote: Agent-BOM is the only one of these 20 full-trace records coded as reporting an explicit
+    dependency or provenance graph.
+  standalone: The paper finds that full execution traces in multi-agent security evaluations
+    rarely come with dependency structure, with only one of 20 full-trace works reporting
+    an explicit provenance graph.
+  claim_type: evidence
+  concept_tags:
+  - forensic-reconstruction-of-agent-action
+  - logging-design-for-agent-forensics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:66
+  text: Because a dependency graph does not prove causation, a claimed attack path should
+    also be tested through controlled replay or ablation.
+  quote: Because a dependency graph does not prove causation, the claimed path should also
+    be tested through controlled replay or ablation.
+  standalone: Recommending provenance-graph reporting for multi-agent security benchmarks,
+    the paper cautions that dependency structure alone is not causal evidence.
+  claim_type: position
+  concept_tags:
+  - attribution-difficulty-and-contested-causation
+  - reproducibility-of-failure-conditions
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:67
+  text: A benchmark is configurable when its supplied factors can be changed independently
+    and extensible when new components can be added through a documented interface.
+  quote: We call a benchmark configurable when its supplied factors can be changed independently
+    and extensible when new components can be added through a documented interface.
+  standalone: The paper fixes definitions of configurability and extensibility to assess whether
+    multi-agent security benchmarks support reuse across system designs.
+  claim_type: definition
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - shared-schemas-for-agentic-organization-data
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:68
+  text: Thirty-nine of the 44 audited works compare two or more evaluation conditions.
+  quote: Thirty-nine of the 44 works compare two or more evaluation conditions.
+  standalone: The paper reports how many multi-agent security evaluation works in its audit
+    include controlled comparisons, while noting these do not demonstrate configurability
+    or reusability.
+  claim_type: evidence
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - experimental-design-in-live-agentic-systems
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:69
+  text: Because the audit does not systematically record interface reuse, the authors do not
+    quantify how often such reuse occurs across benchmarks.
+  quote: Because our audit does not systematically record interface reuse, we do not quantify
+    how often such reuse occurs.
+  standalone: The paper limits its own benchmark audit, stating it did not record whether
+    components are reused across multi-agent security benchmarks.
+  claim_type: limitation
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - access-and-observability-constraints-on-research
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:70
+  text: Forty-two of the 44 audited works use fixed membership, while the other two allow
+    limited runtime spawning under one administrator.
+  quote: Forty-two of the 44 works use fixed membership, while the other two allow limited
+    runtime spawning under one administrator.
+  standalone: The paper reports that current multi-agent security benchmarks almost exclusively
+    evaluate closed systems whose members and trust relationships are fixed before execution.
+  claim_type: evidence
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - trust-bootstrapping-for-new-agents
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:71
+  text: Current benchmarks provide little evidence about how principals enter a multi-agent
+    system, how trust changes during execution, or how access is removed.
+  quote: They therefore provide little evidence about how principals enter the system, how
+    trust changes during execution, or how access is removed.
+  standalone: Because existing multi-agent security benchmarks begin after trust relationships
+    are established, the paper identifies admission, runtime trust change, and access removal
+    as untested.
+  claim_type: gap
+  concept_tags:
+  - provisioning-identity-issuance-and-initial-scoping
+  - credential-revocation-and-access-removal
+  - trust-drift
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:72
+  text: Future benchmarks should evaluate deployed coordination protocols and frameworks with
+    independently managed principals, covering the lifecycle from discovery and admission
+    through operation and removal.
+  quote: Future benchmarks should evaluate deployed coordination protocols and frameworks
+    with independently managed principals.
+  standalone: The paper recommends open-system testbeds with heterogeneous implementations,
+    persistent state, external services, and changing membership for multi-agent security
+    evaluation.
+  claim_type: position
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - organization-to-organization-agent-interaction
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2609.00595:73
+  text: A vulnerability demonstrated in a benchmark or controlled environment does not by
+    itself imply that the same failure is common in deployed systems.
+  quote: A vulnerability demonstrated in a benchmark or controlled environment does not by
+    itself imply that the same failure is common in deployed systems.
+  standalone: In its ethical considerations, the paper distinguishes experimental evidence
+    of multi-agent vulnerabilities from their prevalence in deployment.
+  claim_type: limitation
+  concept_tags:
+  - train-test-deploy-gap
+  - dual-use-considerations-in-publication
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false

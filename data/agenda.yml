@@ -102,6 +102,13 @@ streams:
               A person cannot hold real authority over an agent whose aims
               they cannot establish. The question's paper finds a deploying
               firm acting in good faith with no instrument for doing so.
+          - question: question:can-the-overseer-oversee
+            because: >-
+              The same question. The question's paper says governance frameworks
+              specify what overseers must be able to do and say little about
+              whether a person can meet that at each decision point, and a
+              second paper expects human graders to keep up less well as agent
+              output grows more complex.
       - id: problem:slowing-the-transfer
         text: >-
           Which designs slow the transfer of authority to agents that
@@ -159,6 +166,13 @@ streams:
               Once such a harm is found, the question's paper says it may have
               no single agent cause, so detecting it and attributing it are
               separate problems.
+          - question: question:detecting-covert-channels
+            because: >-
+              Steganographic collusion is coordination hidden in messages that
+              each look benign, which is why the question's auditor works across
+              many transcripts; its paper says low-rate steganography and
+              sparse-sample deployments, where no sample reveals enough, remain
+              open.
       - id: problem:failure-as-equilibrium
         text: >-
           When are miscoordination, conflict and collusion equilibrium
@@ -193,10 +207,25 @@ streams:
         text: >-
           How should decisions be divided between agents and people when
           review capacity, error costs and urgency differ across them?
+        questions:
+          - question: question:can-the-overseer-oversee
+            because: >-
+              Dividing decisions by review capacity needs that capacity known
+              per decision. The question's paper says frameworks do not ask
+              whether overseers can meet their requirements at each decision
+              point.
       - id: problem:admitting-and-replacing-agents
         text: >-
           How does the way an AO admits, briefs, evaluates and replaces agents
           shape what it does given that any agent can be copied or reset?
+        questions:
+          - question: question:membership-that-changes-at-runtime
+            because: >-
+              The question's paper finds that security studies and benchmarks
+              mostly fix membership and roles in advance, and say little about
+              how members are admitted, re-trusted and removed while the system
+              runs — the part of this problem the security literature has not
+              measured.
       - id: problem:faithful-delegation
         text: >-
           How far does a chain of delegation drift from the mandate that
@@ -332,6 +361,13 @@ streams:
         text: >-
           What must a shared record of AO activity contain for organizations
           to be compared across operators and audited by third parties?
+        questions:
+          - question: question:correcting-a-shared-incident-record
+            because: >-
+              A shared record that third parties audit needs a way for those it
+              names to correct it. The question's paper built a public registry
+              of agent incidents and had not yet made its employer-independent
+              correction process operational.
       - id: problem:opening-traces-safely
         text: >-
           How can traces be opened to research and audit without exposing the
@@ -361,6 +397,14 @@ streams:
         text: >-
           How often does each multi-agent failure occur in deployed AOs and
           how does its rate depend on configuration and on what is at stake?
+        questions:
+          - question: question:persistent-goal-redirection
+            because: >-
+              The question's paper finds the direct evidence for goal-integrity
+              failure thinner than for other multi-agent failure families, and
+              cannot yet say when peer influence produces a lasting change of
+              goal rather than a passing one — so this failure's rate is not
+              known.
       - id: problem:configurations-open-to-attack
         text: >-
           Which choices of roles, topology and memory leave organizations of
@@ -387,6 +431,14 @@ streams:
               The question's paper is the case this problem describes:
               individually aligned agents, misaligned organization, and
               untested mitigations at the organizational level.
+          - question: question:when-a-safety-case-is-enough
+            because: >-
+              The question's papers find safety cases for single systems, and
+              for one model monitoring another, resting on thresholds and
+              parameters nobody can yet set; one defines its unit as a
+              macrosystem of models, software and people. A safety case for an
+              organization inherits those gaps before facing the composition
+              problem this one adds.
       - id: problem:pausing-and-winding-down
         text: >-
           How can an AO be paused or wound down without cascading harm to the
@@ -419,6 +471,14 @@ streams:
               Either rule needs a party that persists to answer. The question
               reports that assigning accountability under fragmented identity
               has resisted long legal effort.
+          - question: question:dividing-blame-among-parties
+            because: >-
+              Choosing between liability that follows real authority and
+              liability that falls on owners is choosing how to divide blame
+              among the parties behind an agent. One of the question's papers
+              cannot say whether a requester or an agent's creator answers for a
+              harm; the other says a formal division depends on inputs nobody
+              has chosen.
       - id: problem:judgment-proof-shells
         text: >-
           How can AOs be kept from operating as judgment-proof shells without
@@ -434,6 +494,12 @@ streams:
               The same problem: the question's papers find identity and
               reputation open, and one will not propose its provenance
               mechanism until identities are traceable.
+          - question: question:trusting-a-registry-reputation
+            because: >-
+              The question's paper studies a deployed agent registry and finds
+              its reputation layer manipulable, with a liveness check, Sybil
+              defenses and verified interactions still to be built. Part of what
+              such a registry must record, studied on one that exists.
       - id: problem:law-markets-norms-or-code
         text: >-
           Which conduct of AOs should law govern directly, and which is better
@@ -448,6 +514,13 @@ streams:
               A power to pause that the agents can route around is authority
               without ability; the question's paper models exactly that
               mismatch, in both directions, as something to check for.
+          - question: question:recovering-from-spread-compromise
+            because: >-
+              A power to repair an AO needs the AO to be repairable. The
+              question's paper finds recovery after compromise much less studied
+              than spread, especially when memories, delegations or spawned
+              principals remain — the technical half of this problem, not its
+              governance half.
 
   - id: stream:work-rights-legitimacy-and-distribution
     name: Work, rights, legitimacy & distribution
@@ -464,11 +537,28 @@ streams:
           Do AOs complement or replace human labor and does the narrowing of
           skill gaps seen when AI assists workers survive when agents direct
           them?
+        questions:
+          - question: question:what-a-benchmark-cannot-reach
+            because: >-
+              Whether agents complement or replace work is measured on tasks,
+              and the Remote Labor Index paper says parity on component tasks
+              shows potential to augment workers without measuring whether
+              agents can carry a whole project end to end. That is the gap
+              between a benchmark and this problem's question.
       - id: problem:rights-under-machine-authority
         text: >-
           What rights do people need when they work for, buy from or are
           harmed by an AO and how can those rights be enforced without its
           cooperation?
+        questions:
+          - question: question:dividing-blame-among-parties
+            because: >-
+              A right against harm is enforced against somebody. The question's
+              field study leaves open whether the requester or the builder
+              answers for an agent's disclosure of a person's sensitive data,
+              which is the party such a right would be enforced against.
+              Narrower than this problem, which also asks about enforcement
+              without cooperation.
       - id: problem:who-captures-the-gains
         text: >-
           Who captures the gains from AOs when residual claims follow
@@ -477,3 +567,11 @@ streams:
         text: >-
           How can the people an AO affects take part in shaping it in a way
           that confers legitimacy?
+        questions:
+          - question: question:human-influence-over-ai-run-systems
+            because: >-
+              The question's paper lacks a vision of AI integrated into societal
+              systems with people keeping meaningful influence, and doubts that
+              widening direct participation would by itself keep those systems
+              aligned with what people want — a caution about the most direct
+              answer to this problem.

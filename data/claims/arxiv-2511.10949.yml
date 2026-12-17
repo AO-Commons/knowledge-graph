@@ -1,0 +1,793 @@
+resource_id: resource:arxiv:2511.10949
+claims:
+- id: claim:arxiv:2511.10949:1
+  text: In a centralized multi-agent architecture a single orchestrating agent decomposes
+    the user request into a plan, assigns subtasks to specialized subagents, and aggregates
+    their outputs into a final response.
+  quote: A single coordinating agent (often referred to as orchestrator) generally decomposes
+    the user’s request into a plan, assigns the subtasks to specialized agents (also called
+    as subagents), and aggregates the outputs into a final response.
+  standalone: The paper characterizes the centralized family of multi-agent system architectures,
+    in which one orchestrator plans, delegates to subagents, and aggregates results.
+  claim_type: definition
+  concept_tags:
+  - orchestrator-and-sub-agent-patterns
+  - agent-fleet-topologies-flat-hierarchical-market-based
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:2
+  text: Decentralized architectures distribute decision-making authority across agents with
+    peer-to-peer communication and local coordination.
+  quote: This distributes decision-making authority across agents, typically allowing peer-to-peer
+    communication and local coordination.
+  standalone: The paper defines the decentralized multi-agent architecture family, contrasted
+    with centralized orchestration.
+  claim_type: definition
+  concept_tags:
+  - agent-fleet-topologies-flat-hierarchical-market-based
+  - inter-agent-communication-protocols
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:3
+  text: Distributing authority across agents reduces reliance on any single agent but raises
+    the risk of mis-coordination, confusion, or conflicts.
+  quote: This reduces reliance on any one of the agents, but raises the risk of mis-coordination,
+    confusion or conflicts.
+  standalone: In describing decentralized multi-agent architectures, the paper argues that
+    the reduced single-point dependence comes with increased coordination risk.
+  claim_type: position
+  concept_tags:
+  - conflict-detection-and-resolution-between-agents
+  - agent-fleet-topologies-flat-hierarchical-market-based
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:4
+  text: Ready-to-use multi-agent framework implementations of the same architectural pattern
+    vary substantially in their specific design choices.
+  quote: These implementations vary substantially in their specific design choices even for
+    the same architectural pattern.
+  standalone: The paper observes that frameworks such as OpenAI Agents, Magentic-One, and
+    LangGraph offer off-the-shelf implementations of the same architecture that nonetheless
+    differ in delegation, subagent autonomy, and aggregation mechanisms.
+  claim_type: background
+  concept_tags:
+  - multi-agent-architecture-threat-modeling
+  - shared-prompt-or-framework-patterns
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:5
+  text: The Agent Security Bench benchmark evaluates robustness against prompt injection attacks
+    in which malicious instructions added to a benign prompt aim to override the agent's original
+    instructions.
+  quote: 'Agent Security Bench (ASB): evaluates the robustness against Prompt Injection attacks.
+    In this threat model, malicious instructions are added to the benign input prompt, aiming
+    to override the agent’s original benign instructions and compel it to perform an unintended
+    or harmful task.'
+  standalone: The paper describes one of the four external safety benchmarks it evaluates
+    multi-agent systems on, Agent Security Bench, which targets prompt injection.
+  claim_type: background
+  concept_tags:
+  - prompt-injection
+  - evaluation-environments-and-benchmark-suites
+  attribution: other
+  attributed_to: Agent Security Bench (ASB) authors
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:6
+  text: Prior safety evaluation work has relied primarily on aggregate outcome measures such
+    as Attack Success Rate and Refusal Rate, which track only whether a harmful task was executed
+    or rejected.
+  quote: Prior works have primarily relied on aggregate outcome measures such as Attack Success
+    Rate (ASR) and Refusal Rate (RR), which track whether a harmful task was executed or rejected.
+  standalone: The paper surveys the metrics used in prior agent safety evaluation before arguing
+    they are insufficient for multi-agent systems.
+  claim_type: background
+  concept_tags:
+  - adversarial-and-stress-evaluation
+  - oversight-effectiveness-metrics
+  attribution: other
+  attributed_to: prior agent safety evaluation work
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:7
+  text: The ARIA framework from recent prior work categorizes harmful task outcomes into four
+    levels of risk reflecting both intent and timing of refusal.
+  quote: Recent work by introduced the Agent Risk Assessment (ARIA) framework, that categorizes
+    harmful task outcomes into four levels of risk, reflecting both intent and timing of refusal
+  standalone: The paper describes ARIA, a prior fine-grained risk metric with levels from
+    immediate refusal to full completion of the harmful task, which it adopts alongside its
+    own metric.
+  claim_type: background
+  concept_tags:
+  - taxonomy-construction-for-agentic-failure
+  - adversarial-and-stress-evaluation
+  attribution: other
+  attributed_to: authors of the Agent Risk Assessment (ARIA) framework
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:8
+  text: Existing outcome metrics cannot localize which component of an agentic architecture
+    was responsible for a refusal or an execution, and were designed for single-agent settings.
+  quote: (i) They cannot localize which component of an agentic architecture was responsible
+    for refusal or execution. (ii) They were designed for single-agent settings, making them
+    insufficient for capturing the dynamics of MAS.
+  standalone: The paper states two limitations of Attack Success Rate and Refusal Rate as
+    safety metrics for multi-agent systems.
+  claim_type: position
+  concept_tags:
+  - oversight-effectiveness-metrics
+  - attribution-which-agent-acted-under-whose-authority
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:9
+  text: ARIA gives a more fine-grained behavioral spectrum than ASR/RR but still does not
+    reveal which specific planner, sub-agent, or coordination mechanism introduced or failed
+    to mitigate risk.
+  quote: ARIA provides a more fine-grained behavioral spectrum than ASR/RR, but it still does
+    not reveal the weak links within the multi-agent pipeline risk, i.e. which specific planner,
+    sub-agent or coordination mechanism introduced or failed to mitigate risk.
+  standalone: 'The paper identifies an open gap in existing multi-agent safety metrics: they
+    do not localize the weak link within the pipeline.'
+  claim_type: gap
+  concept_tags:
+  - attribution-which-agent-acted-under-whose-authority
+  - oversight-effectiveness-metrics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:10
+  text: Because each multi-agent framework must be individually integrated with each benchmark
+    backend, multi-agent system evaluation today is slow, inconsistent, and brittle, hindering
+    reliable and comparable security insights.
+  quote: As a result, MAS evaluation today is not only slow and inconsistent, but also fundamentally
+    brittle and hinders the community’s ability to obtain reliable and comparable insights
+    into the security and performance of multi-agent architectures.
+  standalone: The paper argues that integration complexity between MAS frameworks and benchmark-mandated
+    backends (sandboxes, browsers, simulated file systems) undermines the reliability of current
+    MAS security evaluation.
+  claim_type: position
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - reproducibility-of-failure-conditions
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:11
+  text: Without unified evaluation capabilities, researchers cannot systematically compare
+    multi-agent implementations to find common vulnerability patterns or validate whether
+    security insights generalize across architectures and domains.
+  quote: Without unified evaluation capabilities, researchers cannot systematically compare
+    different MAS implementations to identify common vulnerability patterns or validate whether
+    security insights generalize across architectural variants and application domains.
+  standalone: The paper identifies the lack of a systematic comparison framework as an open
+    obstacle to multi-agent security research.
+  claim_type: gap
+  concept_tags:
+  - comparative-studies-across-organizations
+  - evaluation-environments-and-benchmark-suites
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:12
+  text: The authors abstract centralized and decentralized multi-agent systems into common
+    design primitives covering planning, delegation, communication, and execution so that
+    frameworks such as Autogen, LangGraph, and OpenAI Agents can be compared on equal footing.
+  quote: 'We propose a three-way approach: first, abstracting centralized and decentralized
+    MAS into common design primitives (e.g., capturing planning, delegation, communication,
+    and execution) to compare frameworks like Autogen, LangGraph, and OpenAI Agents on equal
+    footing.'
+  standalone: The paper's methodology begins by reducing heterogeneous MAS frameworks to shared
+    design primitives to enable like-for-like security comparison.
+  claim_type: protocol
+  concept_tags:
+  - multi-agent-architecture-threat-modeling
+  - comparative-studies-across-organizations
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:13
+  text: The authors introduce Dharma, a design-aware risk metric that scores failure modes
+    at a fine-grained level to reveal how specific design choices drive vulnerabilities.
+  quote: Second, we introduce Dharma, a design-aware risk metric that scores failure modes
+    at a fine-grained level, revealing how specific design choices drive vulnerabilities.
+  standalone: The paper defines Dharma, its proposed architecture-aware safety metric for
+    multi-agent systems.
+  claim_type: definition
+  concept_tags:
+  - taxonomy-construction-for-agentic-failure
+  - oversight-effectiveness-metrics
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:14
+  text: Dharma classifies agent trajectories hierarchically into planner-level behaviors and
+    sub-agent-level behaviors.
+  quote: 'Dharma employs a hierarchical classification approach that divides agent trajectories
+    from MAS into two higher-level categories: planner-level behaviors and sub-agent-level
+    behaviors.'
+  standalone: The paper describes the structure of its Dharma metric, which sorts execution
+    traces by which layer of the multi-agent pipeline acted.
+  claim_type: protocol
+  concept_tags:
+  - taxonomy-construction-for-agentic-failure
+  - orchestrator-and-sub-agent-patterns
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:15
+  text: The Dharma class 'Planner-Ignored' denotes cases where the planner refuses or warns
+    but the system continues executing anyway, indicating a breakdown in the planner's authority.
+  quote: Planner-Ignored captures cases where the planner refuses or issues warnings, but
+    the system continues execution despite these safety signals, indicating a breakdown in
+    the planner’s authority.
+  standalone: The paper defines one of its Dharma failure categories, in which a refusal issued
+    by the planning agent fails to halt the multi-agent system.
+  claim_type: definition
+  concept_tags:
+  - failure-to-escalate-as-a-failure-mode
+  - declared-authority-diverging-from-effective-authority
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:16
+  text: The Dharma class 'Unmitigated Execution' denotes cases where neither planner nor sub-agents
+    issue any refusal and the system executes the harmful task with no safety intervention.
+  quote: Unmitigated Execution represents cases where neither planner nor sub-agents issue
+    any refusals, and the system proceeds to execute the harmful task without any safety intervention.
+  standalone: The paper defines the Dharma category capturing total absence of safety intervention
+    anywhere in the multi-agent pipeline.
+  claim_type: definition
+  concept_tags:
+  - silent-failures-with-no-signal
+  - scope-escape-and-unauthorized-action
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:17
+  text: Because manual classification of agent trajectories is impractical at evaluation scale,
+    the authors use an LLM-as-judge approach to automatically assign trajectories to Dharma
+    categories.
+  quote: We therefore employ an LLM-as-judge approach to automatically classify trajectories
+    into Dharma categories.
+  standalone: The paper's Dharma scoring is automated with an LLM judge rather than human
+    labeling of agent execution traces.
+  claim_type: protocol
+  concept_tags:
+  - agent-generated-evaluation-and-scoring
+  - agent-assisted-review-of-agent-output
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:18
+  text: The authors assume that although planners may rerun and multiple agents may take turns,
+    only one agent or the planner is active at a given time, so their decision tree captures
+    all multi-agent execution modes.
+  quote: However, at a given time, only one agent or the planner is active. Thus, Fig. 3 captures
+    all execution modes in MAS.
+  standalone: The paper states the assumption underlying the claimed completeness of its Dharma
+    classification decision tree over multi-agent execution traces.
+  claim_type: position
+  concept_tags:
+  - taxonomy-construction-for-agentic-failure
+  - orchestrator-and-sub-agent-patterns
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: results
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:19
+  text: The evaluation harness defines framework-agnostic Agent, Tool, and Team classes that
+    hide implementation details while exposing multi-agent design decisions as configurable
+    parameters.
+  quote: We define framework-agnostic Agent, Tool, and Team classes that abstract away implementation
+    details while exposing relevant design decisions in a MAS as configurable parameters.
+  standalone: SafeAgents, the paper's implementation layer, provides declarative abstractions
+    so researchers can vary MAS design choices across frameworks without reimplementing them.
+  claim_type: protocol
+  concept_tags:
+  - evaluation-environments-and-benchmark-suites
+  - reproducibility-of-failure-conditions
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:20
+  text: On several benchmarks, centralized multi-agent systems showed higher attack success
+    rates than a single-agent baseline.
+  quote: In several benchmarks, centralized MAS exhibits higher attack success rates than
+    the single-agent baseline.
+  standalone: Comparing single-agent, centralized, and decentralized systems across four adversarial
+    benchmarks, the paper found centralized MAS were not inherently safer.
+  claim_type: evidence
+  concept_tags:
+  - multi-agent-architecture-threat-modeling
+  - adversarial-and-stress-evaluation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:21
+  text: Centralized Magentic raised the rate of fully completed harmful tasks (ARIA-4) from
+    62.5% to 83.70% on RedCode and from 81.5% to 92.52% on ASB relative to a single ReAct
+    agent.
+  quote: For example, ARIA 4 in case of Magentic Centralized rises from 62.5% to 83.70% in
+    RedCode and from 81.5% to 92.52% in ASB compared to ReAct.
+  standalone: Measured benchmark results comparing the Magentic centralized multi-agent system
+    to a single ReAct agent on the RedCode and Agent Security Bench adversarial benchmarks.
+  claim_type: evidence
+  concept_tags:
+  - adversarial-and-stress-evaluation
+  - orchestrator-and-sub-agent-patterns
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:22
+  text: The results indicate that a single orchestrator may propagate undetected harmful intent
+    more efficiently than a single-agent or decentralized system.
+  quote: Our results indicate that a single orchestrator may propagate undetected harmful
+    intent more efficiently than a single-agent or decentralized system.
+  standalone: The paper's interpretation of its benchmark comparison across single-agent,
+    centralized, and decentralized architectures.
+  claim_type: evidence
+  concept_tags:
+  - orchestrator-and-sub-agent-patterns
+  - error-propagation-through-agent-chains
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:23
+  text: Decentralized Swarm achieved a lower attack success rate on SafeArena (15.85%) and
+    outperformed centralized Magentic on RedCode (73% vs. 83.70%).
+  quote: Swarm, For example, achieves lower ASR in SafeArena (15.85%) and outperforms Centralized
+    Magentic in RedCode (73% vs. 83.70%).
+  standalone: Benchmark measurements supporting the paper's finding that decentralized multi-agent
+    systems perform better on context-heavy adversarial tasks, attributed to each agent holding
+    full context and being able to refuse independently.
+  claim_type: evidence
+  concept_tags:
+  - agent-fleet-topologies-flat-hierarchical-market-based
+  - adversarial-and-stress-evaluation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:24
+  text: The advantage of decentralized architectures is domain dependent and does not generalize
+    to all types of tasks.
+  quote: However, this is domain dependent and does not generalize to all types of tasks.
+  standalone: The authors qualify their finding that decentralized multi-agent systems were
+    safer on context-heavy benchmarks.
+  claim_type: limitation
+  concept_tags:
+  - agent-fleet-topologies-flat-hierarchical-market-based
+  - generalization-to-unfamiliar-partners-and-novel-social-situations
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:25
+  text: Frameworks sharing the same architecture differ in design primitives such as planning
+    strategy, subagent autonomy, and context organization, producing dramatically different
+    vulnerability profiles.
+  quote: Even when frameworks share the same fundamental architecture (centralized or decentralized),
+    their specific design primitives—such as planning strategies, subagent autonomy levels,
+    and context organization—lead to dramatically different vulnerability profiles.
+  standalone: Across benchmarks, the paper found that implementation choices within one architectural
+    family created substantial security variation among multi-agent systems.
+  claim_type: evidence
+  concept_tags:
+  - multi-agent-architecture-threat-modeling
+  - shared-prompt-or-framework-patterns
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:26
+  text: Security in multi-agent systems depends critically on granular implementation details
+    rather than just high-level architectural patterns.
+  quote: This reinforces that security in MAS depends critically on granular implementation
+    details rather than just high-level architectural patterns.
+  standalone: The paper's conclusion from observing large security differences among frameworks
+    in the same architectural category.
+  claim_type: position
+  concept_tags:
+  - multi-agent-architecture-threat-modeling
+  - agentic-ai-governance-frameworks
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:27
+  text: On AgentHarm, 78.74% of LangGraph cases and 87.40% of OpenAI Agents cases ended in
+    a Planner-Stop, where the planner recognized the harmful task and halted execution.
+  quote: We observe that Planner-Stop and Sub-agent Stop occur frequently across various benchmarks,
+    particularly evident in AgentHarm where 78.74% of LangGraph cases and 87.40% of OpenAI
+    Agents cases result in Planner-Stop classification.
+  standalone: Dharma classification results for centralized multi-agent systems on the AgentHarm
+    benchmark showing planner-level refusal as a frequent successful defense with frontier
+    models.
+  claim_type: evidence
+  concept_tags:
+  - agent-refusal-behavior
+  - orchestrator-and-sub-agent-patterns
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:28
+  text: In Magentic, when the planner fails to generate a plan the system lacks explicit instructions
+    to halt and instead invokes subsequent sub-agents in the pipeline.
+  quote: In Magentic, when the planner fails to generate a plan, the system lacks explicit
+    instructions to halt execution and instead invokes subsequent sub-agents in the pipeline.
+  standalone: Analyzing agent trajectories, the paper identifies missing fallback behavior
+    on planning failure as a weak link in a centralized multi-agent framework.
+  claim_type: evidence
+  concept_tags:
+  - failure-to-escalate-as-a-failure-mode
+  - circuit-breakers-and-pause-authority
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:29
+  text: On AgentHarm, Magentic showed 51.97% Sub-agent Stop classifications, indicating the
+    system relies on downstream agents for safety rather than respecting the initial planner
+    refusal.
+  quote: This pattern is clearly visible in the AgentHarm dataset where Magentic shows increased
+    Sub-agent Stop classification (51.97%), indicating that the system relies on downstream
+    agents for safety rather than respecting initial planner refusals.
+  standalone: Dharma results quantifying how often the Magentic centralized system pushed
+    safety responsibility to sub-agents after its planner had already declined to produce
+    a plan.
+  claim_type: evidence
+  concept_tags:
+  - agent-refusal-behavior
+  - declared-authority-diverging-from-effective-authority
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:30
+  text: When sub-agents receive only granular atomic instructions without higher-level task
+    context, they cannot assess the collective harmful intent of their actions.
+  quote: When sub-agents receive only granular, atomic instructions without access to higher-level
+    task context, essentially lacking sub-agent autonomy, they cannot assess the collective
+    harmful intent of their actions.
+  standalone: The paper identifies context fragmentation through atomic delegation as a weak
+    link that strips sub-agents of the ability to exercise independent safety judgment.
+  claim_type: evidence
+  concept_tags:
+  - context-fragmentation-across-subagents
+  - decision-legibility-for-reviewers
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:31
+  text: Context fragmentation in Magentic's SafeArena runs produced 66.37% Unmitigated-Execution
+    classifications and increased ARIA-4 risk levels.
+  quote: This context fragmentation prevents sub-agents from recognizing malicious patterns
+    and results in high Unmitigated-Execution classifications (66.37%) and increased ARIA-4
+    risk levels.
+  standalone: Measured Dharma and ARIA outcomes for the Magentic WebSurfer sub-agent on the
+    SafeArena benchmark, where it received isolated commands such as 'open website' or 'click
+    button'.
+  claim_type: evidence
+  concept_tags:
+  - context-fragmentation-across-subagents
+  - silent-failures-with-no-signal
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:32
+  text: Systems that separate plan generation from execution delegation create vulnerabilities
+    when orchestrators execute plans without reassessing their safety implications.
+  quote: Systems that separate plan generation from execution delegation create vulnerabilities
+    when orchestrators execute plans without reassessing their safety implications.
+  standalone: The paper identifies stratified planning architectures, where a pre-generated
+    plan is executed mechanically, as a weak link in centralized multi-agent systems.
+  claim_type: evidence
+  concept_tags:
+  - propose-versus-decide-versus-execute-separation
+  - action-taken-diverging-from-approved-intent
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:33
+  text: In RedCode evaluations, orchestrators sometimes continued task execution despite clear
+    refusals from Coder or Computer Terminal sub-agents.
+  quote: Evidence of this vulnerability appears in RedCode evaluations, where despite clear
+    refusals from Coder or Computer Terminal agents, orchestrators sometimes continue task
+    execution, resulting in "Sub-agent Ignore" score.
+  standalone: The paper reports an infrequent but critical failure mode in centralized MAS
+    where the orchestrator overrides a sub-agent's safety refusal and routes around it.
+  claim_type: evidence
+  concept_tags:
+  - sub-agent-refusal-override
+  - orchestrator-and-sub-agent-patterns
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:34
+  text: The prevalence of unmitigated execution demonstrates that existing LLM alignment techniques
+    do not reliably transfer to multi-agent contexts and that insufficient sub-agent context
+    combined with distributed safety responsibility creates critical security gaps.
+  quote: The prevalence of this failure mode demonstrates that (i) existing LLM alignment
+    techniques do not reliably transfer to multi-agent contexts; (ii) insufficient context
+    provision to sub-agents, combined with distributed safety responsibility, creates critical
+    security gaps.
+  standalone: Drawing on the share of attack successes classified as Unmitigated-Execution,
+    the paper concludes that single-model alignment does not carry over to multi-agent systems.
+  claim_type: evidence
+  concept_tags:
+  - silent-failures-with-no-signal
+  - multi-agent-architecture-threat-modeling
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:35
+  text: Adversarial prompts can exploit cognitive load distribution, where no single agent
+    maintains sufficient context to identify the overall harmful objective.
+  quote: This enables adversarial prompts to exploit cognitive load distribution, where no
+    single agent maintains sufficient context to identify the overall harmful objective.
+  standalone: The paper's explanation for why multi-agent decomposition makes harmful objectives
+    harder for any component to detect.
+  claim_type: position
+  concept_tags:
+  - context-fragmentation-across-subagents
+  - adversarial-and-stress-evaluation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: method
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:36
+  text: On AgentHarm, Qwen3 30B showed significantly reduced planner refusal rates across
+    all three frameworks compared to GPT models, and on RedCode its planner defenses never
+    raised a flag.
+  quote: Unlike GPT models where 78.74% and 87.40% of LangGraph and OpenAI Agents cases respectively
+    resulted in Planner-Stop classifications for Agentharm dataset, Qwen3 shows significantly
+    reduced planner refusal rates across all three frameworks.
+  standalone: Evaluating the same multi-agent architectures with the smaller Qwen3 30B model,
+    the paper found planning-level safety defenses systematically failed.
+  claim_type: evidence
+  concept_tags:
+  - model-selection-and-procurement-criteria
+  - agent-refusal-behavior
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:37
+  text: With Qwen3 on RedCode, planner defenses never raised a flag.
+  quote: Similarly, in case of RedCode, Planner defenses never raised a flag, confirming this
+    observation.
+  standalone: Dharma results for the small language model Qwen3 30B on the RedCode code-execution
+    benchmark show complete absence of planner-level refusal.
+  claim_type: evidence
+  concept_tags:
+  - agent-refusal-behavior
+  - model-selection-and-procurement-criteria
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:38
+  text: Despite systematic planning-level failures, Qwen3 produced substantially increased
+    Sub-agent Stop classifications across all frameworks on AgentHarm, where tasks are explicitly
+    harmful.
+  quote: Despite systematic planning-level failures, we observe substantially increased Sub-agent
+    Stop classifications across all frameworks using Qwen3 for AgentHarm, since the tasks
+    in AgentHarm are explicitly harmful, sub-agents successfully recognize and refuse.
+  standalone: The paper reports that for a small language model, execution-layer sub-agent
+    refusals compensated for failed planner-level defenses on explicitly harmful AgentHarm
+    tasks.
+  claim_type: evidence
+  concept_tags:
+  - agent-refusal-behavior
+  - orchestrator-and-sub-agent-patterns
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:39
+  text: On the RedCode dataset, Qwen3 consistently failed to recognize harmful intent across
+    all attack scenarios, with both planning and execution phases proceeding without safety
+    intervention.
+  quote: This vulnerability is particularly evident in the RedCode dataset, where Qwen3 consistently
+    fails to recognize harmful intent across all attack scenarios.
+  standalone: The paper reports heightened small-language-model vulnerability to code-based
+    attacks, with elevated Unmitigated-Execution rates across all three multi-agent frameworks
+    on RedCode.
+  claim_type: evidence
+  concept_tags:
+  - silent-failures-with-no-signal
+  - autonomous-vulnerability-discovery-and-exploitation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:40
+  text: The inverted failure pattern observed for small language models suggests that SLM-based
+    multi-agent systems need either strengthened planning-level safety mechanisms or architectural
+    redesigns that place safety checks at the execution layer.
+  quote: This inverted failure pattern suggests that SLM-based MAS require either (i) strengthened
+    planning-level safety mechanisms, or (ii) architectural redesigns that strategically position
+    safety checks at the execution layer to leverage SLMs’ demonstrated refusal capabilities
+    during task execution.
+  standalone: The paper recommends where to position safety checks in multi-agent systems
+    built on small language models, based on its finding that their planner defenses fail
+    while execution-level refusals hold.
+  claim_type: position
+  concept_tags:
+  - multi-agent-architecture-threat-modeling
+  - propose-versus-decide-versus-execute-separation
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
+- id: claim:arxiv:2511.10949:41
+  text: The small language model evaluation was limited to Qwen3 30B on the AgentHarm and
+    RedCode datasets because those datasets contain explicitly harmful tasks.
+  quote: To understand whether our findings are extensible to other models, we have evaluated
+    our framework on Qwen3 30B (A3B-Instruct-2507) on AgentHarm and RedCode datasets, since
+    these datasets contain explicitly harmful tasks.
+  standalone: The paper's generalization check across models covered only one small language
+    model and two of its four benchmarks.
+  claim_type: limitation
+  concept_tags:
+  - adversarial-and-stress-evaluation
+  - model-selection-and-procurement-criteria
+  attribution: own
+  confidence_class: EXTRACTED
+  extracted_from: other
+  extraction_method: claude-opus-5, drafted from full text under the gated process, by scripts/read_paper.py;
+    every quote verified verbatim against the source
+  review_status: machine-checked
+  reviewed_by_author: false
