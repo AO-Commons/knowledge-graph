@@ -7,7 +7,7 @@
 #
 # This file is the subset that is stood behind. Every record here was put on
 # the list by a person, for a stated reason, rather than by the scan: the
-# reading list the AO Commons research agenda is built on, grouped by the nine
+# reading list the AO Commons research agenda is built on, grouped by the ten
 # research streams it is organized around, and the deployments, tools and
 # evaluation suites already listed on aocommons.org/build.
 #
@@ -23,6 +23,15 @@ verified_by: AO Commons research team
 verified_on: '2026-11-03'
 
 streams:
+  - name: Definitions and boundaries
+    about: What counts as an AO
+    records:
+      - resource:arxiv:2506.12469      # Feng, McDonald & Zhang (2025), Levels of Autonomy for AI Agents
+      - resource:arxiv:2603.10028      # Arbel, Salib & Goldstein (2026), How to Count AIs: Individuation and Liability for AI Agents
+      - resource:arxiv:2605.30169      # Hu, Rong & Van Kleek (2026), Dissociative Identity
+      - resource:arxiv:2310.19201      # Tan et al. (2023), Open Problems in DAOs
+      - resource:arxiv:2509.10147      # Tomašev et al. (2025), Virtual Agent Economies
+
   - name: Authority and accountability
     about: The authority gap
     records:
@@ -35,6 +44,10 @@ streams:
       - resource:arxiv:2608.23642                                        # Mitchell, Ghosh & Passi (2026), AI Agents Push Humans Out of the Loop
       - resource:doi:10-1145-3630106-3658948                             # Chan et al. (2024), Visibility into AI Agents
       - resource:arxiv:2605.24538                                        # Hu & Rong (2026), Is Decentralized AI Governable?
+      - resource:arxiv:2606.03237      # Trivedi et al. (2026), Solipsistic Superintelligence is Unlikely to be Cooperative
+      - resource:arxiv:2602.14951      # Hu & Rong (2026), Sovereign Agents
+      - resource:arxiv:2509.14260      # Schlatter, Weinstein-Raun & Ladish (2026), Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs
+      - resource:arxiv:2608.07556      # Xu et al. (2026), MasDrift
 
   - name: Composition and emergence
     about: The composition gap
@@ -47,6 +60,12 @@ streams:
       - resource:arxiv:2410.00031   # Lin et al. (2025), Strategic Collusion of LLM Agents
       - resource:arxiv:2511.10949   # Arora et al. (2025), Exposing Weak Links under Adversarial Prompting
       - resource:arxiv:1903.04102   # Friedenberg & Halpern (2019), Blameworthiness in Multi-Agent Settings
+      - resource:arxiv:2611.17820      # Srinivasan et al. (2026), Aligning AI Teams
+      - resource:arxiv:2503.13657      # Cemri et al. (2025), Why Do Multi-Agent LLM Systems Fail?
+      - resource:arxiv:2604.23459      # Hagag et al. (2026), Architecture Matters for Multi-Agent Security
+      - resource:arxiv:2611.04556      # Smith et al. (2026), Inter-Agent Influence
+      - resource:arxiv:2607.11751      # Hu & Wang (2026), When Local Monitors Miss Compositional Harm
+      - resource:arxiv:2606.15242      # Xie et al. (2026), Benign in Isolation, Harmful in Composition
 
   - name: Organizational design for agents
     about: Structures, constitutions, delegation
@@ -55,6 +74,12 @@ streams:
       - resource:arxiv:2604.07007   # Ruan & Zhang (2026), AgentCity: Constitutional Governance
       - resource:arxiv:2603.18916   # Calvanese et al. (2026), Agentic Business Process Management
       - resource:arxiv:2511.03434   # Hu & Rong (2025), Inter-Agent Trust Models
+      - resource:arxiv:2512.08296      # Kim et al. (2025), Towards a Science of Scaling Agent Systems
+      - resource:arxiv:2601.13295      # Khatua et al. (2026), CooperBench: Why Coding Agents Cannot be Your Teammates Yet
+      - resource:arxiv:2412.19010      # Leibo et al. (2024), A theory of appropriateness with applications to generative artificial intelligence
+      - resource:arxiv:2408.08435      # Hu, Lu & Clune (2025), Automated Design of Agentic Systems
+      - resource:arxiv:2602.11988      # Gloaguen et al. (2026), Evaluating AGENTS.md
+      - resource:arxiv:2609.04170      # Paglieri et al. (2026), A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms
 
   - name: Evaluation science for organizations
     about: Dynamic evaluation
@@ -64,6 +89,11 @@ streams:
       - resource:arxiv:2606.16613   # Sugiura et al. (2026), CoffeeBench
       - resource:arxiv:2509.14485   # Těšić et al. (2025), Beyond the High Score
       - resource:arxiv:2312.03664   # Vezhnevets et al. (2023), Concordia
+      - resource:arxiv:2606.18543      # Chen, Narasimhan & Liu (2026), CEO-Bench: Can Agents Play the Long Game?
+      - resource:arxiv:2609.34821      # Yan et al. (2026), CEO Arena
+      - resource:arxiv:2610.05912      # Zeng et al. (2026), MiniCorp: The Last Mile to an AI Agent Corporation
+      - resource:arxiv:2505.23836      # Needham et al. (2025), Large Language Models Often Know When They Are Being Evaluated
+      - resource:arxiv:2407.01502      # Kapoor et al. (2024), AI Agents That Matter
 
   - name: Field infrastructure
     about: Traces, telemetry, and access
@@ -72,6 +102,9 @@ streams:
       - resource:platform:vending-bench-arena     # Andon Labs (2025), Vending-Bench Arena
       - resource:tool:paperclip                   # Paperclip Labs (2026), Paperclip
       - resource:platform:aria-scaling-trust-arena # ARIA (2026), Scaling Trust Arena
+      - resource:arxiv:2407.14981      # Reuel et al. (2024), Open Problems in Technical AI Governance
+      - resource:arxiv:2507.11473      # Korbak et al. (2025), Chain of Thought Monitorability
+      - resource:arxiv:2609.11030      # Kumar et al. (2026), The Agent Incident Registry
 
   - name: Safety and security of and by AOs
     about: Failure modes, fragility, safety cases
@@ -81,6 +114,12 @@ streams:
       - resource:arxiv:2510.04303   # Tailor (2025), Audit the Whisper
       - resource:arxiv:2511.10949   # Arora et al. (2025), Exposing Weak Links
       - resource:arxiv:2502.14143   # Hammond et al. (2025), Multi-Agent Risks from Advanced AI
+      - resource:arxiv:2609.00595      # Yang et al. (2026), SoK
+      - resource:arxiv:2602.20021      # Shapira et al. (2026), Agents of Chaos
+      - resource:arxiv:2403.10462      # Clymer et al. (2024), Safety Cases
+      - resource:arxiv:2602.20628      # Gardner-Challis et al. (2026), When can we trust untrusted monitoring? A safety case sketch across collusion strategies
+      - resource:arxiv:2602.21012      # Bengio et al. (2026), International AI Safety Report 2026
+      - resource:arxiv:2511.03434      # Hu & Rong (2025), Inter-Agent Trust Models
 
   - name: Markets, scaling, and systemic risk
     about: Many AOs
@@ -90,6 +129,13 @@ streams:
       - resource:doi:10-3386-w34468      # Shahidi et al. (2025), The Coasean Singularity?
       - resource:arxiv:2501.16946        # Kulveit et al. (2025), Gradual Disempowerment
       - resource:doi:10-2139-ssrn-1686004 # Kirilenko et al. (2017), The Flash Crash
+      - resource:arxiv:2611.05417      # Imas, Koh & Legg (2026), Organizing Intelligence
+      - resource:arxiv:2611.17610      # Mohammadabadi (2026), PACE
+      - resource:arxiv:2606.13003      # Jwalapuram et al. (2026), The Illusion of Multi-Agent Advantage
+      - resource:arxiv:2510.25779      # Bansal et al. (2025), Magentic Marketplace
+      - resource:arxiv:2605.17698      # Karten, Crow & Jin (2026), Agent Bazaar
+      - resource:arxiv:2510.06105      # El & Zou (2025), Moloch's Bargain
+      - resource:arxiv:2601.10088      # Aubakirova et al. (2026), State of AI
 
   - name: Law, governance, and institutions
     about: Entities, liability, intervention
@@ -103,6 +149,10 @@ streams:
       - resource:ref:ostrom-1990-governing-the-commons                   # Ostrom (1990), Governing the Commons
       - resource:ref:north-1990-institutions-institutional-change        # North (1990), Institutions, Institutional Change
       - resource:ref:lessig-1999-code-and-other-laws-of-cyberspace       # Lessig (1999), Code and Other Laws of Cyberspace
+      - resource:arxiv:2603.10028      # Arbel, Salib & Goldstein (2026), How to Count AIs: Individuation and Liability for AI Agents
+      - resource:arxiv:2606.26028      # Xiong et al. (2026), Can Trustless Agents Be Trusted? An Empirical Study of the ERC-8004 Decentralized AI Agent Ecosystem
+      - resource:arxiv:2608.26626      # Reid et al. (2026), Risks and Controls for Multi-Agent Systems
+      - resource:arxiv:1903.04102      # Friedenberg & Halpern (2019), Blameworthiness in Multi-Agent Settings
 
   - name: Human involvement and legitimacy
     about: Work, rights, distribution, and participation
@@ -112,6 +162,9 @@ streams:
       - resource:arxiv:2608.23642                 # Mitchell, Ghosh & Passi (2026), AI Agents Push Humans Out of the Loop
       - resource:ref:kellogg-valentine-christin-2020-algorithms-at-work      # Kellogg, Valentine & Christin (2020), Algorithms at Work
       - resource:web:building-ai-for-the-democratic-matrix-a-technical-research-agenda-for-normative-competence-and-normative-institutions  # Hadfield, Trivedi & Hadfield-Menell (2026), Building AI for the Democratic Matrix
+      - resource:arxiv:2611.27210      # Borri et al. (2026), The Rise of Agents and the Human Labor Market
+      - resource:arxiv:2510.26787      # Mazeika et al. (2025), Remote Labor Index: Measuring AI Automation of Remote Work
+      - resource:arxiv:2501.16946      # Kulveit et al. (2025), Gradual Disempowerment
 
 # What aocommons.org/build already lists, and therefore what AO Commons has
 # already published as a deployment, a tool or an evaluation suite. The build
