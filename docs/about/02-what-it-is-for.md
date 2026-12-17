@@ -4,33 +4,30 @@ title: Questions it answers
 order: 2
 ---
 
-The field is young, fast, and spread across venues that do not cite each
-other. Finding papers is not the expensive part. The expensive part is finding
-out whether anybody has actually tested the thing you are about to assume, and
-whether anybody disagrees.
+Use the library to find out whether anybody has tested what you are about to
+assume, and whether anybody disagrees. The field is spread across venues that
+do not cite each other, so a search rarely tells you.
 
-| What you want to know | What you get | Why a search will not do it |
-| --- | --- | --- |
-| Has anybody measured this, or is it only argued? | the claims that assert it, each marked as evidence or a position, with the sentence it came from | a search returns papers, and an abstract does not tell you which of its claims were tested and which were asserted |
-| Does anybody disagree, and about what exactly? | pairs of claims asserted to contradict each other, each with the reason a person gave for saying so | a citation graph tells you what cites what, never whether it agrees |
-| Who has studied this, working that way? | an evidence claim's subject joined to a protocol claim's technique | no index separates what a paper is about from how it was done |
-| What should I know before trusting this result? | the background it rests on, and the limitations the authors stated themselves | limitations live in discussion sections and are the first thing a reader drops |
-| What is still open? | questions clustered from what several papers said they could not resolve | nobody indexes what a field has failed to answer |
-| What does the field hold right now? | a fixed, checksummed release that will say the same thing next year | a literature review is out of date the week it is published, and cannot be queried |
+| You want to know | You get |
+| --- | --- |
+| Has anybody measured this, or only argued it? | the claims that assert it, marked evidence or position, with their source sentences |
+| Does anybody disagree, and about what? | pairs of claims linked as contradicting, with the reasoning for each link |
+| Who has studied this, and how? | an evidence claim's subject joined to a protocol claim's technique |
+| What should I know before trusting this result? | the background it rests on, and the limitations its authors stated |
+| What is still open? | questions grouped from what several papers say they could not resolve |
+| What does the field hold right now? | a fixed, checksummed release that says the same thing next year |
 
-**For a researcher**, it is a way into a subject that returns the claims and
-the disagreements rather than a reading list. **For a practitioner**, it is a
-way to check a design decision against what has actually been demonstrated.
-**For an agent**, it is a queryable substrate: claims with provenance, so an
-answer can be careful rather than plausible.
+Researchers get a way into a subject through its claims and disagreements.
+Practitioners can check a design decision against what has been shown. Agents
+get claims with provenance, so an answer can show its source.
 
-**What makes it trustworthy is the same thing that makes it slow.** Machines
-find, resolve, admit and tag. Every claim has been checked mechanically:
-its quote was found verbatim in the source, its tags resolve, and it is about
-the field rather than about the paper's own instrument. That is why
-{{machineChecked}} of {{claims}} say machine-checked. It is a real signal
-and it is not review.
+## How far to trust it
 
-What no machine does is decide whether a claim says what its source says.
-A person does that, and the judgment is recorded against their name in a pull
-request anyone can read. Today that is {{reviewed}} of {{claims}}.
+Every claim is checked mechanically: its quote was found word for word in the
+source, its tags resolve, and it is about the field and not the paper's own
+instrument. {{machineChecked}} of {{claims}} claims are machine-checked. That
+is not review.
+
+Only a person decides whether a claim says what its source says. The verdict
+is recorded under their name in a public pull request. {{reviewed}} of
+{{claims}} claims have been reviewed.

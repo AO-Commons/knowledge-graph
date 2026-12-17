@@ -6,60 +6,48 @@ order: 14
 
 **Now. Get the claims reviewed.**
 
-- {{read}} papers and {{claims}} claims are open on the review screen;
-  {{reviewed}} have been judged.
-- Nothing here has an accuracy number until more of this is done, because it
-  is what every other figure would be measured against.
-- Review is the one thing in the pipeline no machine does, and it is the
-  binding constraint on everything below.
+- {{reviewed}} of {{claims}} claims have been reviewed. Review is the one step
+  no machine does, and it limits everything below.
+- There is no accuracy figure until more are reviewed, because review is what
+  accuracy is measured against.
 
-**Next. Reach the papers we cannot read.**
+**Next. Reach the papers we can't read.**
 
-- Only arXiv has a full-text path today, so most of {{records}} records have no
-  route to their own body.
-- Building the Loop took a browser to reach and turned out to be fifty-five
-  times the length of its abstract.
-- Every record should say what anyone was able to read, so the shape of the
-  problem is visible rather than found one paper at a time.
+- arXiv is the only full-text route, so most of the {{records}} records can't
+  be read past their abstract. Full text holds much more: Building the Loop
+  needed a browser to reach and is fifty-five times the length of its
+  abstract.
+- Every record should say how much of its text could be reached. The
+  `text_coverage` field does this for some records.
 
-**Then. Extraction across the corpus.**
+**Then. Read across the corpus.**
 
-- Run the gated process over the rest, tiered by what a paper is: argument
-  papers repay a deep read, benchmark papers mostly yield instrument detail
+- Run the gated reading over the rest, matched to the kind of paper. Argument
+  papers repay a deep read. Benchmark papers mostly yield instrument detail
   the gates refuse.
-- Publish an extraction accuracy figure against the reviewed set.
+- Publish an accuracy figure for drafted claims against the reviewed set.
 
-**After that. Linking, and what makes review worth doing.**
+**After that. Linking, and reasons to review.**
 
-- Bring relation tags back to the review screen once there are enough
-  claims for the pairs to be worth meeting mid-task.
-- Citations as a second proposal signal: if A cites B, A's claims are
-  candidates for relations to B's.
-- Propose question clusters rather than reading for them by hand. The concepts
-  are already there, and `--propose` is the first half of it.
-- Mark a question answered when something has been shown on it. Nothing does
-  this today and `status` is set by hand.
-- The organization layer. Affiliations are resolved for a fraction of records,
-  and reputation is what would make review worth doing.
-- Earning is half built. Judging an answer and having a question backed both
-  return credit; reviewing a claim and finishing a paper are declared in
-  the ledger and award nothing yet, and reviewing is the scarce good.
-- A maintainer's reply should come back to the person who filed. Closing an
-  issue does; a comment on it does not, and the question page would have to
-  become a thread for it to.
-- Promote a reader-asked question into the corpus. The list makes the reading
-  worth doing and nothing carries the result back into `questions.yml`.
-- **The ecosystem map.** Organizations and people are nodes and the edges run
-  between them, but affiliation data reaches only a minority of records, and
-  almost nobody has an identity link. The map will look sparser than the
-  corpus is until both improve.
-- **What MIRA cannot carry.** Six things, counted in every release's
-  `mira-report.json` and written up for the people who maintain it: a class
-  for an organization, an edge from a paper to the claim it asserts, whose
-  result a claim is, who checked it, two relations from CiTO, and a home
-  for a tool or a deployment.
+- Bring relation tags back to the review screen once there are enough claims.
+- Use citations to suggest relations: if A cites B, A's claims are candidates
+  for relations to B's.
+- Propose question groupings automatically. `--propose` is the first half.
+- Mark a question answered when something has been shown on it. Today
+  `status` is set by hand.
+- Finish earning. Judging an answer and having a question backed return
+  credit. Reviewing a claim and finishing a paper award nothing yet.
+- Send a maintainer's comment back to the person who filed. Closing an issue
+  already does.
+- Carry a reader question into `questions.yml`.
+- **The ecosystem map.** Affiliation data covers a minority of records and
+  almost nobody has an identity link, so the map looks sparser than the
+  corpus is.
+- **What MIRA can't carry**, as counted in `mira-report.json`: organizations,
+  the edge from a paper to its claims, whose result a claim is, who checked
+  it, two CiTO relations, and tools and deployments.
 
 **Later. v1.**
 
 - A citable release with a measured accuracy figure.
-- A browser extension, so adding from an arXiv or DOI page is one click.
+- A browser extension to add a paper from its arXiv or DOI page in one click.

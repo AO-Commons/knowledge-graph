@@ -4,100 +4,60 @@ title: Changelog
 order: 13
 ---
 
+**17 December 2026. Release v0.13.0.**
+
+- **The research agenda.** `data/agenda.yml` holds the ten streams and 44
+  problems from [aocommons.org/research](https://aocommons.org/research), each
+  linked to the corpus questions it meets. Published as `agenda.json` beside
+  the site and through the MCP `agenda` tool.
+- **Evidence on questions.** `BEARS_ON` edges link the claims that bear on
+  answering a question, kept apart from the gap claims that ask it. A model
+  drafted them. They are unconfirmed.
+- **Fifteen more papers read** for the agenda's thinnest streams: 42 papers
+  read, 23 questions. Model-drafted claims, quotes checked against arXiv full
+  text, none yet checked by a person.
+- Readings run through the read-paper workflow. A maintainer starts each one,
+  for curated papers only, and the claims arrive as a pull request.
+- Sybil resistance and coordination detection are in scope where an agent acts
+  on the signal.
+- arXiv papers take their title and abstract from arXiv. Seven wrong titles
+  were fixed.
+
+**Early November 2026. Release v0.12.0.**
+
+- The repository's site became a preview page listing records.
+- `data/curated.yml` lists the records AO Commons stands behind, by research
+  stream. Only curated papers can be read.
+- The intake bot runs a scope scan on each suggestion issue. It adds the
+  record marked unreviewed, or posts its reasoning.
+
 **29 October 2026. Fifteen papers read.**
 
-- {{claims}} claims, up from 112. The fifteen are the ones a foundational
-  bibliography names and the library already held without having read: the
-  collusion papers, the multi-agent security work, the workplace and market
-  benchmarks, the economics of agent firms.
-- {{questions}} open questions, up from four. One is now asked by six papers
-  that share no author, all arriving at the same missing instrument: how to
-  evaluate a system of agents rather than the agents in it.
-- **A record says what it does here**, not only what it is about — where a
-  term comes from, what claims are measured against, what somebody ran. A
-  judgment about this library rather than a property of the work.
-- The economics and law the field borrows its vocabulary from are held at
-  last, as pointed-at background. Coase, Williamson, Aghion and Tirole and
-  twelve others: cited, not ingested, and not read.
-- Two things the reading broke and fixed. The helper that says how much a
-  claim is worth was being used to choose what to read, which skipped the
-  sections modern papers name after what they found. And the review queue
-  sorted by how many tags a pair shared before sorting by the tag, which
-  split each concept across the queue.
+- 294 claims, up from 112. 11 open questions, up from four. One is asked by
+  six papers with no shared author: how to evaluate a system of agents as a
+  whole.
+- Foundational economics and law (Coase, Williamson, Aghion and Tirole and
+  twelve others) are held as background and not read.
 
-**Late October 2026. The ecosystem, and a shared vocabulary.**
+**Late October 2026.**
 
-- Every release now carries the whole corpus as a **MIRA** graph, validated
-  against MIRA's own generated shapes on every build. Two of its names were
-  already in use here; the rest of the projection followed.
-- **Organizations are nodes**, with a city, a kind and the roles they play
-  here. They were strings on a record until now, pointing at nothing.
-- **People are nodes too**, derived from bylines rather than filed, with
-  `data/people/` as the overlay that carries the judgments.
-- Two edges that are read rather than inferred: a person authored a record,
-  and a person was at an organization.
-- A fold that deleted hyphens instead of treating them as spaces had been
-  carrying two researchers as four.
+- Every release carries a **MIRA** graph.
+- Organizations and people became nodes, with `AUTHORED` and
+  `AFFILIATED_WITH` edges.
+- Reader questions go on a public list anyone can second, behind five gates.
+- Answers can be judged six ways. Each verdict becomes an issue under your own
+  GitHub account.
 
-**Late October 2026. The ask log goes public.**
+**October 2026.** Gap claims are grouped into questions. `aokg questions
+--propose` suggests new ones. These docs moved into markdown in the
+repository.
 
-- A question put to the library appears on a public list under the name of
-  whoever asked it, and anyone can second it. Nothing asked before this was
-  published, and nothing retroactively can be.
-- Five gates decide what goes on that list, written up in the contributor
-  documentation. Four of them cost nothing, because answering already works
-  them out; the fourth is a judge of its own.
-- An answer can be judged, in six specific ways rather than with a rating, and
-  each judgment becomes an issue against the claim it disputes.
-- One of those six files a paper the library was missing. When that paper is
-  read, the question offers to ask itself again; the original answer is never
-  rewritten.
-- Contributions are posted under the contributor's own GitHub account rather
-  than the app's, so they land in their own history.
-- Credit can now be earned back as well as spent, capped at what was spent, so
-  a good question with good feedback costs its author nothing.
+**September 2026.** Claims became the unit. Tags moved onto claims, drafting
+got five gates, and citation growth runs with a scope scan and a budget. The
+review screen became add, adjust or remove. Verdicts are tied to wording.
 
-**October 2026. Questions, and a guide that covers both surfaces.**
+**August 2026.** The filing site, the 3D graph, the MCP server, the scholarly
+pipeline, and 568 taxonomy codes cut to 103 topics.
 
-- Gap claims cluster into **questions**, the layer the roadmap had carried
-  for months under MIRA's names. Seven gaps from four papers make four
-  questions, and exactly one is asked by more than one paper.
-- Papers and occurrences are counted apart, because a question two papers ask
-  is a claim about a field and a question one paper asks twice is that
-  paper's framing.
-- `aokg questions --propose` proposes candidate questions from concepts, and
-  never admits — the rule the scout already follows for papers.
-- This documentation moved out of the site's JavaScript and into markdown
-  here, so one set of words serves the repository and the app.
-
-**September 2026. Claims become the main character.**
-
-- Papers stopped being the unit. Tags moved onto claims, and a paper's
-  categories are now computed from them.
-- Extraction became a process with five gates, and the first six papers were
-  re-read under it.
-- The vocabulary was rebuilt bottom-up: a term is in it because a claim
-  needed it. The taxonomy's subpoints became a suggestion pool.
-- Citation expansion walks both directions, with a rising threshold, a model
-  scope scan, and a hard budget — no human in the loop.
-- The review screen became one question per claim, with add, adjust and
-  remove, and adjustments that carry the reviewer's wording into the corpus.
-- A verdict binds to the wording it was given. An id outlives the sentence
-  under it, so a verdict from August could otherwise land on a sentence
-  written in November.
-- Machine-checked sits between unreviewed and reviewed: the quote has been
-  verified verbatim against its source, which is real and is not review.
-
-**August 2026. The corpus and the surfaces.**
-
-- The filing site, with filings becoming pull requests so the audit trail is
-  the pull request list.
-- The graph in three dimensions, people included.
-- A read-only MCP server, so an assistant can query the corpus.
-- The scholarly pipeline: resolve, expand, and citation edges.
-- The taxonomy's leaf layer demoted to notes — 568 codes became {{topics}}.
-
-**Earlier. Foundations.**
-
-- The taxonomy, the data model, and portable releases.
-- Tooling folded in as resources with their own profile.
+**Earlier.** The taxonomy, the data model, portable releases, and tool
+profiles.

@@ -4,57 +4,57 @@ title: Design principles
 order: 3
 ---
 
-Six decisions explain nearly everything else here, including the things that
-look like limitations. Each one has a cost, and the cost is the point.
+Six decisions shape the corpus. Each has a cost.
 
-**The claim is the unit, not the paper.** A paper is a container. The
-thing worth linking is what it asserts, and two papers are almost never about
-the same thing while two sentences often are. Everything downstream follows:
-tags go on claims, so they can name one mechanism instead of a whole
-subfield; relations run between claims, so "who disagrees with this" has
-an answer more precise than "that paper, somewhere"; and a paper's categories
-are computed from its claims rather than assigned by hand, which is why a
-paper lands in several at once. The cost is that a paper is not in the library
-in any useful sense until somebody reads it down to its claims, which is why
-{{read}} of {{records}} records have claims and the rest are held with
-metadata only.
+## Claims are the unit
 
-**Provenance is the product.** Every claim carries the sentence it came
-from. Every edge that is an inference says so and carries the reasoning for
-it, because no source states that two claims disagree or that one paper's open
-question is an instance of another's. Anything a model drafted says it was
-drafted and is never readable as a person's judgment. The cost is volume:
-nothing can be added faster than it can be sourced.
+Tags, relations and categories attach to claims. A tag can name one
+mechanism. A relation can point at the exact claim someone disagrees with. A
+paper's categories are computed from its claims, so it can sit in several.
 
-**Machines admit, people judge.** Finding, resolving, admitting and tagging
-run unattended. Deciding whether a claim says what its source says does
-not, and never will. A verdict binds to the wording it was given, so
-re-extracting a sentence sends it back to the queue rather than carrying
-somebody's name onto words they never read. The cost is that the library grows
-only as fast as people read.
+**Cost:** a paper adds little until someone reads it down to its claims.
+{{read}} of {{records}} records have claims. The rest hold metadata only.
 
-**Open problems are found, not written.** This is the one thing here that a
-search engine cannot do, so it is worth saying how it works. When a paper says
-something is unresolved, that sentence is captured as a **gap** claim, in
-that paper's words. Gaps that turn out to be asking the same thing are
-clustered into a **question**, and each gap reaches it by an edge that keeps
-its own quote and its own paper. {{questions}} questions so far.
+## Everything shows its source
 
-Two numbers are kept apart deliberately: how many papers ask a question, and
-how many claims do. A question two papers ask is a claim about a
-field. A question one paper asks twice is that paper's framing. One number
-over both would let the second pass for the first. The cost is that this layer
-is only as good as the reading underneath it, and today exactly one question
-crosses papers.
+Every claim carries the sentence it came from. Every inferred edge is marked
+inferred and gives its reasoning. Anything a model drafted is marked as
+drafted and never shown as a person's judgment.
 
-**Counts, not scores.** How many people saved a thing, how many papers reach a
-question, how many claims have been reviewed. No ranking anybody has to
-take on faith, and no number that cannot be traced to the rows it came from.
-The cost is that nothing is sorted for you by importance.
+**Cost:** nothing can be added faster than it can be sourced.
 
-**Small on purpose.** Files in git rather than a database. A narrow
-corpus rather than a broad one: admitting everything cited by everything held
-measures out at roughly 4,900 records, 93% of them cited exactly once, and
-{{records}} curated records are worth more than 8,500 indiscriminate ones. The
-cost is that things you might expect to find are deliberately absent, and the
-scope test that kept them out is recorded on the refusal.
+## Machines admit, people judge
+
+Finding, resolving, admitting and tagging run on their own. Only a person
+decides whether a claim says what its source says. A verdict is tied to the
+wording it was given, so a redrafted claim goes back to the review queue.
+
+**Cost:** the library grows only as fast as people read.
+
+## Open questions come from the papers
+
+When a paper says something is unresolved, we store that sentence as a
+**gap** claim. Gaps that ask the same thing are grouped into a **question**,
+each with its own quote and paper. There are {{questions}} questions.
+
+We count papers and claims separately. A question two papers ask says
+something about the field. A question one paper asks twice is that paper's
+framing.
+
+**Cost:** this layer is only as good as the reading under it.
+
+## Counts, no scores
+
+We show how many people saved a record, how many papers reach a question and
+how many claims were reviewed. Every number traces back to its rows.
+
+**Cost:** nothing is ranked by importance.
+
+## Small and narrow
+
+The corpus is files in git, with a narrow scope. When we measured it,
+admitting everything our records cite would have meant about 4,900 records,
+93% of them cited once.
+
+**Cost:** some work you might expect is absent. Each refusal records the scope
+test that kept it out.

@@ -4,29 +4,26 @@ title: Reporting a problem
 order: 15
 ---
 
-Everything here is tracked in public, including the complaints. There is no
-inbox: every route below ends in an issue or a pull request on the repository,
-so you can follow what happens to it rather than wondering.
+Every route below ends in a public issue or pull request, so you can follow
+what happens to it.
 
 | If | Do this | It becomes |
 | --- | --- | --- |
-| A sentence on this page is wrong | **Something wrong here?** at the end of the section | an issue, with the section named |
-| You want to reword one | **Edit this section** — the markdown is the source | a pull request against `docs/about/` |
+| A sentence on this page is wrong | **Something wrong here?** at the end of the section | an issue naming the section |
+| You want to reword a section | **Edit this section**. The markdown is the source | a pull request against `docs/about/` |
 | A claim misreads its paper | Review it: add, adjust or remove | an issue, checked by a bot, then a pull request |
 | A paper is missing | Add it | a candidate for the scope scan |
-| A question is clustered wrongly | Open an issue naming the question id | an issue |
+| A question is grouped wrongly | Open an issue naming the question id | an issue |
 | Anything else | The feedback form | an issue you can follow and reply on |
 
-**Reviewing is the most useful thing.** {{reviewed}} of {{claims}}
-claims have been judged by a person. Every other number here is waiting on
-that one, and a verdict is recorded against your name in a pull request anyone
-can read.
+**Reviewing helps most.** {{reviewed}} of {{claims}} claims have been
+reviewed by a person, and every other number depends on that one. Your verdict
+is recorded under your name.
 
-**A wrong question is usually a wrong note.** Each clustered question carries
-a note saying why its claims are one question. If a cluster looks wrong,
-read that note first: either it describes a question the claims are not
-asking, or it is vague enough to cover anything. Both are worth an issue, and
-the note is the thing to quote.
+**A wrong question usually has a wrong note.** Each question has a note
+saying why its claims belong together. If a grouping looks wrong, the note
+either describes a question the claims don't ask, or is vague enough to cover
+anything. Quote the note in your issue.
 
-**Nothing is uploaded as you work.** A review lives in your browser until you
+**Nothing is uploaded as you work.** A review stays in your browser until you
 send it.
