@@ -1,0 +1,246 @@
+id: resource:arxiv:2602.21012
+resource_type: preprint
+title: International AI Safety Report 2026
+abstract: The International AI Safety Report 2026 synthesises the current scientific evidence
+  on the capabilities, emerging risks, and safety of general-purpose AI systems. The report
+  series was mandated by the nations attending the AI Safety Summit in Bletchley, UK. 29 nations,
+  the UN, the OECD, and the EU each nominated a representative to the report's Expert Advisory
+  Panel. Over 100 AI experts contributed, representing diverse perspectives and disciplines.
+  Led by the Report's Chair, these independent experts collectively had full discretion over
+  the report's content.
+authors:
+- Yoshua Bengio
+- Stephen Clare
+- Carina Prunkl
+- Maksym Andriushchenko
+- Ben Bucknall
+- Malcolm Murray
+- Rishi Bommasani
+- Stephen Casper
+- Tom Davidson
+- Raymond Douglas
+- David Duvenaud
+- Philip Fox
+- Usman Gohar
+- Rose Hadshar
+- Anson Ho
+- Tiancheng Hu
+- Cameron Jones
+- Sayash Kapoor
+- Atoosa Kasirzadeh
+- Sam Manning
+- Nestor Maslej
+- Vasilios Mavroudis
+- Conor McGlynn
+- Richard Moulange
+- Jessica Newman
+- Kwan Yee Ng
+- Patricia Paskov
+- Shalaleh Rismani
+- Girish Sastry
+- Elizabeth Seger
+- Scott Singer
+- Charlotte Stix
+- Lucia Velasco
+- Nicole Wheeler
+- Daron Acemoglu
+- Vincent Conitzer
+- Thomas G. Dietterich
+- Fredrik Heintz
+- Geoffrey Hinton
+- Nick Jennings
+- Susan Leavy
+- Teresa Ludermir
+- Vidushi Marda
+- Helen Margetts
+- John McDermid
+- Jane Munga
+- Arvind Narayanan
+- Alondra Nelson
+- Clara Neppel
+- Sarvapali D. Ramchurn
+- Stuart Russell
+- Marietje Schaake
+- Bernhard Schölkopf
+- Alvaro Soto
+- Lee Tiedrich
+- Gaël Varoquaux
+- Andrew Yao
+- Ya-Qin Zhang
+- Leandro Angelo Aguirre
+- Olubunmi Ajala
+- Fahad Albalawi
+- Noora AlMalek
+- Christian Busch
+- Jonathan Collas
+- André Carlos Ponce de Leon Ferreira de Carvalho
+- Amandeep Gill
+- Ahmet Halit Hatip
+- Juha Heikkilä
+- Chris Johnson
+- Gill Jolly
+- Ziv Katzir
+- Mary N. Kerema
+- Hiroaki Kitano
+- Antonio Krüger
+- Kyoung Mu Lee
+- José Ramón López Portillo
+- Aoife McLysaght
+- Oleksii Molchanovskyi
+- Andrea Monti
+- Mona Nemer
+- Nuria Oliver
+- Raquel Pezoa
+- Audrey Plonk
+- Balaraman Ravindran
+- Hammam Riza
+- Crystal Rugege
+- Haroon Sheikh
+- Denise Wong
+- Yi Zeng
+- Liming Zhu
+- Daniel Privitera
+- Sören Mindermann
+organizations:
+- Advanced Research + Invention Agency
+- Carnegie Endowment for International Peace
+- Carnegie Mellon University
+- Centre for the Governance of AI
+- Demos
+- European Union
+- Gradient
+- Gradient Institute
+- Harvard University
+- Institut national de recherche en sciences et technologies du numérique
+- Iowa State University
+- Israel Democracy Institute
+- Maastricht University
+- Massachusetts Institute of Technology
+- Mila - Quebec Artificial Intelligence Institute
+- Mozilla Foundation
+- Princeton University
+- Royal Society
+- SaferAI
+- Stanford University
+- Stony Brook University
+- Swiss Academy of Engineering Sciences SATW
+- The Alan Turing Institute
+- The Ethics Centre
+- University of California, Berkeley
+- University of Cambridge
+- University of Oxford
+- University of Toronto
+- Université de Montréal
+affiliations:
+  Yoshua Bengio:
+  - Mila - Quebec Artificial Intelligence Institute
+  - Université de Montréal
+  Carina Prunkl:
+  - Institut national de recherche en sciences et technologies du numérique
+  Ben Bucknall:
+  - University of Oxford
+  Malcolm Murray:
+  - SaferAI
+  Rishi Bommasani:
+  - Stanford University
+  Stephen Casper:
+  - Massachusetts Institute of Technology
+  David Duvenaud:
+  - University of Toronto
+  Usman Gohar:
+  - Iowa State University
+  Tiancheng Hu:
+  - University of Cambridge
+  Cameron Jones:
+  - Stony Brook University
+  Sayash Kapoor:
+  - Princeton University
+  Atoosa Kasirzadeh:
+  - Carnegie Mellon University
+  Sam Manning:
+  - Centre for the Governance of AI
+  Nestor Maslej:
+  - Stanford University
+  Vasilios Mavroudis:
+  - The Alan Turing Institute
+  Conor McGlynn:
+  - Harvard University
+  Jessica Newman:
+  - University of California, Berkeley
+  Patricia Paskov:
+  - University of Oxford
+  Shalaleh Rismani:
+  - Mila - Quebec Artificial Intelligence Institute
+  Elizabeth Seger:
+  - Demos
+  Scott Singer:
+  - Carnegie Endowment for International Peace
+  Lucia Velasco:
+  - Maastricht University
+  Nicole Wheeler:
+  - Advanced Research + Invention Agency
+  Daron Acemoğlu:
+  - Gradient
+  - Gradient Institute
+  Vincent Conitzer:
+  - Gradient
+  - Gradient Institute
+  Thomas G. Dietterich:
+  - Gradient
+  - Gradient Institute
+  F. Heintz:
+  - Gradient
+  - Gradient Institute
+  Geoffrey E. Hinton:
+  - Gradient
+  - Gradient Institute
+  Susan Leavy:
+  - Gradient
+  - Gradient Institute
+  Teresa B. Ludermir:
+  - Gradient
+  - Gradient Institute
+  Jane Munga:
+  - Royal Society
+  - Mozilla Foundation
+  - The Alan Turing Institute
+  - Israel Democracy Institute
+  - Swiss Academy of Engineering Sciences SATW
+  - The Ethics Centre
+  Sarvapali D. Ramchurn:
+  - Royal Society
+  - Mozilla Foundation
+  - The Alan Turing Institute
+  - Israel Democracy Institute
+  - Swiss Academy of Engineering Sciences SATW
+  - The Ethics Centre
+  Stuart Russell:
+  - European Union
+  Bernhard Schölkopf:
+  - Royal Society
+  - Mozilla Foundation
+  - The Alan Turing Institute
+  - Israel Democracy Institute
+  - Swiss Academy of Engineering Sciences SATW
+  - The Ethics Centre
+  Álvaro Soto:
+  - European Union
+  Ya-Qin Zhang:
+  - European Union
+  Noora AlMalek:
+  - European Union
+  Sören Mindermann:
+  - Mila - Quebec Artificial Intelligence Institute
+published_at: '2026-02-24'
+url: https://arxiv.org/abs/2602.21012
+doi: 10.48550/arXiv.2602.21012
+arxiv_id: '2602.21012'
+openalex_id: W7131428749
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #155 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-17'
