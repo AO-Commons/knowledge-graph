@@ -1,20 +1,8 @@
 # Adding many resources at once
 
-For an agent working through a reading list. If you have one or two papers,
-the [**Add** tab on the site](https://ao-commons.github.io/knowledge-graph/) is
-quicker — it resolves the paper, suggests topics and opens the issue for you.
+For an agent working through a reading list of twenty or more papers. For one or two, use the [**Add** tab on the site](https://ao-commons.github.io/knowledge-graph/), which resolves the paper, suggests topics and opens the issue.
 
-This path is for twenty.
-
-## What you are doing
-
-Turning a list of identifiers into records in `data/resources/`, one YAML file
-each, and opening a pull request with them.
-
-You are **not** deciding whether a paper belongs, or where it is filed. Records
-arrive `unreviewed` and get their topics confirmed by a person later. Adding
-something that turns out to be out of scope costs a revert; asserting a
-judgment nobody made costs more.
+You turn a list of identifiers into records in `data/resources/`, one YAML file each, and open a pull request. You do not decide whether a paper belongs or where it is filed. Records arrive `unreviewed`, and a person confirms topics later.
 
 ## Steps
 
@@ -25,9 +13,7 @@ python3 -m pip install -e '.[scholarly]'
 git checkout -b add/<something-describing-the-batch>
 ```
 
-Put the identifiers in a file, one per line. DOIs, arXiv ids, arXiv URLs, or a
-link to a tool's site. Markdown bullets, numbered lists, comments beginning `#`
-and trailing punctuation are all fine:
+Put the identifiers in a file, one per line: DOIs, arXiv ids, arXiv URLs, or links to a tool's site. Bullets, numbered lists, `#` comments and trailing punctuation are fine:
 
 ```
 # from the multi-agent safety reading list
@@ -37,19 +23,14 @@ and trailing punctuation are all fine:
 - https://arxiv.org/abs/2401.11880 [14.2, 5.2]
 ```
 
-Square brackets at the end of a line are taxonomy codes, if you already know
-where something belongs. Leave them off if you do not — a wrong code is worse
-than no code, because it looks like a judgment someone made.
-
-Then look before you write:
+Square brackets at the end of a line hold taxonomy codes. Add them only if you are sure. A wrong code looks like a judgment someone made.
 
 ```bash
 python3 scripts/bulk_add.py papers.txt            # says what it would do
 python3 scripts/bulk_add.py papers.txt --write    # writes the records
 ```
 
-Read the dry run. It reports four things: what it would add, what is already in
-the library, what repeats inside your own file, and what it could not resolve.
+The dry run reports what it would add, what the library already holds, what repeats in your file, and what it could not resolve.
 
 ```bash
 python3 -m pytest -q                              # the records must load
@@ -59,36 +40,22 @@ git push -u origin add/<branch> && gh pr create --fill
 
 ## Duplicates
 
-Handled for you, and reported rather than passed over.
+- An identifier already in the library is skipped and the original kept, across forms: `10.48550/arXiv.2502.14143` matches `https://arxiv.org/abs/2502.14143`.
+- A repeat in your file keeps its first appearance.
 
-An identifier already in the library is **skipped and the original kept** —
-including across forms, so `10.48550/arXiv.2502.14143` is recognized as the
-same paper as `https://arxiv.org/abs/2502.14143`. A repeat inside your own file
-keeps its first appearance, by the same rule.
+Don't re-add a skipped paper under a second id.
 
-If a record you expected is reported as already held, that is the right
-outcome. Do not force it in under a second id.
+## Resolution
 
-## What gets resolved for you
+Metadata comes from OpenAlex, then Semantic Scholar, then arXiv. arXiv decides for preprints, because index author records can point to someone with a similar name. If none has the paper, it is reported as failed. Add it through the Add tab with a title.
 
-Title, authors, abstract, date and identifiers, from OpenAlex, then Semantic
-Scholar, then arXiv — arXiv last and decisive for preprints, because it is the
-submission itself rather than an index over it, and index author records are
-sometimes a different person with a similar name.
+## Rate limits
 
-If none of the three has the paper, that identifier is reported as failed
-rather than filed under a guess. Add it through the site's Add tab with a title.
+The APIs are free and unauthenticated. The script waits 6 seconds between lookups (`--pause`). At 1 second, Semantic Scholar throttles and papers come back as not found. A few hundred identifiers is fine overnight. For thousands, split the list or ask first.
 
-## Being kind to the APIs
+## A good pull request
 
-All three are free and unauthenticated. The script pauses a second between
-lookups; leave that alone unless the batch is small. A few hundred identifiers
-is fine overnight. A few thousand is not — split it, or ask first.
-
-## What a good pull request looks like
-
-- One batch, one branch, described in a sentence: where the list came from.
-- Only `data/resources/` touched.
-- The dry-run output pasted into the description, so a reviewer can see what
-  was skipped and why.
-- No topic codes you are not sure of.
+- One batch per branch, with a sentence saying where the list came from.
+- Only `data/resources/` changed.
+- The dry-run output in the description.
+- No topic codes you are unsure of.
