@@ -45,7 +45,7 @@ streams:
     name: Definitions & boundaries
     about: What counts as an AO
     theme: How AOs work
-    curated: null
+    curated: Definitions and boundaries
     problems:
       - id: problem:where-an-ao-ends
         text: >-
