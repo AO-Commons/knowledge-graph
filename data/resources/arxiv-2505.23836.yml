@@ -1,0 +1,39 @@
+id: resource:arxiv:2505.23836
+resource_type: preprint
+title: Large Language Models Often Know When They Are Being Evaluated
+abstract: If AI models can detect when they are being evaluated, the effectiveness of evaluations
+  might be compromised. For example, models could have systematically different behavior during
+  evaluations, leading to less reliable benchmarks for deployment and governance decisions.
+  We investigate whether frontier language models can accurately classify transcripts based
+  on whether they originate from evaluations or real-world deployment, a capability we call
+  evaluation awareness. To achieve this, we construct a diverse benchmark of 1,000 prompts
+  and transcripts from 61 distinct datasets. These span public benchmarks (e.g., MMLU, SWEBench),
+  real-world deployment interactions, and agent trajectories from scaffolding frameworks (e.g.,
+  web-browsing agents). Frontier models clearly demonstrate above-random evaluation awareness
+  (Gemini-2.5-Pro reaches an AUC of $0.83$), but do not yet surpass our simple human baseline
+  (AUC of $0.92$). Furthermore, both AI models and humans are better at identifying evaluations
+  in agentic settings compared to chat settings. Additionally, we test whether models can
+  identify the purpose of the evaluation. Under multiple-choice and open-ended questioning,
+  AI models far outperform random chance in identifying what an evaluation is testing for.
+  Our results indicate that frontier models already exhibit a substantial, though not yet
+  superhuman, level of evaluation-awareness. We recommend tracking this capability in future
+  models.
+authors:
+- Joe Needham
+- Giles Edkins
+- Govind Pimpale
+- Henning Bartsch
+- Marius Hobbhahn
+published_at: '2025-05-28'
+url: https://arxiv.org/abs/2505.23836
+doi: 10.48550/arXiv.2505.23836
+arxiv_id: '2505.23836'
+openalex_id: W4417114549
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #151 by @ankeliu; identity and byline resolved
+  against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2026-12-17'
