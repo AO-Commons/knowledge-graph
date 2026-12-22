@@ -1,0 +1,76 @@
+id: resource:doi:10-68336-zt16zs18
+resource_type: peer-reviewed-paper
+title: An ontology of normative role design for LLM agent interactions in multi-agent systems
+abstract: Large language models (LLMs) are increasingly deployed as agents in multi-agent
+  systems, where their behaviour is shaped largely by the roles encoded in their system prompts.
+  These roles carry normative content, including obligations, permissions, and prohibitions
+  that govern how agents interact in a collective setting. Left unexamined, such design choices
+  can quietly shape how agents behave. Yet no framework exists for identifying normative roles
+  and mapping how they unfold across domains. This study develops a conceptual ontology for
+  examining how such roles are designed, what normative content they carry, and what outcomes
+  they produce. A systematic literature review of 724 papers yielded 40 studies, of which
+  38 were coded as the core of the ontology under a four-layer schema into 93 role conditions,
+  212 entities, and 516 relational triples. The results reveal that most role designs carry
+  partial normative content, prescribing how agents should behave but rarely making expectations
+  conditional on what other agents do, or specifying consequences for violation; that the
+  normative vocabulary grounding these designs is narrow, dominated by strategic-instrumental
+  framing while moral philosophy’s broader repertoire remains underused; that behaviour emerges
+  from the joint action of role, prompting method, model capability, domain, and interaction
+  rather than from the role alone; that 45% of role conditions exhibit at least one documented
+  failure mode, spanning model-capacity limits, design fragilities, and emergent interaction
+  dynamics; and that the simulation domain actively shapes which normative tools carry weight.
+  The study contributes (i) a conceptual ontology of normative role design, (ii) a reframing
+  of system prompts as normative documents, and (iii) a reusable coding schema for analysing
+  roles across multi-agent LLM studies. Together, they offer a basis for designing, evaluating,
+  and governing normative role design for LLM agents.
+authors:
+- Mohsen Hassan Nejad
+- José Braga de Vasconcelos
+- Danial Hooshyar
+organizations:
+- Institute for Systems Engineering and Computers
+- Instituto de Novas Tecnologias
+- Tallinn University
+- Universidade Lusófona
+affiliations:
+  Mohsen Hassan Nejad:
+  - Tallinn University
+  José Braga de Vasconcelos:
+  - Instituto de Novas Tecnologias
+  - Institute for Systems Engineering and Computers
+  - Universidade Lusófona
+  Danial Hooshyar:
+  - Tallinn University
+published_at: '2026-12-21'
+url: https://doi.org/10.68336/zt16zs18
+doi: 10.68336/zt16zs18
+openalex_id: W7253811992
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 14
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; CAMEL: Communicative
+  Agents for "Mind" Exploration of Large ; Can Large Language Model Agents Simulate Human
+  Trust Behavio; Chain-Of-Thought Prompting Elicits Reasoning in Large Langua; Constitutional
+  AI: Harmlessness from AI Feedback; Cooperate or Collapse: Emergence of Sustainable Cooperation
+  ; Generative Agents: Interactive Simulacra of Human Behavior; Language Models are Few-Shot
+  Learners; Multi-Agent Risks from Advanced AI; Playing repeated games with large language
+  models; Role play with large language models; The Rise and Potential of Large Language Model
+  Based Agents:; Toolformer: Language Models Can Teach Themselves to Use Tool; Training Language
+  Models to Follow Instructions with Human F. Scope scan by claude-opus-5: This is agent-specific
+  governance design: the normative content of roles, its documented failure modes, and the
+  dependence of behaviour on role-plus-model-plus-interaction all bear directly on how one
+  specifies and oversees authority granted to machine agents. No exclusion-register line applies
+  — it is not human collective decision theory, and removing the machine would leave nothing
+  of the finding. What changes because agents hold authority: It reframes system prompts as
+  normative documents and gives a schema for auditing whether an agent''s role actually encodes
+  obligations, permissions, prohibitions and violation consequences — the constitutional layer
+  you need when that agent exercises delegated authority rather than merely produces text.
+  Unreviewed, like everything that has not been through the review queue — and machine-admitted
+  as well as machine-resolved, so the scope judgment here is a model''s until a person confirms
+  it.'
+ingested_at: '2026-12-22'
+expansion_generation: 1

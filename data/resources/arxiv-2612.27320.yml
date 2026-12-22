@@ -1,0 +1,111 @@
+id: resource:arxiv:2612.27320
+resource_type: preprint
+title: 'From Assistants to Coworkers: AI Agents in the Enterprise'
+abstract: 'AI agents now read company records, use production tools, and sometimes act without
+  case-by-case approval. This paper studies them as deployments, not as models. We define
+  an enterprise agent as an agent that pursues partly specified goals, observes or acts on
+  an organization''s records, systems, members, or outside parties, and works under authority
+  granted by people in the organization. The definition separates three dimensions that are
+  often conflated under the word "autonomy": what the agent can do (capability), what it may
+  commit the organization to (authority), and how much work is assigned to it (delegation).
+  Enterprise readiness then depends on whether the capability an agent has shown supports
+  the authority it is granted and the work it is assigned. We propose a framework for analyzing
+  how enterprise agents, including those in current commercial products, are built, connected
+  to company systems, coordinated, evaluated, and governed. The evidence points to three limits
+  on what can be concluded. Better task performance does not by itself ensure that an agent
+  knows when not to act, exercises sound contextual judgment, or recovers safely from errors.
+  Testing individual components does not validate the system built from them. Moreover, benchmark
+  results do not show how an agent performs when work is delegated to it over time. We propose
+  a checklist for reporting evaluations and set out open research problems concerning evaluation,
+  authority, auditing, self-improvement, agents that expand their own authority, groups of
+  agents, and effects on work. We close with Boundary, a reference agent framework that records
+  each permission in a Connection between an Agent and an Enterprise Service, checks every
+  action against the relevant permissions, and stores learned guidance at the Agent, Service
+  type, or Connection level.'
+authors:
+- Yuchen Ma
+- Yue Huang
+- Xiaoda Wang
+- Shuhang Lin
+- Taicheng Guo
+- Hai Wang
+- Hang Hua
+- Fangxu Yu
+- Jiefeng Chen
+- Yixin Liu
+- Kai Zhang
+- Haitian Zheng
+- Wei Xiong
+- Defu Cao
+- Yuli Lin
+- Yuetai Li
+- Paulo Salem
+- Romain Froger
+- Liangliang Cao
+- Swadheen Shukla
+- Prakhar Mehrotra
+- Daksh Vasistha
+- Carl Yang
+- Yue Zhao
+- Jie Chen
+- Enze Xie
+- Xin Chen
+- Chien-Sheng
+- Wu
+- Silvio Savarese
+- Shafiq Rayhan Joty
+- Dan Roth
+- Xiangliang Zhang
+- Philip S. Yu
+- Kush Varshney
+- Stefan Feuerriegel
+- Michel Galley
+- Jianfeng Gao
+published_at: '2026-12-16'
+url: https://arxiv.org/abs/2612.27320
+doi: 10.48550/arXiv.2612.27320
+arxiv_id: '2612.27320'
+openalex_id: W7252884896
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 43
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AI Agents That Matter; AgentVerse: Facilitating Multi-Agent Collaboration and Explo;
+  Agentic AI Needs a Systems Theory; Agentic Harness Engineering: Observability-Driven Automatic
+  ; Agentic Misalignment: How LLMs Could Be Insider Threats; An Economy of AI Agents; AutoGen:
+  Enabling Next-Gen LLM Applications via Multi-Agent ; Automated Design of Agentic Systems;
+  CAMEL: Communicative Agents for "Mind" Exploration of Large ; CEO-Bench: Can Agents Play
+  the Long Game?; ChatDev: Communicative Agents for Software Development; CompeteAI: Understanding
+  the Competition Dynamics in Large L; Defeating Prompt Injections by Design; Embodied LLM
+  Agents Learn to Cooperate in Organized Teams; Fully Autonomous AI Agents Should Not be Developed;
+  Generative Agents: Interactive Simulacra of Human Behavior; Governing AI Agents; Gradual
+  Disempowerment: Systemic Existential Risks from Incr; GuardAgent: Safeguard LLM Agents by
+  a Guard Agent via Knowle; Humans and Automation: Use, Misuse, Disuse, Abuse; Improving Factuality
+  and Reasoning in Language Models throug; Incomplete Tasks Induce Shutdown Resistance in
+  Some Frontier; Infrastructure for AI Agents; Intelligent agents: theory and practice; Levels
+  of Autonomy for AI Agents; Magentic Marketplace: An Open-Source Environment for Studyin;
+  Magentic-One: A Generalist Multi-Agent System for Solving Co; MetaGPT: Meta Programming
+  for A Multi-Agent Collaborative Fr; MiniCorp: The Last Mile to an AI Agent Corporation;
+  Multi-Agent Risks from Advanced AI; OSWorld: Benchmarking Multimodal Agents for Open-Ended
+  Tasks; Remote Labor Index: Measuring AI Automation of Remote Work; SOTOPIA: Interactive
+  Evaluation for Social Intelligence in L; Scaling Large Language Model-based Multi-Agent
+  Collaboration; Strategic Collusion of LLM Agents: Market Division in Multi-; The Coasean
+  Singularity? Demand, Supply, and Market Design w; The Illusion of Multi-Agent Advantage;
+  Towards a Science of Scaling Agent Systems; TradingAgents: Multi-Agents LLM Financial Trading
+  Framework; Vending-Bench: A Benchmark for Long-Term Coherence of Autono; Virtual Agent Economies;
+  WebArena: A Realistic Web Environment for Building Autonomou; Why Do Multi-Agent LLM Systems
+  Fail?. Scope scan by claude-opus-5: This is squarely about organizations where machine agents
+  hold delegated operational authority — its core contributions concern authority grants,
+  authority expansion, auditing and governance of deployed agents. No exclusion-register line
+  applies; it is core scope, not background. What changes because agents hold authority: It
+  separates capability, authority and delegation as distinct design dimensions and ties enterprise
+  readiness to whether demonstrated capability supports the authority granted, giving a permission-recording
+  reference architecture and evaluation-reporting checklist for agents that act without case-by-case
+  approval. Unreviewed, like everything that has not been through the review queue — and machine-admitted
+  as well as machine-resolved, so the scope judgment here is a model''s until a person confirms
+  it.'
+ingested_at: '2026-12-22'
+expansion_generation: 1

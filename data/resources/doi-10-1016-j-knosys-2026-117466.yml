@@ -1,0 +1,64 @@
+id: resource:doi:10-1016-j-knosys-2026-117466
+resource_type: peer-reviewed-paper
+title: 'Multi-agent systems: A survey of explainability, failure analysis, debugging, recovery,
+  and future directions'
+authors:
+- Melkamu Abay Mersha
+- Tsion Abay
+- Abin Acharya
+- Himon Thakur
+- Hemant Khatiwada
+- Abenet Hailu
+- Jugal Kumar Kalita
+organizations:
+- Regent University
+- University of Colorado Colorado Springs
+- University of Gondar
+affiliations:
+  Melkamu Abay Mersha:
+  - Regent University
+  - University of Colorado Colorado Springs
+  Tsion Abay:
+  - Regent University
+  Abin Acharya:
+  - University of Colorado Colorado Springs
+  Himon Thakur:
+  - University of Colorado Colorado Springs
+  Hemant Khatiwada:
+  - University of Colorado Colorado Springs
+  Abenet Hailu:
+  - University of Gondar
+  Jugal Kumar Kalita:
+  - University of Colorado Colorado Springs
+published_at: '2026-12-14'
+url: https://doi.org/10.1016/j.knosys.2026.117466
+doi: 10.1016/j.knosys.2026.117466
+openalex_id: W7247542545
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 14
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AgentBench: Evaluating LLMs as Agents; AgentVerse: Facilitating Multi-Agent Collaboration
+  and Explo; AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent ; CAMEL: Communicative
+  Agents for "Mind" Exploration of Large ; ChatDev: Communicative Agents for Software Development;
+  Encouraging Divergent Thinking in Large Language Models thro; Explanation in artificial
+  intelligence: Insights from the so; Improving Factuality and Reasoning in Language Models
+  throug; Large Language Model based Multi-Agents: A Survey of Progres; Multi-Agent Collaboration
+  Mechanisms: A Survey of LLMs; Multi-Agent Risks from Advanced AI; Scalable Evaluation of
+  Multi-Agent Reinforcement Learning wi; Self-Refine: Iterative Refinement with Self-Feedback;
+  Why Do Multi-Agent LLM Systems Fail?. Scope scan by claude-opus-5: No exclusion-register
+  line applies; this is agent-specific operational material about diagnosing and recovering
+  from failures in systems of acting agents, not human collective decision-making. Its wide
+  citation across the library reflects that failure attribution and recovery are load-bearing
+  for how agentic organizations are supervised and held answerable. What changes because agents
+  hold authority: It consolidates the mechanisms — explainability, failure attribution, debugging
+  and recovery — by which a multi-agent system''s errors can be diagnosed and remediated,
+  which is exactly the oversight and accountability apparatus an organization needs when agents
+  act with delegated authority rather than under per-action human approval. Unreviewed, like
+  everything that has not been through the review queue — and machine-admitted as well as
+  machine-resolved, so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-22'
+expansion_generation: 1

@@ -1,0 +1,79 @@
+id: resource:doi:10-1145-3796507
+resource_type: peer-reviewed-paper
+title: 'Large Language Model-Based Agents for Software Engineering: A Survey'
+abstract: The recent advance in Large Language Models (LLMs) has shaped a new paradigm of
+  AI agents, i.e., LLM-based agents. Compared to standalone LLMs, LLM-based agents substantially
+  extend the versatility and expertise of LLMs by enhancing LLMs with the capabilities of
+  perceiving and utilizing external resources and tools. To date, LLM-based agents have been
+  applied and shown remarkable effectiveness in Software Engineering (SE). The synergy between
+  multiple agents and human interaction brings further promise in tackling complex real-world
+  SE problems. In this work, we present a comprehensive and systematic survey on LLM-based
+  agents for SE. We collect 124 papers and categorize them from two perspectives, i.e., the
+  SE and agent perspectives. In addition, we discuss open challenges and future directions
+  in this critical domain. The repository of this survey is at https://github.com/FudanSELab/Agent4SE-Paper-List.
+authors:
+- Liu Jun-wei
+- Kaixin Wang
+- Yixuan Chen
+- Xin Peng
+- Zhenpeng Chen
+- Lingming Zhang
+- Yiling Lou
+organizations:
+- Fudan University
+- Tsinghua University
+- University of Illinois Urbana-Champaign
+affiliations:
+  Liu Jun-wei:
+  - Fudan University
+  Kaixin Wang:
+  - Fudan University
+  Yixuan Chen:
+  - Fudan University
+  Xin Peng:
+  - Fudan University
+  Zhenpeng Chen:
+  - Tsinghua University
+  Lingming Zhang:
+  - University of Illinois Urbana-Champaign
+  Yiling Lou:
+  - University of Illinois Urbana-Champaign
+published_at: '2026-12-16'
+url: https://doi.org/10.1145/3796507
+doi: 10.1145/3796507
+openalex_id: W7133976416
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 22
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A Dynamic LLM-Powered Agent Network for Task-Oriented Agent ; A Survey on the Memory
+  Mechanism of Large Language Model-bas; A survey on large language model based autonomous
+  agents; ALFWorld: Aligning Text and Embodied Environments for Intera; AgentBench: Evaluating
+  LLMs as Agents; AgentVerse: Facilitating Multi-Agent Collaboration and Explo; AutoAgents:
+  A Framework for Automatic Agent Generation; Beyond the Imitation Game: Quantifying and extrapolating
+  the; CAMEL: Communicative Agents for "Mind" Exploration of Large ; ChatDev: Communicative
+  Agents for Software Development; Evaluating Large Language Models Trained on Code; Improving
+  Factuality and Reasoning in Language Models throug; Large Language Model based Multi-Agents:
+  A Survey of Progres; Large Language Models Are Zero-Shot Reasoners; MetaGPT: Meta Programming
+  for A Multi-Agent Collaborative Fr; Multi-Agent Collaboration: Harnessing the Power of Intellige;
+  Reflexion: language agents with verbal reinforcement learnin; SWE-agent: Agent-Computer
+  Interfaces Enable Automated Softwa; Scaling Large Language Model-based Multi-Agent Collaboration;
+  Self-Collaboration Code Generation via ChatGPT; Self-Refine: Iterative Refinement with Self-Feedback;
+  The Rise and Potential of Large Language Model Based Agents:. Scope scan by claude-opus-5:
+  The survey covers task-level agent capability and multi-agent/human-agent workflow design
+  in SE, not organizations where machine agents hold operational or decision authority, so
+  it fails the scope test on its own terms. It is nonetheless load-bearing for the field —
+  22 library papers cite it as the canonical map of multi-agent engineering practice — making
+  it a section 15 pointer rather than a refusal. What changes because agents hold authority:
+  Nothing directly — it surveys agent capability and multi-agent collaboration patterns for
+  software engineering tasks rather than how authority is delegated, bounded or audited, though
+  its taxonomy of agent roles, planning, memory and human-agent interaction is the substrate
+  much agentic-organization work builds on. Unreviewed, like everything that has not been
+  through the review queue — and machine-admitted as well as machine-resolved, so the scope
+  judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-22'
+expansion_generation: 1
+is_borrowed_background: true

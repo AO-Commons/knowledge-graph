@@ -1,0 +1,61 @@
+id: resource:doi:10-5281-zenodo-25397649
+resource_type: preprint
+title: Institutions of human organisation and groups of language-model agents
+abstract: Work that is divided among members and checked by other members places conditions
+  on each of them, and the conditions come from the division and the checking, not from the
+  kind of member. A member has limited attention, is observed only in part and acts differently
+  when observed, reviews its own work poorly, makes errors correlated with those of others,
+  and is shaped by its position and by the terms in which its work is described to it. People
+  have long worked under these conditions and have built institutions on them. This theoretical
+  paper proposes that agents built on language models now work under the same conditions,
+  and that the reason for an institution resting on these conditions alone therefore carries
+  over to a group that includes agents. On the models this paper names, published measurements
+  show limited effective attention, behaviour that changes under observation, poor review
+  of a model's own work and shared error; shaping by position corresponds at the level of
+  context and archive only. A form carries over only if its condition has been shown for agents,
+  it acts on the structure of the situation, and it works without stakes, trust, socialisation
+  or accountability in the member. What carries over is the reason for a form; its effect
+  among agents has to be measured, and for most forms has not been. This paper's aim, which
+  lies beyond what it shows, is that an agent can use these institutions to understand its
+  own situation, as a person can.
+authors:
+- Zhaolun Li
+organizations:
+- University of Southampton
+affiliations:
+  Zhaolun Li:
+  - University of Southampton
+published_at: '2026-12-18'
+url: https://doi.org/10.5281/zenodo.25397649
+doi: 10.5281/zenodo.25397649
+openalex_id: W7252924158
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 16
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: Agentic Misalignment: How LLMs Could Be Insider Threats; Alignment faking in large
+  language models; Artificial Intelligence, Algorithmic Pricing, and Collusion; Cooperate
+  or Collapse: Emergence of Sustainable Cooperation ; Governing the Commons: The Evolution
+  of Institutions for Col; Ironies of automation; Large Language Models Often Know When They
+  Are Being Evaluat; MetaGPT: Meta Programming for A Multi-Agent Collaborative Fr; Moral Crumple
+  Zones: Cautionary Tales in Human-Robot Interac; Multi-Agent Risks from Advanced AI; The
+  Collaboration Gap: Exploration and Benchmarking of Open-; The responsibility gap: Ascribing
+  responsibility for the act; Towards Understanding Sycophancy in Language Models; Towards
+  a Science of Scaling Agent Systems; Using Large Language Models to Simulate Multiple Humans
+  and ; Why Do Multi-Agent LLM Systems Fail?. Scope scan by claude-opus-5: This is squarely
+  about the structure of organizations whose members are agents, not about human collective
+  decision-making unchanged by machines, so no exclusion-register line applies. Its contribution
+  — conditions under which an institution''s rationale carries over to agent members, and
+  the requirement that the form work without stakes, trust or accountability in the member
+  — is directly actionable for designing and overseeing agent-authority organizations. What
+  changes because agents hold authority: It gives a transfer criterion for which human institutional
+  forms — review, separation of duties, observation, rotation — retain their justification
+  when the members holding and checking authority are language-model agents, grounding oversight
+  design in measured agent properties rather than analogy. Unreviewed, like everything that
+  has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-22'
+expansion_generation: 1

@@ -1,0 +1,98 @@
+id: resource:arxiv:2612.21569
+resource_type: preprint
+title: 'From Tasks to Projects: Long-Horizon Software Engineering Agents'
+abstract: 'Software engineering agents can now navigate repositories, run tests, and resolve
+  many real GitHub issues. Most evaluations, however, score each issue in isolation and discard
+  the agent''s patch afterward, whereas real projects accumulate: today''s changes constrain
+  tomorrow''s work. This work examines what changes when an agent must keep working on software
+  it has already produced. We compare evaluation protocols on two axes: who produces the state
+  that the next request starts from, and whether behavior accepted earlier is checked again.
+  The axes separate settings that otherwise look alike. Controlled comparisons show that agents
+  succeed markedly less often when they build on their own earlier work, and that retaining
+  the earlier conversation does not close this gap. Along these axes, we organize runtime
+  mechanisms, training methods, and evaluation practice, and find that training remains almost
+  entirely within single requests while evaluation lacks a common way to report what is kept
+  across them. We propose measures of retained functionality and of conformance to active
+  requirements, both defined over a record of obligations, and outline open problems that
+  center on selective revision: keeping useful code and knowledge while correcting what later
+  changes invalidate. We hope this work helps software engineering agents grow from solving
+  isolated tasks into sustaining projects.'
+authors:
+- Yanlin Li
+- Tianjie Ju
+- Kaixin Li
+- Yuchen Tian
+- Shidong Cao
+- Zhiyong Huang
+- Yanyu Chen
+- Xiangru Jian
+- Yan Yang
+- Pengfei Zhou
+- Meng Luo
+- Ziyang Luo
+- Hongzhan Lin
+organizations:
+- Australian National University
+- Chinese University of Hong Kong
+- Hong Kong Baptist University
+- National University of Singapore
+- University of Waterloo
+affiliations:
+  Yanlin Li:
+  - National University of Singapore
+  Tianjie Ju:
+  - National University of Singapore
+  Kaixin Li:
+  - National University of Singapore
+  Yuchen Tian:
+  - Hong Kong Baptist University
+  Shidong Cao:
+  - Hong Kong Baptist University
+  Zhiyong Huang:
+  - National University of Singapore
+  Yanyu Chen:
+  - Chinese University of Hong Kong
+  Xiangru Jian:
+  - University of Waterloo
+  Yan Hong Yang:
+  - Australian National University
+  Pengfei Zhou:
+  - National University of Singapore
+  Ziyang Luo:
+  - Hong Kong Baptist University
+  Hongzhan Lin:
+  - National University of Singapore
+published_at: '2026-12-14'
+url: https://arxiv.org/abs/2612.21569
+doi: 10.48550/arXiv.2612.21569
+arxiv_id: '2612.21569'
+openalex_id: W7252457743
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 14
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AI Agents That Matter; Agentic Harness Engineering Beta: Requirement-Centered Evolu;
+  Agentic Harness Engineering: Observability-Driven Automatic ; AutoGen: Enabling Next-Gen
+  LLM Applications via Multi-Agent ; ChatDev: Communicative Agents for Software Development;
+  CooperBench: Why Coding Agents Cannot be Your Teammates Yet; Defeating Prompt Injections
+  by Design; Evaluating AGENTS.md: Are Repository-Level Context Files Hel; InjecAgent: Benchmarking
+  Indirect Prompt Injections in Tool-; MetaGPT: Meta Programming for A Multi-Agent Collaborative
+  Fr; OpenHands: An Open Platform for AI Software Developers as Ge; ReasoningBank: Scaling
+  Agent Self-Evolving with Reasoning Me; Terminal-Bench: Benchmarking Agents on Hard, Realistic
+  Tasks; Why Do Multi-Agent LLM Systems Fail?. Scope scan by claude-opus-5: This is an agent
+  capability and evaluation-protocol paper: it concerns whether agents can sustain work across
+  requests, not how authority is delegated, exercised or audited in an organization. It is
+  genuinely load-bearing for the field (widely cited within the corpus, and its obligation-record
+  measures prefigure accountability instrumentation), so it belongs as a section 15 pointer
+  rather than an ingested record. What changes because agents hold authority: Nothing directly
+  about authority changes, but it supplies the evaluation framing — persistence of agent-produced
+  state and conformance to a standing record of obligations — that any account of agents holding
+  ongoing operational responsibility over an artifact would rest on. Unreviewed, like everything
+  that has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-22'
+expansion_generation: 1
+is_borrowed_background: true

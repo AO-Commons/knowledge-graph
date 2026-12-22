@@ -1,0 +1,66 @@
+id: resource:doi:10-21203-rs-3-rs-12126050-v1
+resource_type: preprint
+title: 'Agentic AI in Manufacturing: A Critical Review and a Verification-Gated Autonomy Framework
+  with a Reliability, Safety and Cost Simulation'
+abstract: 'Language-model agents that plan, call tools and act on their surroundings are increasingly
+  proposed for scheduling, process planning, PLC programming and shop-floor control, yet the
+  evidence that would justify giving them authority in production has not been examined closely.
+  This paper reviews that evidence critically. The review rests on 143 sources: a core corpus
+  of 60 works on agentic AI and a supporting corpus of 83 works on digital twins, data assimilation,
+  uncertainty quantification and change detection. The search protocol, eligibility rules
+  and evidence-coding scheme are reported in full. Of the 19 manufacturing studies in the
+  core corpus, 5 are reviews or conceptual frameworks, 9 are simulation or benchmark studies
+  and 5 are laboratory testbeds; none reports an industrial production deployment. Four weaknesses
+  recur: dependence on simulation, comparison with weak baselines, success reported as a single
+  mean rather than as repeatability, and safety handled at the level of the prompt. To make
+  the critique quantitative, the paper proposes Verification-Gated Autonomy (VGA), a framework
+  that pairs six architectures (A0 to A5) with the assurance layers each requires and supplies
+  closed-form expressions for completion, safe halt, unsafe action, pass^k and expected cost.
+  The closed forms agree with an event-level Monte Carlo simulation to within 0.0008 (400,000
+  episodes per architecture). At a 12-step horizon an ungated multi-agent design completes
+  36.0% of episodes and acts unsafely in 64.0%; a critic gate with deterministic tools (A4)
+  raises completion to 69.1% and lowers unsafe action to 9.8%, and human review of residual
+  risk (A5) gives 92.2% and 6.1%. Under the assumed losses only two designs ever minimise
+  expected cost: A5 when an unsafe action is cheap, and the scripted workflow A0 once an unsafe
+  action costs more than roughly $750 (24 steps) to $4,217 (4 steps). Token price has no meaningful
+  effect on the ranking. The paper then links the critic''s detection probability, treated
+  as a constant in the model, to calibrated uncertainty, conformal prediction and sequential
+  change detection, and argues that the validity horizon of the supporting digital twin limits
+  how long a gate can be trusted. The numerical results are conditional on the model and its
+  assumed parameters and do not validate any deployed agent. A reporting checklist and a research
+  agenda close the paper.'
+authors:
+- Arjun Kalath
+published_at: '2026-12-21'
+url: https://doi.org/10.21203/rs.3.rs-12126050/v1
+doi: 10.21203/rs.3.rs-12126050/v1
+openalex_id: W7253864065
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 14
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AI Agents vs. Agentic
+  AI: A Conceptual taxonomy, application; AgentBench: Evaluating LLMs as Agents; AutoGen:
+  Enabling Next-Gen LLM Applications via Multi-Agent ; Chain-Of-Thought Prompting Elicits
+  Reasoning in Large Langua; Generative Agents: Interactive Simulacra of Human Behavior; Intelligent
+  agents: theory and practice; MetaGPT: Meta Programming for A Multi-Agent Collaborative Fr;
+  Not What You''ve Signed Up For: Compromising Real-World LLM-I; Prompt Injection attack against
+  LLM-integrated Applications; ReAct: Synergizing Reasoning and Acting in Language Models;
+  Reflexion: language agents with verbal reinforcement learnin; Toolformer: Language Models
+  Can Teach Themselves to Use Tool; Why Do Multi-Agent LLM Systems Fail?. Scope scan by claude-opus-5:
+  This is squarely about machine agents holding operational authority over production processes
+  and the verification gates and human-in-the-loop escalation that condition that authority,
+  plus an evidence audit showing no deployment justifies it yet. No exclusion-register line
+  applies; it is agent-specific oversight and accountability design, not general human decision-making
+  or financial engineering. What changes because agents hold authority: It supplies a graduated
+  autonomy ladder (A0–A5) with closed-form reliability, safe-halt, unsafe-action and expected-cost
+  expressions, so a designer can choose how much operational authority to delegate to an agent,
+  what assurance layer must gate it, and when human review or a scripted workflow dominates
+  on cost. Unreviewed, like everything that has not been through the review queue — and machine-admitted
+  as well as machine-resolved, so the scope judgment here is a model''s until a person confirms
+  it.'
+ingested_at: '2026-12-22'
+expansion_generation: 1

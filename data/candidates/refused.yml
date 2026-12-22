@@ -4176,6 +4176,21 @@ refused:
   refused_on: '2026-11-24'
   times_refused: 1
   first_refused_on: '2026-11-24'
+- key: doi:10.1145/3874851
+  generation: 1
+  support: 15
+  cited_by: []
+  reasoning: 'This is general language-technology background, the same category as the optimization
+    and neural-architecture work our papers routinely cite without it belonging here; it is a conversational-capability
+    history, not an evaluation suite or method the agentic-organization literature builds on in
+    a load-bearing way. Its citation count within the library reflects the ubiquity of LLM-agent
+    provenance claims rather than scope. What changes because agents hold authority: Nothing — it
+    surveys the NLP lineage of task-oriented and open-domain dialogue systems and says nothing about
+    agents holding operational or decision authority.'
+  judged_by: claude-opus-5
+  refused_on: '2026-12-22'
+  times_refused: 1
+  first_refused_on: '2026-12-22'
 - key: doi:10.1162/coli_a_00502
   generation: 1
   support: 2
@@ -4720,6 +4735,20 @@ refused:
   refused_on: '2026-09-29'
   times_refused: 1
   first_refused_on: '2026-09-29'
+- key: doi:10.3390/ai7120545
+  generation: 1
+  support: 23
+  cited_by: []
+  reasoning: 'This is a general architecture/capability review of the sort the brief warns about
+    — our papers cite neural architectures and general AI framings broadly, and that does not make
+    them in scope. It is not an evaluation suite or a foundational method the agentic-organization
+    field builds on, so it does not qualify as a section 15 pointer either. What changes because
+    agents hold authority: Nothing — it is a technical taxonomy of generative AI capability layers
+    and failure modes, with no claim about authority, delegation, or organizational control.'
+  judged_by: claude-opus-5
+  refused_on: '2026-12-22'
+  times_refused: 1
+  first_refused_on: '2026-12-22'
 - key: doi:10.3390/applmech7040081
   generation: 2
   support: 3
@@ -4902,6 +4931,69 @@ refused:
   refused_on: '2026-10-27'
   times_refused: 8
   first_refused_on: '2026-09-15'
+- key: doi:10.5281/zenodo.25074626
+  generation: 1
+  support: 19
+  cited_by: []
+  reasoning: 'This is a mass-produced omnibus volume (34 manuscripts in one day''s output) spanning
+    everything from photonic benchmarks to machine consciousness, with no reusable method, dataset
+    or result for agent-authority organizations; its benchmark-validity theme (Goodhart, sandbagging,
+    contamination) is already covered far better by dedicated evaluation work. It is neither in
+    scope nor genuinely load-bearing, so it fails the borrowed-background test too. What changes
+    because agents hold authority: Nothing — it is a bulk-volume compilation of general AI evaluation
+    commentary with no specific finding about designing, operating or overseeing an organization
+    where agents hold authority.'
+  judged_by: claude-opus-5
+  refused_on: '2026-12-22'
+  times_refused: 1
+  first_refused_on: '2026-12-22'
+- key: doi:10.5281/zenodo.25169687
+  generation: 1
+  support: 14
+  cited_by: []
+  reasoning: 'The volume surveys AGI-timeline forecasting methods (expert surveys, prediction markets,
+    bio-anchors, scaling extrapolation, narrative scenarios) and speculative coinages, none of which
+    concerns machine agents holding operational or decision authority; its autonomous-agent and
+    multi-agent sections are forecast targets, not governance design. It is also not load-bearing
+    method the field builds on — forecasting technique is adjacent general background at best —
+    so it fails both the scope test and the borrowed-background bar. What changes because agents
+    hold authority: Nothing — it is a bulk compilation of AI-forecasting scenarios and speculative
+    intelligence taxonomies, with no finding that alters how an organization delegating authority
+    to agents is designed, operated or held accountable.'
+  judged_by: claude-opus-5
+  refused_on: '2026-12-22'
+  times_refused: 1
+  first_refused_on: '2026-12-22'
+- key: doi:10.5281/zenodo.25260827
+  generation: 2
+  support: 18
+  cited_by: []
+  reasoning: 'This is mass-produced philosophical commentary on AI hype, anthropomorphism and author-proposed
+    intelligence labels, not work on machine agents holding operational or decision authority, and
+    it is not a foundational method or evaluation the field builds on. Citation counts from library
+    papers do not establish scope, as the brief warns. What changes because agents hold authority:
+    Nothing — it is a volume of bulk-generated critique essays about AI concepts and coined terminology,
+    with no bearing on how an organization delegating authority to agents would be designed, operated
+    or held accountable.'
+  judged_by: claude-opus-5
+  refused_on: '2026-12-22'
+  times_refused: 1
+  first_refused_on: '2026-12-22'
+- key: doi:10.5281/zenodo.25310030
+  generation: 1
+  support: 16
+  cited_by: []
+  reasoning: 'The volume is AI-theory taxonomy and definitional comparison, not about organizations
+    where machine agents hold operational or decision authority, and it is not load-bearing method
+    or evaluation infrastructure for that field. Heavy citation within the corpus appears to reflect
+    a self-referential dissertation series rather than scope relevance. What changes because agents
+    hold authority: Nothing — this is a comparison of intelligence-definition frameworks (Legg-Hutter,
+    Chollet, AGI levels, IIT, thermodynamic limits) with no bearing on how agents hold or exercise
+    organizational authority.'
+  judged_by: claude-opus-5
+  refused_on: '2026-12-22'
+  times_refused: 1
+  first_refused_on: '2026-12-22'
 - key: doi:10.5753/stil.2026.26566
   generation: 2
   support: 3

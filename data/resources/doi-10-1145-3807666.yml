@@ -1,0 +1,101 @@
+id: resource:doi:10-1145-3807666
+resource_type: peer-reviewed-paper
+title: 'Navigating the Risks: A Survey of Security and Privacy Threats in LLM-Based Agents'
+abstract: Large Language Models (LLMs) are increasingly embedded into software engineering
+  workflows as autonomous or semi-autonomous agents for code generation, test synthesis, tool
+  orchestration, and end-to-end task automation. While these agentic capabilities promise
+  substantial productivity and quality gains, they also introduce distinct security and privacy
+  risks at the levels of artifacts, processes, and socio-technical deployment pipelines. These
+  risks threaten the trustworthiness of LLM-powered software and complicate core engineering
+  activities such as specification, design, verification, maintenance, and governance. This
+  survey systematizes the threat landscape for LLM-based agents from a software engineering
+  perspective. We propose a taxonomy organized by threat sources and their impacts across
+  the software lifecycle, explicitly capturing cross-module and cross-stage attack surfaces
+  (e.g., tool-use mediation, memory management, and environment interaction). We further distill
+  six agent features grounded in information-flow and control-flow properties that shape risk
+  exposure. We synthesize current mitigation techniques and their limitations for each feature,
+  and conduct four case studies on web search, gaming, navigation, and software development
+  to illustrate practical risks and failure modes. Building on these analyses, we outline
+  research directions in data, methodology, and policy to guide the development of secure
+  and trustworthy LLM-based agents.
+authors:
+- Yuyou Gan
+- Yi Yang
+- Z W
+- Ping He
+- Rui Zeng
+- Yiming Wang
+- Qingming Li
+- Chunyi Zhou
+- Songze Li
+- Ting Wang
+- Yunjun Gao
+- Yingcai Wu
+- Shouling Ji
+organizations:
+- Southeast University
+- Stony Brook University
+- Zhejiang University
+affiliations:
+  Yuyou Gan:
+  - Zhejiang University
+  Yi Yang:
+  - Zhejiang University
+  Z W:
+  - Zhejiang University
+  Ping He:
+  - Zhejiang University
+  Rui Zeng:
+  - Zhejiang University
+  Yiming Wang:
+  - Zhejiang University
+  Qingming Li:
+  - Zhejiang University
+  Chunyi Zhou:
+  - Zhejiang University
+  Songze Li:
+  - Southeast University
+  Ting Wang:
+  - Stony Brook University
+  Yunjun Gao:
+  - Zhejiang University
+  Yingcai Wu:
+  - Zhejiang University
+  Shouling Ji:
+  - Zhejiang University
+published_at: '2026-12-16'
+url: https://doi.org/10.1145/3807666
+doi: 10.1145/3807666
+openalex_id: W7160556498
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 18
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A Survey on the Memory Mechanism of Large Language Model-bas; A survey on large
+  language model based autonomous agents; Benchmarking and Defending against Indirect Prompt
+  Injection; ChatDev: Communicative Agents for Software Development; Do As I Can, Not As I
+  Say: Grounding Language in Robotic Aff; Generative Agents: Interactive Simulacra of Human
+  Behavior; Holistic Evaluation of Language Models; InjecAgent: Benchmarking Indirect Prompt
+  Injections in Tool-; Llama 2: Open Foundation and Fine-Tuned Chat Models; MetaGPT: Meta
+  Programming for A Multi-Agent Collaborative Fr; Not What You''ve Signed Up For: Compromising
+  Real-World LLM-I; Toolformer: Language Models Can Teach Themselves to Use Tool; Training
+  Language Models to Follow Instructions with Human F; Training a Helpful and Harmless Assistant
+  with Reinforcement; Tree of Thoughts: Deliberate Problem Solving with Large Lang; TruthfulQA:
+  Measuring How Models Mimic Human Falsehoods; Voyager: An Open-Ended Embodied Agent with
+  Large Language Mo; WebGPT: Browser-assisted question-answering with human feedb. Scope scan
+  by claude-opus-5: This is a software-engineering threat taxonomy for LLM agents rather than
+  a treatment of organizations where agents hold decision authority, so it is foundational
+  safety literature the field builds on rather than in-scope material. Heavy citation by library
+  papers plus its direct bearing on controls over autonomous tool-using agents makes it worth
+  holding as a section 15 pointer. What changes because agents hold authority: It catalogues
+  the attack surfaces (tool mediation, memory, environment interaction) that an agent with
+  delegated operational authority exposes, which informs but does not itself specify oversight
+  or accountability structures. Unreviewed, like everything that has not been through the
+  review queue — and machine-admitted as well as machine-resolved, so the scope judgment here
+  is a model''s until a person confirms it.'
+ingested_at: '2026-12-22'
+expansion_generation: 1
+is_borrowed_background: true

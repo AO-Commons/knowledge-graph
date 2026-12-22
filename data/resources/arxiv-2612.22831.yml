@@ -1,0 +1,69 @@
+id: resource:arxiv:2612.22831
+resource_type: preprint
+title: 'ConstructionBench: How Does Collaborative Visual Construction Scale?'
+abstract: Collaborating in the physical world requires agents to plan their work, keep track
+  of progress, and coordinate their actions. How well do these abilities scale as AI agent
+  teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together
+  to assemble jigsaw puzzles and 3D brick structures in a shared environment, where their
+  actions can help or interfere with one another. Across frontier models, we find that larger
+  teams generally build faster, but with diminishing returns. Doubling a jigsaw team from
+  one to two agents yields a median 1.7$\times$ speedup, compared with 1.2$\times$ from 16
+  to 32 agents. Larger tasks benefit more from additional agents, but oversized teams can
+  perform worse. Tasks requiring agents to move objects together take longer, but benefit
+  more from additional agents than tasks without such constraints. ConstructionBench provides
+  a foundation for studying how AI agents coordinate and build together in shared physical
+  environments.
+authors:
+- Jasin Cekinmez
+- Addison J. Wu
+- Thomas L. Griffiths
+- Zhuang Liu
+- Karthik Narasimhan
+organizations:
+- Princeton University
+affiliations:
+  Jasin Cekinmez:
+  - Princeton University
+  Addison J. Wu:
+  - Princeton University
+  Thomas L. Griffiths:
+  - Princeton University
+  Zhuang Liu:
+  - Princeton University
+  Karthik R Narasimhan:
+  - Princeton University
+published_at: '2026-12-14'
+url: https://arxiv.org/abs/2612.22831
+doi: 10.48550/arXiv.2612.22831
+arxiv_id: '2612.22831'
+openalex_id: W7252478162
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 17
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AgentBench: Evaluating LLMs as Agents; AgentVerse: Facilitating Multi-Agent Collaboration
+  and Explo; CAMEL: Communicative Agents for "Mind" Exploration of Large ; CEO-Bench: Can
+  Agents Play the Long Game?; ChatDev: Communicative Agents for Software Development; Cooperate
+  or Collapse: Emergence of Sustainable Cooperation ; Encouraging Divergent Thinking in Large
+  Language Models thro; Improving Factuality and Reasoning in Language Models throug; Language
+  model teams as distributed systems; MetaGPT: Meta Programming for A Multi-Agent Collaborative
+  Fr; OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks; On the Utility of Learning
+  about Humans for Human-AI Coordin; Scaling Large Language Model-based Multi-Agent Collaboration;
+  Towards a Science of Scaling Agent Systems; Vending-Bench: A Benchmark for Long-Term Coherence
+  of Autono; Voyager: An Open-Ended Embodied Agent with Large Language Mo; Why Do Multi-Agent
+  LLM Systems Fail?. Scope scan by claude-opus-5: This is an evaluation suite for multi-agent
+  coordination in a shared environment, structurally the same kind of record as Melting Pot,
+  which the library holds as a section 15 pointer rather than ingesting as scope. No exclusion-register
+  line bars it; it is load-bearing method/measurement background for the field but is not
+  itself about organizations where agents hold operational or decision authority. What changes
+  because agents hold authority: Nothing directly — it measures coordination throughput as
+  agent teams scale, not how authority is delegated, exercised or overseen, though its diminishing-returns
+  findings inform how large an autonomous agent team is worth staffing. Unreviewed, like everything
+  that has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-22'
+expansion_generation: 1
+is_borrowed_background: true

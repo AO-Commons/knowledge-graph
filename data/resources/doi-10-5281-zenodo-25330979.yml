@@ -1,0 +1,76 @@
+id: resource:doi:10-5281-zenodo-25330979
+resource_type: preprint
+title: 'From the Internet of Things to the Internet of Agents: Networking Infrastructure for
+  Autonomous AI Systems'
+abstract: 'Networks were built to connect people, hosts and,more recently, billions of sensors
+  and actuators. A new class ofendpoint is now arriving: autonomous agents built around largelanguage
+  models that keep memory, call tools, delegate workto one another and act on behalf of people
+  and organizations. Production measurements already show that agent workloadsdiffer sharply
+  from both conventional Internet traffic and singleshotmodel inference: sessions are stateful
+  and long lived, eachuser request unfolds into loops of model and tool calls, contextsgrow
+  at every step, and cached state determines cost. Interoperabilityprotocols such as the Model
+  Context Protocol andthe Agent2Agent protocol are spreading quickly, and standardsbodies
+  have started work on agent dialog management and agentidentity. We argue that the Internet
+  of Agents (IoA) is firstof all a networking and systems problem, and we survey itfrom that
+  angle, as networking for agents rather than agentsfor networking. Starting from the evolution
+  of the Internet ofThings into the IoA, we propose an eight-dimension taxonomyand an end-to-end
+  reference architecture in which infrastructure,connectivity, serving, communication, coordination
+  and applicationlayers are flanked by trust, management and knowledgeplanes. We then review
+  agent communication protocols, agenticserving and traffic engineering, integration with
+  6G, Open RANand core-network analytics, zero-trust identity and delegation,and evaluation
+  practice. On the modeling side, this paperformulates a joint communication and computation
+  frameworkwith five task-level metrics (completion latency, successful tasksper joule, communication
+  overhead per completed task, coordinationlatency and task-level reliability). Seven reproduciblesimulations
+  illustrate the framework on tier placement, cacheawarerouting, coordination topologies,
+  delegated authorization,malicious agents, workflow recovery and joint resource design. We
+  close by mapping standardization activity across the IETF,3GPP, ETSI, ITU-T, NIST and open-source
+  foundations and byoutlining a short-, medium- and long-term research roadmap.'
+authors:
+- Ahmed Refaey Hussein
+- Bello Yahuza
+organizations:
+- University of Guelph
+affiliations:
+  Ahmed Refaey Hussein:
+  - University of Guelph
+  Bello Yahuza:
+  - University of Guelph
+published_at: '2026-12-17'
+url: https://doi.org/10.5281/zenodo.25330979
+doi: 10.5281/zenodo.25330979
+openalex_id: W7252668471
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 19
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AgentBench: Evaluating
+  LLMs as Agents; AgentVerse: Facilitating Multi-Agent Collaboration and Explo; AutoGen: Enabling
+  Next-Gen LLM Applications via Multi-Agent ; CAMEL: Communicative Agents for "Mind" Exploration
+  of Large ; Chain-Of-Thought Prompting Elicits Reasoning in Large Langua; Generative Agents:
+  Interactive Simulacra of Human Behavior; Improving Factuality and Reasoning in Language
+  Models throug; InjecAgent: Benchmarking Indirect Prompt Injections in Tool-; Intelligent
+  agents: theory and practice; Large Language Model based Multi-Agents: A Survey of Progres;
+  MetaGPT: Meta Programming for A Multi-Agent Collaborative Fr; Not What You''ve Signed Up
+  For: Compromising Real-World LLM-I; Open Challenges in Multi-Agent Security: Towards Secure
+  Syst; Reflexion: language agents with verbal reinforcement learnin; The Rise and Potential
+  of Large Language Model Based Agents:; Toolformer: Language Models Can Teach Themselves
+  to Use Tool; Tree of Thoughts: Deliberate Problem Solving with Large Lang; Why Do Multi-Agent
+  LLM Systems Fail?. Scope scan by claude-opus-5: This is a systems-and-networking survey
+  (MCP/A2A protocols, 6G/Open RAN integration, traffic engineering, task-level metrics) that
+  is genuinely load-bearing infrastructure for inter-agent operation and is widely cited by
+  the corpus, but it is not itself about organizations where agents hold operational or decision
+  authority. Its delegated-authorization and agent-identity material brushes the reputation/sybil
+  line read as in-scope only where an agent acts on the signal to exercise authority, which
+  here is a simulation illustration rather than the paper''s subject, so it is held as a section
+  15 pointer. What changes because agents hold authority: Very little directly — it specifies
+  the networking, serving and zero-trust identity/delegation substrate on which agent-to-agent
+  authority is exercised, but its findings are about latency, energy and protocol design rather
+  than how authority is granted, bounded or accounted for. Unreviewed, like everything that
+  has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-22'
+expansion_generation: 1
+is_borrowed_background: true

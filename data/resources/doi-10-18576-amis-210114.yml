@@ -1,0 +1,74 @@
+id: resource:doi:10-18576-amis-210114
+resource_type: peer-reviewed-paper
+title: A Mathematical Review of Statistical Evaluation, Reliability, and Risk in LLM-Based
+  Software Engineering Agents
+abstract: 'Context. Agents built on large language models (LLMs) now read issue reports, explore
+  repositories, call tools, run test suites and submit patches with little or no human intervention.
+  Their progress is usually summarised by a single number: the fraction of benchmark tasks
+  whose hidden tests pass. Objective. This review asks what that number estimates, how accurately
+  and reliably it is estimated, how representative agent systems differ when they are described
+  in a common framework, and which additional quantities are needed before an evaluation can
+  support claims about dependability, security and cost. Method. We conduct a structured critical
+  review of the literature on code-generation benchmarks, repository-level issue resolution,
+  agent architectures, statistical methodology for model evaluation, software reliability
+  engineering and LLM security, and we re-express the main evaluation constructs in a common
+  probabilistic notation. Results. We formalise the coding agent as a partially observable
+  decision process whose outcome is filtered through an imperfect test oracle, and use this
+  model to compare three representative systems (SWE-agent, AutoCodeRover and Agentless).
+  We derive unbiased estimators and variances for pass@k, passk and repeated-run resolve rates;
+  show how oracle false-positive and false-negative rates bias leaderboard scores and how
+  they can be corrected; give clustered, paired and multiplicity-adjusted inference procedures
+  with explicit power calculations, together with an assessment of the accuracy and numerical
+  reliability of each procedure; model long-horizon failure with absorbing Markov chains and
+  survival functions; describe contamination as a mixture problem; frame cost and test-time
+  scaling as constrained optimisation over a Pareto frontier; and connect security gating
+  and reward hacking to conformal risk control and proxy-reward divergence. Each topic is
+  accompanied by a critical assessment of the limitations of prior studies. Conclusion. A
+  resolve rate is a conditional, noisy and oracle-dependent estimate. We propose a reporting
+  checklist and a prioritised map of research gaps that move the evaluation of software engineering
+  agents from point estimates toward quantified, falsifiable guarantees.'
+authors:
+- Ahod Alghuried
+- Mozamel M. Saeed
+organizations:
+- Prince Sattam Bin Abdulaziz University
+affiliations:
+  Ahod Alghuried:
+  - Prince Sattam Bin Abdulaziz University
+  Mozamel M. Saeed:
+  - Prince Sattam Bin Abdulaziz University
+published_at: '2027-01-01'
+url: https://doi.org/10.18576/amis/210114
+doi: 10.18576/amis/210114
+openalex_id: W7252598013
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 2 by citation expansion: cites 16
+  records already held, which is at or above the threshold of 3 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AI Agents That Matter;
+  AgentBench: Evaluating LLMs as Agents; ChatDev: Communicative Agents for Software Development;
+  Concrete Problems in AI Safety; Evaluating Large Language Models Trained on Code; Large
+  Language Monkeys: Scaling Inference Compute with Repea; MetaGPT: Meta Programming for A
+  Multi-Agent Collaborative Fr; Not What You''ve Signed Up For: Compromising Real-World LLM-I;
+  Proximal Policy Optimization Algorithms; ReAct: Synergizing Reasoning and Acting in Language
+  Models; Reflexion: language agents with verbal reinforcement learnin; SWE-agent: Agent-Computer
+  Interfaces Enable Automated Softwa; The Rise and Potential of Large Language Model Based
+  Agents:; Toolformer: Language Models Can Teach Themselves to Use Tool; Training Language
+  Models to Follow Instructions with Human F. Scope scan by claude-opus-5: This is evaluation
+  and reliability methodology for autonomous coding agents, load-bearing for anyone setting
+  competence thresholds before granting agents operational authority, which is exactly the
+  section 15 ''foundational method the field builds on'' case. No exclusion-register line
+  bars it; it is simply about measurement rather than about organizations where agents decide.
+  What changes because agents hold authority: It supplies the statistical machinery — oracle-corrected
+  resolve rates, clustered and multiplicity-adjusted inference, absorbing-Markov long-horizon
+  failure models, conformal risk gating — that an organization would need to justify delegating
+  merge or deploy authority to a coding agent, but it does not itself address how that authority
+  is held or overseen. Unreviewed, like everything that has not been through the review queue
+  — and machine-admitted as well as machine-resolved, so the scope judgment here is a model''s
+  until a person confirms it.'
+ingested_at: '2026-12-22'
+expansion_generation: 2
+is_borrowed_background: true
