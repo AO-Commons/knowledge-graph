@@ -13,7 +13,7 @@ The Knowledge Graph is in early preview. We're adding research, improving the ta
 <!-- stats:start -->
 | | |
 |---|---|
-| Records | 579 papers, tools, deployments, benchmarks, and reports |
+| Records | 590 papers, tools, deployments, benchmarks, and reports |
 | Papers with claims | 42 |
 | Claims | 1182, of which 43 have been checked by a person against the paper |
 | Open questions | 23, grouped from questions the papers say are unanswered |
