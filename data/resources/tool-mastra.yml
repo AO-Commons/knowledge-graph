@@ -1,0 +1,96 @@
+id: resource:tool:mastra
+resource_type: code-tool
+title: Mastra
+description: 'Vendor README for Mastra, an Apache-2.0 (with source-available `ee/`) TypeScript
+  agent framework from a YC W25 company, covering agents, tool use, graph workflows, memory,
+  MCP server authoring, evals and observability. For an organization designer the interesting
+  point is the asymmetry: the framework hands agents an open-ended tool-calling loop that
+  terminates on the model''s own judgement and can be exposed as a public endpoint or MCP
+  server, while the only oversight primitive it documents is an opt-in suspend-and-resume
+  pause that the developer must place by hand — budgets, scopes, allowlists, rate limits,
+  audit trails and kill switches are absent from the documentation.'
+url: https://github.com/mastra-ai/mastra
+repository_url: https://github.com/mastra-ai/mastra
+license: Apache-2.0
+facets:
+  artifact_type: code-tool
+  evidence_strength: marketing-content
+  autonomy_level_addressed:
+  - mixed-unspecified
+  source_independence: tooling-vendor
+  temporal_relevance: current
+  applicability: adaptable-with-modification
+tool:
+  agent_model: 'Mastra is "a framework for building AI-powered applications and agents with
+    a modern TypeScript stack." The authority it confers is whatever the developer wires into
+    it: agents are described as "autonomous agents that use LLMs and tools to solve open-ended
+    tasks. Agents reason about goals, decide which tools to use, and iterate internally until
+    the model emits a final answer or an optional stopping condition is met." The README names
+    tool-calling, model routing across "40+ providers," retrieval from "your sources (APIs,
+    databases, files)," persistent memory/conversation history, and graph-based workflows
+    with `.then()`, `.branch()`, `.parallel()` for multi-step orchestration. Agents and workflows
+    can be "bundled into existing React, Next.js, or Node.js apps, or ship them as standalone
+    endpoints," and Mastra can "author Model Context Protocol servers, exposing agents, tools,
+    and other structured resources via the MCP interface" so that "any system or agent that
+    supports the protocol" can reach them. Note also a dev-environment side effect: `npm create
+    mastra@latest` "creates a default Mastra project, installs Mastra skills for detected
+    coding assistants, and initializes Git when appropriate." Nothing in the README bounds
+    what a tool may do — the loop terminates on the model''s own final answer unless the developer
+    supplies the "optional stopping condition."'
+  human_controls: 'One oversight primitive is documented, and it is a building block rather
+    than a policy: Human-in-the-loop via suspend-and-resume — "Suspend an agent or workflow
+    and await user input or approval before resuming," with execution state persisted to storage
+    so "you can pause indefinitely and resume where you left off." This is something a developer
+    must explicitly place in a workflow; the README gives no default-on approval gate. Two
+    adjacent capabilities are inspection, not control: built-in evals and observability, offered
+    so you can "observe, measure, and refine continuously." Mastra Studio at localhost:4111
+    is described as "the interface for building, testing, and managing agents, workflows,
+    and tools" — a dev-time console, with no described runtime intervention powers. The graph-based
+    workflow engine is offered as the alternative "when you need explicit control over execution,"
+    i.e. control comes from choosing determinism over the agent loop, not from a guardrail
+    layer. Repository governance: "Pull requests are limited to collaborators only," and security
+    findings go to security@mastra.ai. Code under `ee/` (including `packages/core/src/auth/ee/`)
+    is source-available under the Mastra Enterprise License and requires a paid license for
+    production — suggesting auth features sit behind that boundary, though the README does
+    not describe what they do.'
+  maintainer: Mastra (mastra-ai), Y Combinator W25
+  open_source: partial
+  self_hostable: 'yes'
+  model_agnostic: 'yes'
+  status: active
+  languages:
+  - TypeScript
+sources:
+- url: https://github.com/mastra-ai/mastra
+  title: Mastra — repository README
+  accessed: '2026-12-23'
+  supports:
+  - agent_model
+  - human_controls
+  - maintainer
+  - open_source
+  - self_hostable
+  - model_agnostic
+  - status
+  - languages
+  - license
+source_provenance: 'profiled by claude-opus-5 from the tool''s own documentation on 2026-12-23,
+  promoted from the awesome-builder-tools mirror (Framework Zero, MIT). Every claim about
+  what agents may do and what constrains them cites the document it came from. Not documented:
+  No spend, token or cost budgets are mentioned anywhere. No rate limits, per-agent quotas,
+  or concurrency caps. No tool allowlists/denylists, no permission scopes on tools, no recipient
+  or domain allowlists for outbound actions. No kill switch or runtime pause/revoke for an
+  agent already executing (suspend-and-resume is author-time, not operator-time). No audit
+  log is described — ''observability'' and ''evals'' are named without saying what is recorded,
+  whether records are tamper-evident, how long they are retained, or whether tool invocations
+  and their arguments are captured. Authentication and authorization are not described in
+  the README at all beyond the existence of an `ee/auth` directory; who may invoke an exposed
+  endpoint or MCP server, and under whose identity an agent acts, is unstated. No approval-routing
+  semantics for suspend-and-resume: who is notified, what timeout or default-on-expiry applies,
+  whether an approval can be delegated or forged. Nothing on multi-tenancy or isolation between
+  agents sharing storage/memory. No incident, failure or misbehaviour data — the README is
+  a feature list and cites no deployments, evaluations or production outcomes. Repository
+  language breakdown and release/version history are not given in these documents. Unreviewed:
+  no person has checked this against the source.'
+ingested_at: '2026-12-23'
+review_status: unreviewed
