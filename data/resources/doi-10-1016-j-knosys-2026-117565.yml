@@ -1,0 +1,50 @@
+id: resource:doi:10-1016-j-knosys-2026-117565
+resource_type: peer-reviewed-paper
+title: 'Knowing when to stop: Abstention, deferral, and escalation in agentic and retrieval-augmented
+  LLM systems'
+authors:
+- Shawon Chakrabarty Kakon
+- Saurabh Singh
+- Byungun Yoon
+organizations:
+- Dongguk University
+- Woosong University
+affiliations:
+  Shawon Chakrabarty Kakon:
+  - Woosong University
+  Saurabh Singh:
+  - Woosong University
+  Byungun Yoon:
+  - Dongguk University
+published_at: '2026-12-23'
+url: https://doi.org/10.1016/j.knosys.2026.117565
+doi: 10.1016/j.knosys.2026.117565
+openalex_id: W7254158409
+is_open_access: false
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 15
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AgentBench: Evaluating
+  LLMs as Agents; Chain-Of-Thought Prompting Elicits Reasoning in Large Langua; Generative
+  Agents: Interactive Simulacra of Human Behavior; InjecAgent: Benchmarking Indirect Prompt
+  Injections in Tool-; Large Language Model based Multi-Agents: A Survey of Progres; MedAgents:
+  Large Language Models as Collaborators for Zero-s; MetaGPT: Meta Programming for A Multi-Agent
+  Collaborative Fr; Not What You''ve Signed Up For: Compromising Real-World LLM-I; Reflexion:
+  language agents with verbal reinforcement learnin; SWE-agent: Agent-Computer Interfaces
+  Enable Automated Softwa; Self-Refine: Iterative Refinement with Self-Feedback; The Rise
+  and Potential of Large Language Model Based Agents:; Toolformer: Language Models Can Teach
+  Themselves to Use Tool; Tree of Thoughts: Deliberate Problem Solving with Large Lang. Scope
+  scan by claude-opus-5: Abstention, deferral and escalation are the mechanics of how far
+  an agent''s operational authority extends before a human must be re-engaged, so the finding
+  disappears entirely if the machine is removed. No exclusion-register line applies; this
+  is not human collective decision-making but the design of the agent''s own authority limits.
+  What changes because agents hold authority: It specifies when an agent holding delegated
+  authority should decline to act and hand control back to a human or higher authority, which
+  is the escalation boundary that makes bounded agent autonomy operable and auditable. Unreviewed,
+  like everything that has not been through the review queue — and machine-admitted as well
+  as machine-resolved, so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-29'
+expansion_generation: 1

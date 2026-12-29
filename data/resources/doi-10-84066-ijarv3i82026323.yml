@@ -1,0 +1,75 @@
+id: resource:doi:10-84066-ijarv3i82026323
+resource_type: peer-reviewed-paper
+title: DESIGN AND DEVELOPMENT OF AN AGENTIC AI FRAMEWORK FOR AUTONOMOUS AND ADAPTIVE WORKFLOW
+  AUTOMATION
+abstract: Traditional workflow automation runs on predefined rules and fixed execution sequences.
+  It copes badly with unstructured inputs, unexpected failures and changing operating conditions.
+  This paper presents the design of an agentic artificial intelligence (AI) framework for
+  autonomous and adaptive workflow automation. Its modules interpret a task, plan it, coordinate
+  several agents, give them controlled access to tools, execute the plan, monitor the results
+  and revise the plan from feedback. A human-in-the-loop gate holds high-impact actions for
+  approval. The paper also specifies an evaluation protocol that compares a prototype with
+  a rule-based baseline on task completion rate, execution time, adaptability, execution reliability
+  and human intervention, across IT support request handling, employee onboarding and report
+  preparation. The prototype has not yet been tested. A set of illustrative values shows how
+  the comparison will be reported. In these values the agentic approach completes more tasks,
+  adapts better and needs fewer human interventions, but it takes longer to run. They are
+  not experimental results, and published evidence suggests that rule-based tools may still
+  be more reliable on stable, repetitive tasks. The contribution is an architecture, a control
+  procedure and a protocol that others can apply and test.
+authors:
+- Muhammad Zubair
+- Muhammad Awais
+- Umar Usman Sharif
+- Muzammil Tufail
+- Muhammad Mubashar
+- Muhammad Irsyad Abdullah
+organizations:
+- University of Agriculture Faisalabad
+affiliations:
+  Muhammad Zubair:
+  - University of Agriculture Faisalabad
+  Muhammad Awais:
+  - University of Agriculture Faisalabad
+  Umar Usman Sharif:
+  - University of Agriculture Faisalabad
+  Muzammil Tufail:
+  - University of Agriculture Faisalabad
+  Muhammad Mubashar:
+  - University of Agriculture Faisalabad
+  Muhammad Irsyad Abdullah:
+  - University of Agriculture Faisalabad
+published_at: '2026-12-24'
+url: https://doi.org/10.84066/ijarv3i82026323
+doi: 10.84066/ijarv3i82026323
+openalex_id: W7254338801
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 15
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AgentBench: Evaluating
+  LLMs as Agents; AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent ; CAMEL: Communicative
+  Agents for "Mind" Exploration of Large ; Chain-Of-Thought Prompting Elicits Reasoning in
+  Large Langua; Intelligent agents: theory and practice; Large Language Model based Multi-Agents:
+  A Survey of Progres; MetaGPT: Meta Programming for A Multi-Agent Collaborative Fr; Not What
+  You''ve Signed Up For: Compromising Real-World LLM-I; ReAct: Synergizing Reasoning and Acting
+  in Language Models; Reflexion: language agents with verbal reinforcement learnin; Self-Refine:
+  Iterative Refinement with Self-Feedback; The Rise and Potential of Large Language Model
+  Based Agents:; Toolformer: Language Models Can Teach Themselves to Use Tool; WebArena: A
+  Realistic Web Environment for Building Autonomou. Scope scan by claude-opus-5: The human-in-the-loop
+  gate on high-impact actions and the controlled tool-access layer are agent-authority control
+  mechanisms, not generic automation, so no exclusion-register line applies; the evaluation
+  protocol (adaptability, intervention rate, reliability versus rule-based baselines) is also
+  an oversight-metric contribution. Its weakness is that the prototype is untested and the
+  reported figures are illustrative, which lowers its evidentiary weight but not its scope
+  fit. What changes because agents hold authority: It specifies an architecture in which multi-agent
+  planners execute organizational processes (IT support, onboarding, reporting) with gated
+  tool access and a human-approval checkpoint for high-impact actions, which is directly a
+  design and oversight pattern for delegating operational authority to machines. Unreviewed,
+  like everything that has not been through the review queue — and machine-admitted as well
+  as machine-resolved, so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-29'
+expansion_generation: 1

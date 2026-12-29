@@ -1,0 +1,97 @@
+id: resource:arxiv:2612.31967
+resource_type: preprint
+title: 'Organizational AGI: From Autonomous Agents to Self-Evolving Organizations'
+abstract: 'Human civilization achieves major breakthroughs in science, engineering, and global
+  commerce not through isolated individuals, but through lasting organizations whose clear
+  roles, shared memory, and operating rules outlive any single member. By contrast, modern
+  AI research still concentrates capability inside standalone foundation models or wires prompted
+  agents into temporary chat pipelines with fixed roles. While effective on short tasks, static
+  pipelines break down over long horizons: context disappears across sessions, unchecked edits
+  to shared files or databases trigger cascading errors, and replacing one agent erases unwritten
+  teamwork habits. Bridging organization-centered multi-agent design with foundation models,
+  this paper formulates Organizational AGI, shifting the target of general intelligence from
+  a single model to a persistent, self-evolving agent organization that adapts its roles,
+  communication structure, shared memory, and collaboration rules under strict safety controls.
+  We formalize five organizational work levels, a two-axis maturity framework separating organizational
+  autonomy from operational assurance, a four-module reference architecture covering collective
+  cognition, environment execution, organization coordination, and safety governance, and
+  a cost-benefit self-evolution objective ensuring structural updates earn back communication
+  and human review costs. Quantitative analysis across 210 agent architectures and benchmarks
+  shows that adapting communication structures, updating coordination code from past runs,
+  and storing shared collaboration rules help teams outperform fixed pipelines and retain
+  performance when agents are replaced. Even so, sharp accuracy drops on complex enterprise
+  tasks and multi-year simulations show that building reliable long-lived agent organizations
+  remains a major open challenge.'
+authors:
+- Cheng Yang
+- Youjin Wang
+- Kun Liu
+- Haiyuan Wan
+- Xiang Liu
+- Yufei Lu
+- Taiheng Pan
+- Jieheng Zhang
+- Xingguo Xu
+- Xiao Sun
+- Xiaoying Tang
+- Jiaxuan Lu
+organizations:
+- Chinese University of Hong Kong, Shenzhen
+- Dalian University of Technology
+- Renmin University of China
+- Shanghai Artificial Intelligence Laboratory
+- Tsinghua University
+affiliations:
+  Youjin Wang:
+  - Renmin University of China
+  Haiyuan Wan:
+  - Tsinghua University
+  Yufei Lu:
+  - Renmin University of China
+  Xingguo Xu:
+  - Dalian University of Technology
+  Xiao Sun:
+  - Shanghai Artificial Intelligence Laboratory
+  Xiaoying Tang:
+  - Chinese University of Hong Kong, Shenzhen
+published_at: '2026-12-19'
+url: https://arxiv.org/abs/2612.31967
+doi: 10.48550/arXiv.2612.31967
+arxiv_id: '2612.31967'
+openalex_id: W7253927733
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 24
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AgentVerse: Facilitating
+  Multi-Agent Collaboration and Explo; AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent
+  ; CAMEL: Communicative Agents for "Mind" Exploration of Large ; CRITIC: Large Language Models
+  Can Self-Correct with Tool-Int; ChatDev: Communicative Agents for Software Development;
+  EvoTeam: Multi-Agent Collaboration via Evolving Teams; ExpeL: LLM Agents Are Experiential
+  Learners; Levels of AGI for Operationalizing Progress on the Path to A; Magentic-One: A
+  Generalist Multi-Agent System for Solving Co; MetaGPT: Meta Programming for A Multi-Agent
+  Collaborative Fr; Mind2Web: Towards a Generalist Agent for the Web; OSWorld: Benchmarking
+  Multimodal Agents for Open-Ended Tasks; OpenHands: An Open Platform for AI Software Developers
+  as Ge; Robots That Ask For Help: Uncertainty Alignment for Large La; The Rise and Potential
+  of Large Language Model Based Agents:; Tree of Thoughts: Deliberate Problem Solving with
+  Large Lang; Vending-Bench: A Benchmark for Long-Term Coherence of Autono; VisualWebArena:
+  Evaluating Multimodal Agents on Realistic Vi; Voyager: An Open-Ended Embodied Agent with
+  Large Language Mo; WebArena: A Realistic Web Environment for Building Autonomou; WebShop:
+  Towards Scalable Real-World Web Interaction with Gr; WebVoyager: Building an End-to-End
+  Web Agent with Large Mult; Why Do Multi-Agent LLM Systems Fail?. Scope scan by claude-opus-5:
+  This is squarely about organizations in which machine agents hold operational authority
+  over roles, shared memory and coordination rules, including when self-modification is permitted
+  and what human review it must earn back, so no exclusion-register line applies. Its maturity
+  and assurance axes are exactly the kind of material that changes how one designs and oversees
+  such an organization. What changes because agents hold authority: It supplies a direct design
+  vocabulary — organizational work levels, an autonomy-versus-assurance maturity grid, a four-module
+  architecture with a safety-governance layer, and a cost-benefit rule for when an agent organization
+  may rewrite its own roles and coordination code — for organizations whose operational authority
+  sits with persistent agent collectives. Unreviewed, like everything that has not been through
+  the review queue — and machine-admitted as well as machine-resolved, so the scope judgment
+  here is a model''s until a person confirms it.'
+ingested_at: '2026-12-29'
+expansion_generation: 1

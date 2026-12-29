@@ -1,0 +1,43 @@
+id: resource:arxiv:2612.40786
+resource_type: preprint
+title: Large Language Models
+abstract: This book grew out of the lecture notes for the course \emph{Large Language Models},
+  an undergraduate course offered in the Department of Computer and Data Science, Faculty
+  of Mathematical Science, Shahid Beheshti University, Tehran, Iran. Because the notes ended
+  up covering a large amount of material, I decided to turn them into a book.
+authors:
+- Milad Vazan
+published_at: '2026-12-22'
+url: https://arxiv.org/abs/2612.40786
+doi: 10.48550/arXiv.2612.40786
+arxiv_id: '2612.40786'
+openalex_id: W7254619587
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 19
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A Survey on the Memory Mechanism of Large Language Model-bas; A survey on large
+  language model based autonomous agents; AgentBench: Evaluating LLMs as Agents; CAMEL: Communicative
+  Agents for "Mind" Exploration of Large ; ChatEval: Towards Better LLM-based Evaluators through
+  Multi-; Cognitive Architectures for Language Agents; Constitutional AI: Harmlessness from
+  AI Feedback; Deep reinforcement learning from human preferences; Emergent Abilities of Large
+  Language Models; Encouraging Divergent Thinking in Large Language Models thro; Holistic
+  Evaluation of Language Models; Improving Factuality and Reasoning in Language Models throug;
+  Large Language Model based Multi-Agents: A Survey of Progres; Large Language Models Are
+  Zero-Shot Reasoners; MetaGPT: Meta Programming for A Multi-Agent Collaborative Fr; Red Teaming
+  Language Models with Language Models; Self-Refine: Iterative Refinement with Self-Feedback;
+  Toolformer: Language Models Can Teach Themselves to Use Tool; Tree of Thoughts: Deliberate
+  Problem Solving with Large Lang. Scope scan by claude-opus-5: A undergraduate textbook on
+  large language models is load-bearing foundational method for agentic organizations without
+  itself addressing delegated machine authority, so it belongs as a section 15 pointer rather
+  than an ingested record. What changes because agents hold authority: Nothing — it is a textbook
+  on LLM methods, not about organizations where agents hold authority, but it is the foundational
+  technical substrate the field builds on. Unreviewed, like everything that has not been through
+  the review queue — and machine-admitted as well as machine-resolved, so the scope judgment
+  here is a model''s until a person confirms it.'
+ingested_at: '2026-12-29'
+expansion_generation: 1
+is_borrowed_background: true

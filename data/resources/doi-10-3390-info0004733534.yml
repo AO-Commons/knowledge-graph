@@ -1,0 +1,81 @@
+id: resource:doi:10-3390-info0004733534
+resource_type: peer-reviewed-paper
+title: 'From Explainable Predictions to Explainable Agents: A Review of XAI Across Safety-Critical
+  Domains and Autonomous AI Systems'
+abstract: 'Supervisors of autonomous artificial intelligence (AI) agents need to know which
+  inputs influenced an action and when to intervene. Most evidence on explainable AI (XAI)
+  concerns individual predictions rather than multi-step execution. This narrative review
+  uses a documented search to assess how far prediction-level evidence covers healthcare,
+  finance, cybersecurity, robotics, and the agents operating across those domains. We classify
+  prediction-level methods by stage and model dependence, separating them from generated reasoning
+  traces, runtime provenance records, and accountability mechanisms. Across the cited domains,
+  three concerns recur: plausible but unfaithful explanations, adversarial manipulation or
+  leakage through explanations, and recourse failures from correlational attribution. Evidence
+  for transferring these risks to agents remains uneven, because standalone language models
+  sometimes omit influential cues from stated reasoning while agent benchmarks show injected
+  instructions altering actions, leaving causal recourse in agent workflows untested in the
+  cited studies. To evaluate agents directly, we propose trace fidelity as an eighth evaluation
+  dimension with two core checks. Structural traceability verifies whether runtime logs link
+  each executed action to an approved plan step and recorded inputs, whereas causal action
+  attribution compares next-action probabilities under input ablation and unchanged replay.
+  We also map explanation artifacts to seven oversight decisions, identify synchronous latency
+  costs and data-protection constraints on retention, and set out ten research priorities.
+  Both the framework and the oversight mapping synthesize published evidence and require empirical
+  validation.'
+authors:
+- Toqeer Ali Syed
+- Ali Akarma
+- Salman Jan
+- Shahid Kamal
+- Muhammad Tayyab Naqash
+organizations:
+- Effat University
+- Islamic University of Madinah
+- Multimedia University
+affiliations:
+  Toqeer Ali Syed:
+  - Islamic University of Madinah
+  Ali Akarma:
+  - Islamic University of Madinah
+  Salman Jan:
+  - Effat University
+  - Multimedia University
+  Shahid Kamal:
+  - Multimedia University
+  Muhammad Tayyab Naqash:
+  - Islamic University of Madinah
+published_at: '2026-12-25'
+url: https://doi.org/10.3390/info0004733534
+doi: 10.3390/info0004733534
+openalex_id: W7254880939
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 16
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AgentBench: Evaluating
+  LLMs as Agents; Chain-Of-Thought Prompting Elicits Reasoning in Large Langua; Do As I Can,
+  Not As I Say: Grounding Language in Robotic Aff; Explanation in artificial intelligence:
+  Insights from the so; Harms from Increasingly Agentic Algorithmic Systems; InjecAgent: Benchmarking
+  Indirect Prompt Injections in Tool-; Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena;
+  Language Models are Few-Shot Learners; Large Language Model based Multi-Agents: A Survey
+  of Progres; MetaGPT: Meta Programming for A Multi-Agent Collaborative Fr; Not What You''ve
+  Signed Up For: Compromising Real-World LLM-I; Robots That Ask For Help: Uncertainty Alignment
+  for Large La; Toolformer: Language Models Can Teach Themselves to Use Tool; Visibility into
+  AI Agents; Why Do Multi-Agent LLM Systems Fail?. Scope scan by claude-opus-5: The agent-facing
+  contribution is about when a human supervisor can see why a delegated agent acted and when
+  to intervene, which is operational oversight and accountability for machine authority, not
+  generic interpretability; removing the agent removes the contribution. No exclusion-register
+  line applies — this is not human collective decision-making, mechanism design, or general
+  entity regulation. What changes because agents hold authority: It gives oversight designers
+  a concrete audit substrate for agents that execute multi-step actions — structural traceability
+  linking each executed action to an approved plan step and recorded inputs, causal action
+  attribution under ablation/replay, and a mapping from explanation artifacts to specific
+  intervention decisions — plus the warning that prediction-level explanation evidence does
+  not transfer to agents (unfaithful traces, prompt-injection-altered actions). Unreviewed,
+  like everything that has not been through the review queue — and machine-admitted as well
+  as machine-resolved, so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-29'
+expansion_generation: 1

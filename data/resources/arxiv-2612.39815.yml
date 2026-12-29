@@ -1,0 +1,64 @@
+id: resource:arxiv:2612.39815
+resource_type: preprint
+title: Safe Automated Research
+abstract: 'As AI systems approach human-level capabilities in reasoning and problem-solving,
+  we face an unprecedented opportunity: the automation of alignment research. This thesis
+  reframes the superalignment problem from controlling superintelligence to creating trustworthy
+  automated research assistants who can work thousands of hours on alignment problems. The
+  key insight is that solving this more immediate challenge enables us to multiply our research
+  capacity by orders of magnitude, transforming our ability to address harder alignment problems.
+  Through three complementary multi-agent approaches, we develop practical frameworks for
+  ensuring automated researchers remain aligned with their intended purpose. First, we introduce
+  Shaper, which demonstrates how less capable systems can influence more sophisticated ones
+  through strategic interaction, achieving 45% higher collective rewards in complex environments.
+  Second, we develop debate protocols that enable verification of AI-generated research outputs,
+  allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite
+  lacking domain knowledge. Finally, we create adaptive monitoring systems for extended deployment,
+  reducing harmful outputs by 80% while maintaining 98% capability through dynamic behavior
+  assessment. These methods are particularly suited to AI research automation, where verification
+  becomes more crucial than specification, temporal robustness prevents gradual drift, and
+  multiplicative safety scales with capability. By focusing on human-level automated researchers
+  rather than abstract superintelligence, this work provides immediate practical value for
+  the critical transition period we now approach. Every improvement in our ability to safely
+  oversee automated researchers directly multiplies our capacity to solve alignment challenges,
+  creating a foundation for bootstrapping our way to more capable systems.'
+authors:
+- Akbir Khan
+published_at: '2026-12-23'
+url: https://arxiv.org/abs/2612.39815
+doi: 10.48550/arXiv.2612.39815
+arxiv_id: '2612.39815'
+openalex_id: W7254366668
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 21
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: Alignment faking in large language models; Concrete Problems in AI Safety; Constitutional
+  AI: Harmlessness from AI Feedback; Deep reinforcement learning from human preferences; Emergent
+  Abilities of Large Language Models; GPT-4 Technical Report; Human-level play in the game
+  of Diplomacy by combining langu; Improving Factuality and Reasoning in Language Models throug;
+  Learning to summarize from human feedback; Maintaining cooperation in complex social dilemmas
+  using dee; Measuring Progress on Scalable Oversight for Large Language ; Open Problems in
+  Cooperative AI; Red Teaming Language Models with Language Models; Self-Refine: Iterative
+  Refinement with Self-Feedback; Self-critiquing models for assisting human evaluators; Toolformer:
+  Language Models Can Teach Themselves to Use Tool; Towards Understanding Sycophancy in Language
+  Models; Training Language Models to Follow Instructions with Human F; Tree of Thoughts:
+  Deliberate Problem Solving with Large Lang; TruthfulQA: Measuring How Models Mimic Human
+  Falsehoods; WebGPT: Browser-assisted question-answering with human feedb. Scope scan by
+  claude-opus-5: The work is about how principals verify and continuously supervise machine
+  agents that hold real operational autonomy over extended work, which is core oversight design
+  rather than adjacent method; no exclusion-register line applies, as it concerns neither
+  human collective decision-making nor general entity or token concerns. Its verification-over-specification
+  and temporal-robustness framings are directly actionable for designing and holding accountable
+  agent-authority organizations. What changes because agents hold authority: It supplies concrete
+  oversight machinery — debate-based verification letting non-expert principals judge agent
+  outputs they cannot independently evaluate, and adaptive monitoring against drift over long
+  deployments — which is exactly what an organization delegating sustained research authority
+  to machine agents must install to retain accountability. Unreviewed, like everything that
+  has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-29'
+expansion_generation: 1

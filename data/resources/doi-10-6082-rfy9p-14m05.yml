@@ -1,0 +1,65 @@
+id: resource:doi:10-6082-rfy9p-14m05
+resource_type: peer-reviewed-paper
+title: Representations and Preferences of Neural Systems
+abstract: Neural models can be described through representations, probing functions, component
+  decompositions, and model evaluations. This dissertation investigates the representations
+  and preferences of neural systems through mathematical analysis and empirical study. We
+  first study how decoders constrain the dimension needed to represent a graph and develop
+  alternatives that support more efficient representations. We then turn from constructing
+  expressive representations to interpreting them, developing a framework for understanding
+  neural representations consistently across changes of coordinates. We characterize families
+  of probing functions that support equivariant interpretation and establish conditions under
+  which different models share a common conceptual space. We next turn to the preferences
+  of neural systems, investigating them theoretically and empirically. We develop probabilistic
+  foundations for compositional agency, examining how components with potentially conflicting
+  preferences can form a coherent neural agent. We establish conditions under which these
+  components benefit from acting together and examine how their welfare and compositional
+  relationships change under decomposition and perturbation. We complement this theoretical
+  account of component preferences with an empirical study of the preferences expressed in
+  language-model judgments. Through iterative revision, we identify a setting in which model
+  preferences diverge substantially from human preferences. Together, these studies develop
+  mathematical tools for constructing and interpreting neural representations and provide
+  complementary theoretical and empirical accounts of neural preferences.
+authors:
+- Su Hyeong Lee
+organizations:
+- University of Chicago
+affiliations:
+  Su Hyeong Lee:
+  - University of Chicago
+published_at: '2027-03-01'
+url: https://doi.org/10.6082/rfy9p-14m05
+doi: 10.6082/rfy9p-14m05
+openalex_id: W7253036333
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 2 by citation expansion: cites 18
+  records already held, which is at or above the threshold of 3 for this generation. Connected
+  records: Agentic Misalignment: How LLMs Could Be Insider Threats; CRITIC: Large Language
+  Models Can Self-Correct with Tool-Int; Concrete Problems in AI Safety; Constitutional AI:
+  Harmlessness from AI Feedback; Discovering Language Model Behaviors with Model-Written Eval;
+  Ethical and social risks of harm from Language Models; Evaluating Large Language Models
+  Trained on Code; Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena; Large Language
+  Models can Strategically Deceive their Users ; Large Language Monkeys: Scaling Inference
+  Compute with Repea; Red Teaming Language Models with Language Models; Reflexion: language
+  agents with verbal reinforcement learnin; Self-critiquing models for assisting human evaluators;
+  The Alignment Problem from a Deep Learning Perspective; The Effects of Reward Misspecification:
+  Mapping and Mitigati; Towards Understanding Sycophancy in Language Models; Training Language
+  Models to Follow Instructions with Human F; Tree of Thoughts: Deliberate Problem Solving
+  with Large Lang. Scope scan by claude-opus-5: This is interpretability and preference-theory
+  groundwork (representation dimension, equivariant probing, compositional agency, LLM-vs-human
+  judgment divergence) that several library papers build on, which makes it load-bearing adjacent
+  literature rather than in-scope organizational work. Held as a section 15 pointer alongside
+  other foundational methods, not ingested as a record about delegated machine authority.
+  What changes because agents hold authority: Nothing directly — it supplies mathematical
+  foundations for representing, probing and aggregating preferences within a neural agent,
+  but says nothing about organizations where agents hold operational or decision authority.
+  Unreviewed, like everything that has not been through the review queue — and machine-admitted
+  as well as machine-resolved, so the scope judgment here is a model''s until a person confirms
+  it.'
+ingested_at: '2026-12-29'
+expansion_generation: 2
+is_borrowed_background: true

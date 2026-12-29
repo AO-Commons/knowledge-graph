@@ -1,0 +1,84 @@
+id: resource:doi:10-1016-j-jmsy-2026-12-004
+resource_type: peer-reviewed-paper
+title: 'Agentic AI for manufacturing systems: A review and taxonomy of autonomy, collaboration
+  topology, and system-level tasks'
+abstract: 'Agentic AI uses large language models to reason over several steps and act on manufacturing
+  layouts, plans, schedules and control programs. Such systems now span layout design, planning,
+  monitoring, coordination and control synthesis, but existing reviews treat terminology,
+  applications or digital-twin coupling separately. They leave open where a given system stands
+  on four questions: how much execution authority it holds, which decision roles take part,
+  whether a model-based gate checks proposals before commitment, and which system-level artefact
+  it produces. This review organises the applications along four axes answering those questions:
+  autonomy (A1–A4), social topology (Cs1–Cs3), pre-commit grounding (Cg1–Cg3) and system-level
+  task (T1–T5). Evidence quality is assessed separately. The review covers November 2022 to
+  May 2026 and maps 122 primary reports (121 and 125 under alternative date rules). A1/A2
+  account for 75 reports (61.5%); 14 demonstrate a qualifying pre-commit gate, and A4 remains
+  prospective under the adopted criteria. Comparison with classical holonic and multi-agent
+  systems identifies shared coordination mechanisms and open questions for task-matched evaluation.
+  A descriptive synthesis covers the 74 reports with externally measured outcomes, 24 of which
+  compare against non-LLM computational or assistance methods; because tasks, outcome measures
+  and resource budgets differ widely, it keeps results task-specific rather than pooled or
+  ranked. The findings describe the selected corpus rather than the field as a whole, and
+  the taxonomy’s comparative benefit for users remains to be tested. Six research questions
+  and nine testable propositions give priority to scope guards, grounded monitoring and layout,
+  and shared-instance baselines for evaluating manufacturing outcomes.'
+authors:
+- Tianyu Wang
+- Qiang Qin
+- Zhihao Liu
+- Sten Grahn
+- Xi Vincent Wang
+- Lihui Wang
+organizations:
+- KTH Royal Institute of Technology
+- Mälardalen University
+- RISE Research Institutes of Sweden
+affiliations:
+  Tianyu Wang:
+  - KTH Royal Institute of Technology
+  Qiang Qin:
+  - KTH Royal Institute of Technology
+  Zhihao Liu:
+  - KTH Royal Institute of Technology
+  Sten Grahn:
+  - RISE Research Institutes of Sweden
+  - Mälardalen University
+  - KTH Royal Institute of Technology
+  Xi Vincent Wang:
+  - KTH Royal Institute of Technology
+  Lihui Wang:
+  - KTH Royal Institute of Technology
+published_at: '2026-12-23'
+url: https://doi.org/10.1016/j.jmsy.2026.12.004
+doi: 10.1016/j.jmsy.2026.12.004
+openalex_id: W7254209126
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: peer-reviewed-paper
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 15
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: A survey on large language model based autonomous agents; AI Agents vs. Agentic
+  AI: A Conceptual taxonomy, application; AgentBench: Evaluating LLMs as Agents; ChatDev:
+  Communicative Agents for Software Development; Generative Agents: Interactive Simulacra
+  of Human Behavior; Improving Factuality and Reasoning in Language Models throug; Large Language
+  Model based Multi-Agents: A Survey of Progres; MetaGPT: Meta Programming for A Multi-Agent
+  Collaborative Fr; Not What You''ve Signed Up For: Compromising Real-World LLM-I; Reflexion:
+  language agents with verbal reinforcement learnin; The Rise and Potential of Large Language
+  Model Based Agents:; Toolformer: Language Models Can Teach Themselves to Use Tool; Training
+  Language Models to Follow Instructions with Human F; Tree of Thoughts: Deliberate Problem
+  Solving with Large Lang; Voyager: An Open-Ended Embodied Agent with Large Language Mo. Scope
+  scan by claude-opus-5: This is squarely about machine agents holding operational authority
+  in production systems, with explicit attention to execution authority, human/agent decision
+  roles and verification gates before action — the core design and oversight questions for
+  agentic organizations. No exclusion-register line applies; it is not human collective decision-making,
+  token design, or general entity regulation. What changes because agents hold authority:
+  It supplies a graded autonomy scale (A1–A4), a decision-role topology and a pre-commit grounding-gate
+  criterion that let one specify and audit exactly how much execution authority an agent holds
+  over plans, schedules and control programs before commitment — and shows empirically that
+  high autonomy is still prospective and gates are rare (14 of 122). Unreviewed, like everything
+  that has not been through the review queue — and machine-admitted as well as machine-resolved,
+  so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-29'
+expansion_generation: 1

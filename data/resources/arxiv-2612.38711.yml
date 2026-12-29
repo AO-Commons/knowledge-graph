@@ -1,0 +1,75 @@
+id: resource:arxiv:2612.38711
+resource_type: preprint
+title: 'CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration'
+abstract: As agents take on increasingly complex and demanding tasks, reliable long-horizon
+  performance is becoming essential but remains difficult to achieve. This difficulty is evident
+  in long-horizon interactive exploration, where ARC-AGI-3 remains very hard for frontier
+  models in official direct-play evaluations. Parallel exploration at test time can improve
+  performance by generating complementary experience, but shared notes alone do not establish
+  which claims are supported, when they apply, or how conflicting accounts should be reconciled.
+  We introduce CoMATE, an evidence-grounded memory consolidation framework. A fresh-context
+  model examines agents' written memories and observer-view trajectories, producing collective
+  entries with supporting evidence, epistemic status, and applicability conditions. Agents
+  query this knowledge during subsequent exploration. Because results on ARC-AGI-3 depend
+  heavily on the agent harness, we compare memory treatments under a shared parallel search
+  protocol. Level-wise branching, checkpoint handoff, and retries are common to all conditions,
+  so the no-consolidation baseline also retains a full parallel group at each new level. Under
+  this protocol, CoMATE raises RHAE from 55.1 to 80.1 with six GPT-5.5 agents on the 25 public
+  games, completing 22 games and 171 of 183 levels; nine agents reach 80.9 RHAE and 173 levels.
+  With GPT-5.6 Sol, it raises RHAE from 87.6 to 97.0 and completes all 25 games and 183 levels.
+  Action- and token-budget curves account for both gameplay and memory-related inference,
+  while automated and human audits separately assess memory correctness and citation support.
+  These results support cross-trajectory consolidation on ARC-AGI-3 and its potential for
+  broader long-horizon interactive exploration.
+authors:
+- Jinsong Li
+- Xiaoyi Dong
+- Dongdong Chen
+- Dahua Lin
+organizations:
+- Chinese University of Hong Kong
+- Microsoft
+affiliations:
+  Jinsong Li:
+  - Microsoft
+  - Chinese University of Hong Kong
+  Xiaoyi Dong:
+  - Microsoft
+  Dongdong Chen:
+  - Microsoft
+  Dahua Lin:
+  - Chinese University of Hong Kong
+published_at: '2026-12-23'
+url: https://arxiv.org/abs/2612.38711
+doi: 10.48550/arXiv.2612.38711
+arxiv_id: '2612.38711'
+openalex_id: W7254218701
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 15
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: AgentBench: Evaluating LLMs as Agents; AutoGen: Enabling Next-Gen LLM Applications
+  via Multi-Agent ; ExpeL: LLM Agents Are Experiential Learners; GPT-4 Technical Report; Generative
+  Agents: Interactive Simulacra of Human Behavior; Improving Factuality and Reasoning in Language
+  Models throug; Llama 2: Open Foundation and Fine-Tuned Chat Models; OSWorld: Benchmarking
+  Multimodal Agents for Open-Ended Tasks; ReasoningBank: Scaling Agent Self-Evolving with
+  Reasoning Me; Reflexion: language agents with verbal reinforcement learnin; SWE-agent: Agent-Computer
+  Interfaces Enable Automated Softwa; Toolformer: Language Models Can Teach Themselves to
+  Use Tool; Training Language Models to Follow Instructions with Human F; Tree of Thoughts:
+  Deliberate Problem Solving with Large Lang; Voyager: An Open-Ended Embodied Agent with Large
+  Language Mo. Scope scan by claude-opus-5: The work concerns parallel agents exploring ARC-AGI-3
+  games, not an organization in which agents hold operational or decision authority, so it
+  fails the scope test on its own terms. Heavy citation by library papers and its role as
+  a foundational method for cross-agent shared knowledge make it load-bearing adjacent literature,
+  best held as a section 15 pointer. What changes because agents hold authority: Nothing about
+  authority changes directly — it is a capability method for multi-agent memory consolidation
+  on a benchmark — though its evidence-grounded, epistemically-tagged collective memory is
+  a plausible substrate for auditable institutional memory in agent organizations. Unreviewed,
+  like everything that has not been through the review queue — and machine-admitted as well
+  as machine-resolved, so the scope judgment here is a model''s until a person confirms it.'
+ingested_at: '2026-12-29'
+expansion_generation: 1
+is_borrowed_background: true

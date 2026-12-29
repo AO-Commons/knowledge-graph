@@ -1,0 +1,59 @@
+id: resource:doi:10-83249-fk8g-bt44
+resource_type: preprint
+title: 'SoK: Towards Principled Auditing of Policy Adherence in AI Agents'
+abstract: As language model agents become more autonomous, what evidence can operators use
+  before deployment to assess whether an agent will follow the policies that govern its actions?
+  These policy rules vary across applications and deployments, so general-purpose benchmarks
+  may leave important requirements untested. Even a deployment-specific audit must account
+  for (i) ambiguity in natural-language rules, (ii) violations in tool calls that a final
+  response can conceal, (iii) errors in evaluator judgments, and (iv) changes in behavior
+  when agents recognize an audit. We systematize approaches to pre-deployment policy adherence
+  auditing by modeling an agent as a stochastic language model and a harness that mediates
+  its actions. We classify rules according to whether they (i) can be enforced by the harness,
+  (ii) can be monitored during execution, or (iii) require judgment. An audit can (i) find
+  a violation, (ii) measure its frequency, (iii) bound its probability, or (iv) establish
+  that it is prevented. We identify (i) specification, (ii) exploration, (iii) oracle, and
+  (iv) inference gaps that limit the evidence for these claims. The three complementary audit
+  routes are (i) verifying the harness, (ii) testing the agent, and (iii) validating safeguards.
+  We show what each route can establish and under what assumptions operators can combine the
+  evidence to bound residual risk before deployment. Finally, we identify thirteen open research
+  problems in policy adherence auditing.
+authors:
+- Abhijith Sharma
+- Nils Lukas
+- Salem Lahlou
+published_at: '2026-12-27'
+url: https://doi.org/10.83249/fk8g-bt44
+doi: 10.83249/fk8g-bt44
+openalex_id: W7254854154
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'admitted automatically at generation 1 by citation expansion: cites 18
+  records already held, which is at or above the threshold of 2 for this generation. Connected
+  records: Agentic Misalignment: How LLMs Could Be Insider Threats; Cognitive Architectures
+  for Language Agents; Constitutional AI: Harmlessness from AI Feedback; Defeating Prompt
+  Injections by Design; GuardAgent: Safeguard LLM Agents by a Guard Agent via Knowle; InjecAgent:
+  Benchmarking Indirect Prompt Injections in Tool-; Large Language Models Often Know When
+  They Are Being Evaluat; Not What You''ve Signed Up For: Compromising Real-World LLM-I; OSWorld:
+  Benchmarking Multimodal Agents for Open-Ended Tasks; OpenHands: An Open Platform for AI
+  Software Developers as Ge; ReAct: Synergizing Reasoning and Acting in Language Models; Red
+  Teaming Language Models with Language Models; Robots That Ask For Help: Uncertainty Alignment
+  for Large La; Safety Cases: How to Justify the Safety of Advanced AI Syste; Safety cases
+  for frontier AI; Securing AI Agents with Information-Flow Control; Toolformer: Language
+  Models Can Teach Themselves to Use Tool; Visibility into AI Agents. Scope scan by claude-opus-5:
+  The work is squarely about overseeing and holding accountable machine agents that take consequential
+  actions through tools, which is the library''s core concern rather than adjacent method;
+  no exclusion-register line applies. Its taxonomy of rule classes, audit claims, and evidence
+  gaps directly shapes how an agent-authority organization would license and bound an agent''s
+  deployment. What changes because agents hold authority: It gives operators a structured
+  account of what pre-deployment evidence can actually support a claim that a delegated agent
+  will obey the rules governing its actions, including harness-level enforcement, runtime
+  monitoring, and judgment-dependent rules — the accountability substrate for granting an
+  agent operational authority. Unreviewed, like everything that has not been through the review
+  queue — and machine-admitted as well as machine-resolved, so the scope judgment here is
+  a model''s until a person confirms it.'
+ingested_at: '2026-12-29'
+expansion_generation: 1

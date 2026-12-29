@@ -4735,6 +4735,21 @@ refused:
   refused_on: '2026-09-29'
   times_refused: 1
   first_refused_on: '2026-09-29'
+- key: doi:10.3217/rfznk-aea58
+  generation: 1
+  support: 15
+  cited_by: []
+  reasoning: 'A dissertation on LLM agents in game design, Theory of Mind tasks and VR social-skills
+    applications for neurodiverse users is user-experience and capability evaluation, not organizational
+    authority; social deduction game performance is at best capability background already covered
+    by held records like Melting Pot. It is not load-bearing enough for agentic organizations to
+    warrant a section 15 pointer. What changes because agents hold authority: Nothing — it evaluates
+    LLM agents'' reasoning and social interaction in games, VR and therapeutic contexts, with no
+    delegated operational or decision authority over an organization.'
+  judged_by: claude-opus-5
+  refused_on: '2026-12-29'
+  times_refused: 1
+  first_refused_on: '2026-12-29'
 - key: doi:10.3390/ai7120545
   generation: 1
   support: 23
@@ -5698,6 +5713,36 @@ refused:
   refused_on: '2026-10-06'
   times_refused: 1
   first_refused_on: '2026-10-06'
+- key: openalex:W2963341956
+  generation: 1
+  support: 15
+  cited_by:
+  - resource:arxiv:2005.14165
+  - resource:arxiv:2009.03300
+  - resource:arxiv:2107.03374
+  - resource:arxiv:2604.18133
+  - resource:arxiv:2612.17246
+  - resource:doi:10-1007-978-981-92-7922-7-17
+  - resource:doi:10-1016-j-dsm-2026-100205
+  - resource:doi:10-1038-s41562-026-02539-9
+  - resource:doi:10-1145-3807666
+  - resource:doi:10-17613-90v07-0pa54
+  - resource:doi:10-26599-bdma-2026-9020044
+  - resource:doi:10-3389-frai-2026-1988865
+  - resource:doi:10-5802-roia-104
+  - resource:doi:10-61710-x774d277
+  - resource:doi:10-68336-zt16zs18
+  reasoning: 'This is a general neural architecture/pre-training paper, exactly the category the
+    brief flags as cited-but-out-of-scope (''our papers cite optimization, neural architectures
+    and game theory generally, and none of that belongs here''). It is upstream infrastructure rather
+    than load-bearing for how agentic organizations are designed or overseen, so it is not even
+    a section 15 pointer. What changes because agents hold authority: Nothing — BERT is a pre-training
+    method for text representations and says nothing about agents holding operational or decision
+    authority.'
+  judged_by: claude-opus-5
+  refused_on: '2026-12-29'
+  times_refused: 1
+  first_refused_on: '2026-12-29'
 - key: openalex:W2964043796
   generation: 2
   support: 5
