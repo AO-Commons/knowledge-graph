@@ -51,6 +51,7 @@ entries:
     (Replit Agent 3, SoftBank). The natural fit if your stack is already Node/TS (which it
     is, via Open SaaS).
   stars: 23k+
+  promoted_to: resource:tool:mastra
 - name: open-multi-agent (OMA)
   url: https://github.com/open-multi-agent/open-multi-agent
   section: Managing the Company

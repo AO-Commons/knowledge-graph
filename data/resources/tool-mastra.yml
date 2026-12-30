@@ -1,0 +1,92 @@
+id: resource:tool:mastra
+resource_type: code-tool
+title: Mastra
+description: 'Mastra is a Y Combinator–backed TypeScript agent framework from Mastra AI that
+  pairs open-ended tool-using agents with an explicit graph workflow engine, MCP server authoring,
+  and durable suspend/resume. For organization design its interest is the asymmetry it documents:
+  the autonomy is a default (agents iterate until the model stops them, with stopping conditions
+  marked optional) while the only named human control — approval via suspension — is a construct
+  the developer must place by hand, and no budget, allowlist, rate-limit or audit guarantee
+  ships alongside it.'
+url: https://github.com/mastra-ai/mastra
+repository_url: https://github.com/mastra-ai/mastra
+license: Apache-2.0
+facets:
+  artifact_type: code-tool
+  evidence_strength: marketing-content
+  autonomy_level_addressed:
+  - mixed-unspecified
+  source_independence: tooling-vendor
+  temporal_relevance: current
+  applicability: adaptable-with-modification
+tool:
+  agent_model: 'Mastra is "a framework for building AI-powered applications and agents with
+    a modern TypeScript stack." The authority it hands to a machine is described at the level
+    of reasoning and tool invocation: "Build autonomous agents that use LLMs and tools to
+    solve open-ended tasks. Agents reason about goals, decide which tools to use, and iterate
+    internally until the model emits a final answer or an optional stopping condition is met."
+    The loop is therefore open-ended by default — termination is either model-declared or
+    governed by a stopping condition the README marks as "optional." Agents reach the world
+    through tools the developer supplies, through retrieval "from your sources (APIs, databases,
+    files)", and through authored "MCP servers, exposing agents, tools, and other structured
+    resources via the MCP interface" that "can then be accessed by any system or agent that
+    supports the protocol." A graph-based workflow engine (`.then()`, `.branch()`, `.parallel()`)
+    exists for "when you need explicit control over execution" — i.e. constrained orchestration
+    is a separate, deliberately chosen construct rather than the default agent mode. The README
+    names no class of action as privileged or restricted: what an agent can spend, send, or
+    change is entirely a function of the tools the developer wires up, and the document says
+    nothing about that boundary.'
+  human_controls: 'One oversight primitive is documented, and it is a feature you must invoke,
+    not a default: Human-in-the-loop via suspend-and-resume — "Suspend an agent or workflow
+    and await user input or approval before resuming. Mastra uses storage to remember execution
+    state, so you can pause indefinitely and resume where you left off." This is an approval
+    gate the developer places in code; nothing in the README indicates any action is gated
+    unless you gate it. Two adjacent capabilities are observability-grade rather than control-grade:
+    "built-in evals and observability" to "observe, measure, and refine continuously," and
+    Mastra Studio at localhost:4111 as "the interface for building, testing, and managing
+    agents, workflows, and tools" — described for development, with no claim of runtime intervention.
+    The "optional stopping condition" on the agent loop is the only other limiter named. Workflows
+    can be read as a control surface (explicit graph instead of free iteration), but the README
+    frames them as an execution-control alternative, not a safety mechanism.'
+  maintainer: Mastra AI (mastra-ai on GitHub; Y Combinator W25)
+  open_source: partial
+  self_hostable: 'yes'
+  model_agnostic: 'yes'
+  status: active
+  languages:
+  - TypeScript
+sources:
+- url: https://github.com/mastra-ai/mastra
+  title: Mastra — repository README
+  accessed: '2026-12-30'
+  supports:
+  - agent_model
+  - human_controls
+  - maintainer
+  - open_source
+  - self_hostable
+  - model_agnostic
+  - status
+  - languages
+  - license
+source_provenance: 'profiled by claude-opus-5 from the tool''s own documentation on 2026-12-30,
+  promoted from the awesome-builder-tools mirror (Framework Zero, MIT). Every claim about
+  what agents may do and what constrains them cites the document it came from. Not documented:
+  No spend or token budgets, no per-agent or per-tool rate limits, no recipient/domain/destination
+  allowlists, and no kill switch or runtime halt for an agent already executing. Tool-level
+  permission scopes are not described — the README never says whether a tool can be marked
+  as requiring approval, nor whether suspend-and-resume can be triggered by the agent''s intended
+  action rather than only at points the developer hard-codes. Nothing on who may approve a
+  suspended run, whether approver identity is checked, or whether an approval decision is
+  recorded. The audit story is unspecified: "observability" is named but its scope (does it
+  capture tool-call arguments, model outputs, approval decisions? is it tamper-evident? retention?)
+  is not. Authentication and authorization appear only obliquely, via the enterprise-licensed
+  path `packages/core/src/auth/ee/` — the README does not say what that auth covers or whether
+  any access control is available under Apache-2.0. For MCP servers the framework lets you
+  author, there is no mention of who may call the exposed agents and tools, or how that is
+  restricted. Also absent: any deployment evidence — no named production users, scale, incident
+  history, or failure modes; and no separation between the agent''s own authority and the
+  credentials of the process it runs in. Unreviewed: no person has checked this against the
+  source.'
+ingested_at: '2026-12-30'
+review_status: unreviewed
