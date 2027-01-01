@@ -1,0 +1,35 @@
+id: resource:arxiv:2612.00741
+resource_type: preprint
+title: A Language for Composing Multi-Agent Protocols
+abstract: CBCL (from "The Common Business Communication Language" (McCarthy 1982)) is a language
+  for agents to define, teach, and create distributed stateful objects at runtime within open,
+  adversarial networks, without the requirement of a central authority or agreement upon the
+  global order of messages. We formalise accountability as the capacity to fully recognise
+  messages that violate an agreed protocol and to correctly attribute blame. Given the eventual
+  delivery of signed messages to a common verifier and a shared, content-addressed protocol
+  definition that stays within the bounds of decidability, CBCL detects equivocation with
+  strong eventual consistency. These guarantees concern the public protocol behaviour, not
+  whether the claims made in compliant interactions are a truthful reflection of the world
+  or if the effects of those interactions may cause benefit or harm. However, when protocol
+  definitions admit unrestricted Type-0 grammars, no general terminating procedure can decide
+  whether an arbitrary message belongs to the specified protocol language and what behaviour
+  it will induce for all possible inputs. Protocol decidability is therefore a necessary condition
+  for building systems that act in accordance with some specified intent, rather than systems
+  which later reveal the presence of "Weird Machines" (Bratus 2009).
+authors:
+- Hugo O'Connor
+organizations:
+- Anuna Research Cooperative
+published_at: '2026-12-01'
+url: https://arxiv.org/abs/2612.00741
+doi: 10.48550/arXiv.2612.00741
+arxiv_id: '2612.00741'
+openalex_id: W7242314379
+is_open_access: true
+is_retracted: false
+facets:
+  artifact_type: preprint
+review_status: unreviewed
+source_provenance: 'added automatically from issue #192 by @hugooconnor; identity and byline
+  resolved against OpenAlex. no topic tags yet — it enters the review queue untagged.'
+ingested_at: '2027-01-01'
